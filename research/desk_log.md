@@ -553,3 +553,27 @@ Research watch list (reports/watch_triggers.md is still the 16 Nov one; no new h
 Analysed: no card tonight. With no 27 Nov valuation in the ledger, section 3 bars any card. No research card is "ready" and none is held; no special situation type has passed.
 
 Placed: nothing.
+
+## 2026-11-30, Nightly job started by the desk and failed the same stale rate test a tenth night, so no valuation and nothing placed; Peet chair reaffirms the Ingenia scheme ahead of the 7 Dec vote; no other live deal news found; no watch-list share reopened
+
+Checked:
+- All 19 test files in tests/ pass under python3 -I on the repository's data (the rate files still hold 16 Nov's series).
+- No "Nightly data" commit for 30 Nov and no scheduled run had started by 9:45pm NZ (the last scheduled runs, 57 and 58, were on the morning of 28 Nov NZ; nothing came on the 8:17pm schedule tonight). The desk wrote "Desk run 2026-11-30 21:48 NZ: the 8:17pm job had not landed" to config/run_now.txt and pushed it (c1dcb87). Actions run 59 started at once (8:46 UTC); rates (983 RBA rows, 4 FRED series), SEC filings, prices and NZX prices fetched, then it failed at "Engine checks" at 9:49pm NZ on the same check as the last nine nights: tests/test_hedges.py, "NZ monthly average is not used before its month ends" (0.0298 against FRED's ('2026-10-15', 0.0313), ('2026-11-15', 0.0325)). Nothing saved: no 30 Nov valuation, data checks, watch report or trial run. The hub snapshot step still posted.
+- The desk again did not change the test (the job's own safety check; the fix waits for Cam, see the 17 Nov entry). The practice ledger has now missed 17 to 20, 23 to 27 and 30 Nov, ten sessions. No orders, nothing entered in the ledger; watching only.
+- reports/data_checks.md is still the 16 Nov one: no price flags; no deal file key date passed tonight that isn't handled below.
+
+Live deals:
+- PPC (Peet, Ingenia scheme): Peet's Chair wrote to holders on 25 Nov reaffirming the board's unanimous recommendation ahead of the 7 Dec meeting. AVID and Warburg Pincus (both A$5.55 plus up to 5 cents for Ingenia, non-binding) are due to lodge binding offers on 8 Dec; Ingenia has until 14 Dec to accept either and need not. The ACCC's Tribunal review window closed 27 Nov; no application seen, but the ACCC condition is left open in the file until that is confirmed from a primary source. Source: The Weekly Source, 30 Nov 2026 (https://www.theweeklysource.com.au/ingenia-peet-land-lease-december-takeover-deadlines/); the Peet letter itself was not read. File updated (recent announcements, check date); terms and stage unchanged; carried into config/live_deals.csv with src/deal_files.py --add (check date only).
+- AUC: second court hearing tomorrow (1 Dec); no cash election outcome or scale-back found yet. src/deal_files.py again reports the file's all-scrip default against the row's all-elect mix; row kept until the election outcome is out.
+- RCT (Reef Casino Trust, not on the live list): compulsory acquisition payment due today (30 Nov); payment not confirmed tonight, so its database row stays pending.
+- Nothing new found for AX1, BET (ACCC 3 Dec), OML (implementation 10 Dec), RWC (meeting 4 Dec), SDF, MEI, CWY, FPR, A11, RTH, GL1, BRI, MYX or MPG (no offer dispatch found yet; the window runs to about 11 Dec). Searches only; the ASX and NZX announcement pages could not be opened, so "nothing found" is a search result, not proof.
+- No new binding ASX or NZX control deal of A$100m (NZ$20m) or more found. Nuix (Haveli A$2.75) and G8 stay non-binding; Noumi was below the floor and is done. Deal database unchanged, so base rates and odds not rerun. src/deal_monitor.py rerun on the stored 16 Nov closes. US leads watched only (test 9b not passed).
+
+Research watch list (reports/watch_triggers.md is still the 16 Nov one; no new hits; SMG, ATG and ASG stay reopened as marked):
+- HUM (adjourned AGM, 30 Nov): no result of the meeting found tonight (searches returned only the pre-meeting letters and the director changes before it). Last stored price A$0.465, above the A$0.45 reopen price. Not reopened; to look again tomorrow.
+- MGX (Tanami Gold AGM, 30 Nov): no Tanami announcement after its 2 Nov notice of meeting found on InvestSMART's list; no merger with MGX or funding deal for the build announced. Not reopened.
+- Next: AUC second court and AHC completion 1 Dec; KMD Bluestar exclusivity ends 2 Dec; BET ACCC and DGL AGM 3 Dec; RWC meeting 4 Dec; PPC meeting 7 Dec; Ingenia binding offers 8 Dec.
+
+Analysed: no card tonight. With no 30 Nov valuation in the ledger, section 3 bars any card. No research card is "ready" and none is held; no special situation type has passed.
+
+Placed: nothing.
