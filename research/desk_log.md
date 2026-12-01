@@ -577,3 +577,26 @@ Research watch list (reports/watch_triggers.md is still the 16 Nov one; no new h
 Analysed: no card tonight. With no 30 Nov valuation in the ledger, section 3 bars any card. No research card is "ready" and none is held; no special situation type has passed.
 
 Placed: nothing.
+
+## 2026-12-01, Nightly job started by the desk and failed the same stale rate test an eleventh night, so no valuation and nothing placed; Ausgold (AUC) scheme approved by the Federal Court, payment 11 Dec; no other live deal news found; no watch-list share reopened
+
+Checked:
+- All 19 test files in tests/ pass under python3 -I on the repository's data.
+- No "Nightly data" commit for 1 Dec. The 8:17pm schedule had not started a run by 9:45pm NZ. Run 60 (a late scheduled run, 9:19am NZ 1 Dec) failed at "Engine checks"; run 61 (10:26am NZ) stopped at its time gate. The desk wrote "Desk run 2026-12-01 21:47 NZ: the 8:17pm job had not landed" to config/run_now.txt and pushed it (1c834d2). Run 62 started at once and failed at "Engine checks" at 9:49pm NZ on the same check as the last ten nights: tests/test_hedges.py, "NZ monthly average is not used before its month ends" (0.0298 against FRED's ('2026-10-15', 0.0313), ('2026-11-15', 0.0325)). Nothing saved: no 1 Dec valuation, data checks, watch report or trial run.
+- The desk again did not change the test (the fix waits for Cam, see the 17 Nov entry). The practice ledger has now missed 17 to 20, 23 to 27 and 30 Nov and 1 Dec, eleven sessions. No orders, nothing entered in the ledger; watching only. The November monthly report and a December cash rate need the clerk to run, so neither is written; config/run.json falls back to the NZ three-month rate less one point.
+- reports/data_checks.md is still the 16 Nov one: no price flags; no deal file key date passed tonight that isn't handled below.
+
+Live deals:
+- AUC (Ausgold, OceanaGold scheme): the Federal Court approved the scheme on 1 Dec. Orders to be lodged with ASIC on 2 Dec, when the scheme becomes effective; AUC suspended from the 4pm Melbourne close on 2 Dec; record date 7pm 4 Dec; implementation expected 11 Dec. No cash election outcome or scale-back figure was given. Sources: Sharecafe, 1 Dec 2026 (https://www.sharecafe.com.au/2026/12/01/ausgold-scheme-of-arrangement-approved-by-federal-court/); Kalkine, 1 Dec 2026 (https://kalkinemedia.com/au/news/announcements/federal-court-grants-approval-for-oceanagolds-acquisition-scheme-of-ausgold); the ASX release itself was not read. File: stage vote_passed to court_approved, court approval moved to conditions met, dates basis updated; carried into config/live_deals.csv with src/deal_files.py --add (stage, conditions, check date). src/deal_files.py again reports the file's all-scrip default against the row's all-elect mix; row kept until the election outcome is out. Once implemented on 11 Dec, the row comes off and the database row gets its outcome.
+- RCT (not on the live list): no confirmation of the 30 Nov compulsory acquisition payment found; database row stays pending.
+- Nothing new found for AX1, BET (ACCC 3 Dec), OML (implementation 10 Dec), SDF, PPC (meeting 7 Dec; Ingenia binding offers 8 Dec), RWC (meeting 4 Dec), MEI, CWY, FPR, A11, RTH, GL1, BRI, MYX or MPG. Searches only; the ASX and NZX announcement pages were not opened, so "nothing found" is a search result, not proof.
+- No new binding ASX or NZX control deal of A$100m (NZ$20m) or more found (Javelin Minerals' amended deed with First AU seen in search, a small scrip deal, not checked further). Deal database unchanged, so base rates and odds not rerun. src/deal_monitor.py rerun on the stored closes. US leads watched only (test 9b not passed).
+
+Research watch list (reports/watch_triggers.md is still the 16 Nov one; no new hits; SMG, ATG and ASG stay reopened as marked):
+- HUM (adjourned AGM, 30 Nov): still no result of the meeting found in searches. Not reopened; to look again tomorrow.
+- AHC (RTM and CareTech completion, 1 Dec): no completion announcement found tonight. Not reopened; to look again tomorrow.
+- Next: KMD Bluestar exclusivity ends 2 Dec; AUC effective 2 Dec; BET ACCC and DGL AGM 3 Dec; RWC meeting 4 Dec; PPC meeting 7 Dec; Ingenia binding offers 8 Dec; OML implementation 10 Dec; AUC implementation 11 Dec.
+
+Analysed: no card tonight. With no 1 Dec valuation in the ledger, section 3 bars any card. No research card is "ready" and none is held; no special situation type has passed.
+
+Placed: nothing.
