@@ -1,14 +1,4 @@
-run 2026-12-01 02:02 UTC, 15 requests
-2026-11-16: 160 shares
-2026-11-17: 155 shares
-2026-11-18: 156 shares
-2026-11-19: 155 shares
-2026-11-20: 158 shares
-2026-11-23: 162 shares
-2026-11-24: 154 shares
-2026-11-25: 157 shares
-2026-11-26: 157 shares
-2026-11-27: 157 shares
-2026-11-30: no rows (a holiday, or not yet published)
-history ENS: +418
+run 2026-12-01 19:17 UTC, 3 requests
+2026-11-30: 160 shares
+2026-12-01: no rows (a holiday, or not yet published)
 no problems
