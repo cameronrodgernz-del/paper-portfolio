@@ -619,7 +619,7 @@ Research watch list (reports/watch_triggers.md is still the 16 Nov one; no new h
 - KMD (Bluestar exclusivity end, 2 Dec, 5pm NZ): ended as the 24 Nov update said it would, with no extension (KMD's 24 Nov release via Kalkine, https://kalkinemedia.com/au/news/announcements/kmd-brands-terminates-exclusivity-talks-with-bluestar-alliance-after-due-diligence-impasse; NZ Herald and NBR headlines on the talks ending). Not reopened: all three special situation reopen conditions in research/picks/NZ_KMD.md need exclusivity still live; with talks over, the file allows only a value pick at about NZ$1.54 or below, and the last price seen (about NZ$1.78 after the 24 Nov fall) is above that.
 - HUM (adjourned AGM, 30 Nov): InvestSMART's list shows "2026 Results of AGM" (30 Nov) and "Appointment of Chair & other corporate changes" (1 Dec); the documents themselves could not be read. None of HUM's reopen conditions turns on the AGM vote (they need A$0.45 or below, a capital return of A$25m or more, a control proposal, or a strong 1H27), and none is met on what was found. Not reopened.
 - AHC (RTM and CareTech completion, 1 Dec): no completion announcement found. Not reopened; to look again.
-- Next: BET and DGL AGM 3 Dec; RWC meeting 4 Dec; AUC record 4 Dec; PPC meeting 7 Dec; Ingenia binding offers 8 Dec; OML implementation 10 Dec; AUC implementation 11 Dec; BET Phase 2 submissions 16 Dec.
+- Next: DGL AGM 3 Dec; RWC meeting 4 Dec; AUC record 4 Dec; PPC meeting 7 Dec; Ingenia binding offers 8 Dec; OML implementation 10 Dec; AUC implementation 11 Dec; BET Phase 2 submissions 16 Dec.
 
 Analysed: no card tonight. With no 2 Dec valuation in the ledger, section 3 bars any card. No research card is "ready" and none is held; no special situation type has passed.
 
