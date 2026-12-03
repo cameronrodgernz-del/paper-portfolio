@@ -624,3 +624,28 @@ Research watch list (reports/watch_triggers.md is still the 16 Nov one; no new h
 Analysed: no card tonight. With no 2 Dec valuation in the ledger, section 3 bars any card. No research card is "ready" and none is held; no special situation type has passed.
 
 Placed: nothing.
+
+## 2026-12-03, Nightly job started by the desk and failed the same stale rate test a thirteenth night, so no valuation and nothing placed; oOh!media (OML) record date passed, only payment on 10 Dec left; AustralianSuper's own RWC voting statement read ahead of tomorrow's meeting; DGL AGM routine, not reopened
+
+Checked:
+- All 19 test files in tests/ pass under python3 -I on the repository's data (before and after tonight's changes).
+- No "Nightly data" commit for 3 Dec, and no scheduled run had started by 9:46pm NZ (the last runs were 63 to 65 on 2 Dec). The desk wrote "Desk run 2026-12-03 21:46 NZ: the 8:17pm job had not landed" to config/run_now.txt and pushed it (d9ad28f). Run 66 started at once (8:46 UTC), fetched rates, SEC filings and prices, then failed at "Engine checks" at 9:48pm NZ on the same check as the last twelve nights: tests/test_hedges.py, "NZ monthly average is not used before its month ends" (0.0298 against FRED's ('2026-10-15', 0.0313), ('2026-11-15', 0.0325)). Nothing saved. The run had finished, so waiting longer could not bring a valuation.
+- The desk again did not change the test (the fix waits for Cam, see the 17 Nov entry). The practice ledger has now missed 17 to 20, 23 to 27 and 30 Nov and 1 to 3 Dec, thirteen sessions. No orders, nothing entered in the ledger; watching only. The November monthly report and the December cash rate still wait on the clerk.
+- reports/data_checks.md is still the 16 Nov one: no price flags. Key dates checked across the deal files: OML's record date (3 Dec) passed since its file was checked, handled below. CNB, EUR and RCT files are for finished deals and are not on the live list.
+
+Live deals:
+- OML (oOh!media, I Squared): Scheme Record Date 5pm Sydney 3 Dec passed as timetabled; no new release found. Holders got the A$0.10 Permitted Dividend on 2 Dec and get A$1.58 scheme cash on 10 Dec. File: stage court_approved to unconditional (the scheme went effective 19 Nov), conditions open cut to the payment, check date 3 Dec; src/deal_files.py --add carried both into the row. Terms unchanged. Source: the 19 Nov release as summarised in the file (Kalkine); searches only tonight.
+- RWC (Reliance Worldwide, Brookfield, meeting 10am 4 Dec Melbourne): read AustralianSuper's own statement of 24 Nov (https://www.australiansuper.com/about-us/newsroom/2026/11/australiansuper-statement-in-relation-to-proposed-reliance-worldwide-takeover): about 18.49% at 20 Nov; intends to vote for in the absence of a superior proposal, while the expert keeps concluding fair and reasonable and the board keeps recommending; may trade at any time. This confirms the 27 Nov entry from a primary source. The row's terms note still said AustralianSuper was "reported to oppose"; changed by hand to its stated support. The file's "In short" brought into line. No FIRB or Ukraine news found. Cash terms unchanged.
+- MPG (Metro Glass, Amari NZ$1.65): no offer document found yet. The Code window for sending it runs to about 16 Dec (NZX notice, https://www.nzx.com/announcements/483704). File unchanged.
+- AUC: record date 4 Dec, implementation 11 Dec unchanged; still no cash election outcome or scale-back figure, src/deal_files.py again reports the file's all-scrip default against the row's all-elect mix, row kept.
+- Nothing new found for AX1, BET, SDF, PPC (meeting 7 Dec; Ingenia binding offers 8 Dec), MEI, CWY, FPR, A11, RTH, GL1, BRI or MYX. Searches only; the ASX and NZX announcement pages were not opened, so "nothing found" is a search result, not proof.
+- No new binding ASX or NZX control deal of A$100m (NZ$20m) or more found. Deal database unchanged, so base rates and odds not rerun. src/deal_monitor.py rerun (prices still the stored 16 Nov closes). US leads watched only (test 9b not passed).
+
+Research watch list (reports/watch_triggers.md is still the 16 Nov one; no new hits; SMG, ATG and ASG stay reopened as marked):
+- DGL (AGM, 3 Dec): all four resolutions passed (Jim Delegat and Phillipa Muir re-elected, director fee pool increase with 76.10%, auditor's pay 100%); the board named Alan Jackson, Phillipa Muir, Gordon MacLeod and Doug McKay independent (TipRanks summary of the NZX results, https://www.tipranks.com/news/company-announcements/delegat-group-shareholders-approve-four-annual-meeting-resolutions; the NZX release itself was not read). Nothing found on the Delegat Holdings transfer of the trust's 66.11%, a buyback or a control move, so the INDEX reopen condition (the restructure turning out not to be internal) is not met. Not reopened.
+- AHC (RTM and CareTech completion, 1 Dec): still no completion announcement found. Not reopened; to look again.
+- Next: RWC meeting 4 Dec; AUC record 4 Dec; PPC meeting 7 Dec; RWC second court 7 Dec; Ingenia binding offers 8 Dec; OML implementation 10 Dec; AUC implementation 11 Dec; MPG offer due by about 16 Dec; BET Phase 2 submissions 16 Dec.
+
+Analysed: no card tonight. With no 3 Dec valuation in the ledger, section 3 bars any card. No research card is "ready" and none is held; no special situation type has passed.
+
+Placed: nothing.
