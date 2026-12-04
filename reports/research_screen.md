@@ -1,8 +1,8 @@
 # Research screen
 
-Run 2026-11-27 19:34 UTC. A shortlist for deep dives (rulebook section 5a), not a buy list: the history tests showed screens alone don't beat the market after costs.
+Run 2026-12-04 19:34 UTC. A shortlist for deep dives (rulebook section 5a), not a buy list: the history tests showed screens alone don't beat the market after costs.
 
-480 ASX shares outside the S&P/ASX 300, tradable at our size and below most funds' radar; 119 NZX shares outside the NZX 20 that trade on most days.
+479 ASX shares outside the S&P/ASX 300, tradable at our size and below most funds' radar; 119 NZX shares outside the NZX 20 that trade on most days.
 
 ## Steady dividend payers (61)
 
@@ -160,7 +160,7 @@ Run 2026-11-27 19:34 UTC. A shortlist for deep dives (rulebook section 5a), not 
 | ASX:BVR | Bellavista Resources Ltd | 0.195 | 42.1 | 299.1 | -62% | -79% | +0% | +0% |
 | ... | 32 more in reports/research_screen.csv | | | | | | | |
 
-## Others (276)
+## Others (275)
 
 | Share | Name | Price | Value (A$m) | Traded a day (A$k) | 12 months | Below high | Dividends, 12 months | Short |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -224,7 +224,7 @@ Run 2026-11-27 19:34 UTC. A shortlist for deep dives (rulebook section 5a), not 
 | ASX:KAN | Kantra Copper Limited | 1.16 | 274.4 | 693.3 | +109% | -8% | -93% | +0% |
 | ASX:GLN | Galan Lithium Limited | 0.215 | 273.5 | 1219.4 | +43% | -61% | +0% | +0% |
 | ASX:CEL | Challenger Gold Limited | 1.57 | 268.9 | 273.6 | -37% | -44% | -95% | +0% |
-| ... | 216 more in reports/research_screen.csv | | | | | | | |
+| ... | 215 more in reports/research_screen.csv | | | | | | | |
 
 ## Listed investment companies and trusts (check the discount to net assets) (32)
 
@@ -267,66 +267,66 @@ Run 2026-11-27 19:34 UTC. A shortlist for deep dives (rulebook section 5a), not 
 
 | Share | Name | Price | Value (A$m) | Traded a day (A$k) | 12 months | Below high | Dividends, 12 months | Short |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| NZX:AFI | Australian Foundation Investment Company | 8.54 |  |  | +1% | -5% |  |  |
-| NZX:AFT | AFT Pharmaceuticals Ltd Ordinary Shares | 4.52 |  |  | +37% | -6% |  |  |
-| NZX:AIR | Air New Zealand Limited (NS) Ordinary Sh | 0.385 |  |  | -38% | -38% |  |  |
-| NZX:ALF | Allied Farmers Limited (NS) Ordinary Sha | 0.605 |  |  | -21% | -27% |  |  |
-| NZX:ANZ | ANZ Group Holdings Limited Ordinary Shar | 48.56 |  |  | +10% | -5% |  |  |
-| NZX:APA | Smart Asia Pacific ETF Units | 3.821 |  |  | +18% | -9% |  |  |
-| NZX:APL | Asset Plus Limited Ordinary Shares | 0.171 |  |  | -24% | -30% |  |  |
-| NZX:ARG | Argosy Property Limited Ordinary Shares | 1.045 |  |  | -16% | -19% |  |  |
-| NZX:ASD | Smart Australian Dividend ETF Units | 2.36 |  |  | +7% | +0% |  |  |
-| NZX:ASF | Smart Australian Financials ETF Units | 13.925 |  |  | +9% | -0% |  |  |
-| NZX:ASP | Smart Australian Property ETF Units | 1.554 |  |  | -7% | -8% |  |  |
-| NZX:ASR | Smart Australian Resources ETF Units | 9.03 |  |  | +24% | -11% |  |  |
-| NZX:AUE | Smart Australian ESG ETF Units | 3.885 |  |  | +27% | -1% |  |  |
-| NZX:AUS | Smart Australian Top 200 ETF Units | 4.479 |  |  | +10% | -0% |  |  |
-| NZX:BGP | Briscoe Group Limited Ordinary Shares | 4.3 |  |  | -20% | -22% |  |  |
-| NZX:BIF | Booster Innovation Fund Units | 1.43 |  |  | +4% | -9% |  |  |
-| NZX:BIT | The Bankers Investment Trust Plc Ordinar | 3.531 |  |  | +16% | -5% |  |  |
-| NZX:BOT | Smart Automation and Robotics ETF Units | 8.051 |  |  | +21% | -12% |  |  |
-| NZX:BPG | Black Pearl Group Limited Ordinary Share | 0.147 |  |  | -87% | -88% |  |  |
-| NZX:BRM | Barramundi Limited Ordinary Shares | 0.482 |  |  | -29% | -30% |  |  |
-| NZX:BRW | Bremworth Limited Ordinary Shares | 0.6 |  |  | -32% | -34% |  |  |
-| NZX:BTC | Smart Bitcoin ETF Units | 2.686 |  |  | -35% | -33% |  |  |
-| NZX:CCC | Cooks Coffee Company Limited Ordinary Sh | 0.133 |  |  | -48% | -55% |  |  |
-| NZX:CDI | CDL Investments New Zealand Limited Ordi | 0.62 |  |  | -22% | -27% |  |  |
-| NZX:CHI | Channel Infrastructure NZ Limited Ordina | 3.31 |  |  | +25% | -8% |  |  |
-| NZX:CMO | The Colonial Motor Company Limited Ordin | 7.05 |  |  | -10% | -18% |  |  |
-| NZX:CO2 | Carbon Fund Units | 1.38 |  |  | +2% | -12% |  |  |
-| NZX:CVT | Comvita Limited Ordinary Shares | 0.76 |  |  | -3% | -8% |  |  |
-| NZX:DGL | Delegat Group Limited Ordinary Shares | 4.3 |  |  | +0% | -9% |  |  |
-| NZX:DIV | Smart NZ Dividend ETF Units | 1.294 |  |  | -2% | -2% |  |  |
-| NZX:EMF | Smart Emerging Markets ETF Units | 2.017 |  |  | +3% | -6% |  |  |
-| NZX:EMG | Smart Emerging Markets ESG ETF Units | 3.897 |  |  | +15% | -11% |  |  |
-| NZX:ERD | EROAD Limited Ordinary Shares | 0.8 |  |  | -54% | -54% |  |  |
-| NZX:ESG | Smart Global ESG ETF Units | 5.321 |  |  | +11% | -3% |  |  |
-| NZX:EUF | Smart Europe ETF Units | 3.182 |  |  | +11% | -1% |  |  |
-| NZX:EUG | Smart Europe ESG ETF Units | 4.989 |  |  | +12% | +0% |  |  |
-| NZX:FCG | Fonterra Co-operative Group Limited (NS) | 5.29 |  |  | -11% | -18% |  |  |
-| NZX:FCT | F&C Investment Trust Ordinary Shares | 8.13 |  |  | -71% | -73% |  |  |
-| NZX:FNZ | Smart NZ Top 50 ETF Units | 3.167 |  |  | -3% | -4% |  |  |
-| NZX:FSF | Fonterra Shareholders' Fund Units | 9.24 |  |  | +12% | -3% |  |  |
-| NZX:GLD | Smart Gold ETF Units | 3.755 |  |  | -6% | -23% |  |  |
-| NZX:GPR | Smart Global Property ETF Units | 2.853 |  |  | +5% | -7% |  |  |
-| NZX:GTK | Gentrack Group Limited Ordinary Shares | 4.63 |  |  | -48% | -57% |  |  |
-| NZX:GXH | Green Cross Health Limited Ordinary Shar | 1.93 |  |  | +105% | -8% |  |  |
-| NZX:HFL | Henderson Far East Income Limited Ordina | 5.99 |  |  | +3% | -10% |  |  |
-| NZX:HGH | Heartland Group Holdings Limited Ordinar | 1.26 |  |  | +16% | -2% |  |  |
-| NZX:HLG | Hallenstein Glasson Holdings Limited Ord | 14.25 |  |  | +44% | -7% |  |  |
-| NZX:IKE | ikeGPS Group Limited Ordinary Shares | 0.895 |  |  | -6% | -32% |  |  |
-| NZX:INF | Smart Global Infrastructure ETF Units | 3.241 |  |  | +8% | -3% |  |  |
-| NZX:IPL | Investore Property Limited (NS) Ordinary | 1.04 |  |  | -17% | -16% |  |  |
-| NZX:JPN | Smart Japan ESG ETF Units | 3.841 |  |  | +16% | -7% |  |  |
-| NZX:KFL | Kingfish Limited Ordinary Shares | 1.118 |  |  | -16% | -17% |  |  |
-| NZX:KMD | KMD Brands Limited Ordinary Shares | 2.54 |  |  | +776% | +0% |  |  |
-| NZX:KPG | Kiwi Property Group Limited Ordinary Sha | 0.94 |  |  | -12% | -14% |  |  |
-| NZX:LIV | Smart Healthcare Innovation ETF Units | 4.474 |  |  | +31% | -2% |  |  |
-| NZX:MCK | Millennium & Copthorne Hotels NZ Limited | 3.12 |  |  | +11% | -13% |  |  |
-| NZX:MDZ | Smart NZ Mid Cap ETF Units | 5.852 |  |  | -8% | -8% |  |  |
-| NZX:MFB | My Food Bag Group Limited Ordinary Share | 0.32 |  |  | +36% | +0% |  |  |
-| NZX:MHJ | Michael Hill International Ltd Ordinary  | 0.42 |  |  | +9% | -24% |  |  |
-| NZX:MLN | Marlin Global Limited Ordinary Shares | 0.74 |  |  | -22% | -23% |  |  |
+| NZX:AFI | Australian Foundation Investment Company | 8.7 |  |  | +6% | -3% |  |  |
+| NZX:AFT | AFT Pharmaceuticals Ltd Ordinary Shares | 5.3 |  |  | +51% | +0% |  |  |
+| NZX:AGL | Accordant Group Limited Ordinary Shares | 0.119 |  |  | -53% | -64% |  |  |
+| NZX:AIR | Air New Zealand Limited (NS) Ordinary Sh | 0.395 |  |  | -34% | -34% |  |  |
+| NZX:ALF | Allied Farmers Limited (NS) Ordinary Sha | 0.68 |  |  | -11% | -18% |  |  |
+| NZX:ANZ | ANZ Group Holdings Limited Ordinary Shar | 50.05 |  |  | +28% | -2% |  |  |
+| NZX:APA | Smart Asia Pacific ETF Units | 3.868 |  |  | +24% | -8% |  |  |
+| NZX:APL | Asset Plus Limited Ordinary Shares | 0.175 |  |  | -17% | -19% |  |  |
+| NZX:ARG | Argosy Property Limited Ordinary Shares | 1.04 |  |  | -18% | -17% |  |  |
+| NZX:ASD | Smart Australian Dividend ETF Units | 2.34 |  |  | +12% | -1% |  |  |
+| NZX:ASF | Smart Australian Financials ETF Units | 14.12 |  |  | +21% | +0% |  |  |
+| NZX:ASP | Smart Australian Property ETF Units | 1.551 |  |  | -5% | -7% |  |  |
+| NZX:ASR | Smart Australian Resources ETF Units | 8.886 |  |  | +24% | -12% |  |  |
+| NZX:AUE | Smart Australian ESG ETF Units | 3.86 |  |  | +20% | -1% |  |  |
+| NZX:AUS | Smart Australian Top 200 ETF Units | 4.44 |  |  | +15% | -1% |  |  |
+| NZX:BGP | Briscoe Group Limited Ordinary Shares | 3.98 |  |  | -25% | -24% |  |  |
+| NZX:BIF | Booster Innovation Fund Units | 1.445 |  |  | +5% | -8% |  |  |
+| NZX:BIT | The Bankers Investment Trust Plc Ordinar | 3.52 |  |  | +14% | -5% |  |  |
+| NZX:BOT | Smart Automation and Robotics ETF Units | 7.78 |  |  | +23% | -15% |  |  |
+| NZX:BRM | Barramundi Limited Ordinary Shares | 0.481 |  |  | -29% | -30% |  |  |
+| NZX:BRW | Bremworth Limited Ordinary Shares | 0.49 |  |  | -46% | -46% |  |  |
+| NZX:BTC | Smart Bitcoin ETF Units | 2.376 |  |  | -28% | -35% |  |  |
+| NZX:CCC | Cooks Coffee Company Limited Ordinary Sh | 0.131 |  |  | -42% | -56% |  |  |
+| NZX:CDI | CDL Investments New Zealand Limited Ordi | 0.585 |  |  | -25% | -31% |  |  |
+| NZX:CHI | Channel Infrastructure NZ Limited Ordina | 3.13 |  |  | +17% | -13% |  |  |
+| NZX:CMO | The Colonial Motor Company Limited Ordin | 7.1 |  |  | -15% | -17% |  |  |
+| NZX:CO2 | Carbon Fund Units | 1.37 |  |  | +15% | -12% |  |  |
+| NZX:CVT | Comvita Limited Ordinary Shares | 0.76 |  |  | +45% | -8% |  |  |
+| NZX:DGL | Delegat Group Limited Ordinary Shares | 4.84 |  |  | +7% | +0% |  |  |
+| NZX:DIV | Smart NZ Dividend ETF Units | 1.26 |  |  | -2% | -4% |  |  |
+| NZX:EMF | Smart Emerging Markets ETF Units | 2.001 |  |  | +9% | -7% |  |  |
+| NZX:EMG | Smart Emerging Markets ESG ETF Units | 3.868 |  |  | +16% | -12% |  |  |
+| NZX:ERD | EROAD Limited Ordinary Shares | 0.845 |  |  | -42% | -40% |  |  |
+| NZX:ESG | Smart Global ESG ETF Units | 5.248 |  |  | +12% | -4% |  |  |
+| NZX:EUF | Smart Europe ETF Units | 3.184 |  |  | +13% | -1% |  |  |
+| NZX:EUG | Smart Europe ESG ETF Units | 4.948 |  |  | +13% | -1% |  |  |
+| NZX:FCG | Fonterra Co-operative Group Limited (NS) | 5.31 |  |  | -10% | -18% |  |  |
+| NZX:FCT | F&C Investment Trust Ordinary Shares | 7.95 |  |  | -72% | -74% |  |  |
+| NZX:FNZ | Smart NZ Top 50 ETF Units | 3.097 |  |  | -4% | -5% |  |  |
+| NZX:FSF | Fonterra Shareholders' Fund Units | 8.73 |  |  | +13% | -8% |  |  |
+| NZX:GLD | Smart Gold ETF Units | 3.566 |  |  | -10% | -27% |  |  |
+| NZX:GPR | Smart Global Property ETF Units | 2.777 |  |  | -0% | -10% |  |  |
+| NZX:GTK | Gentrack Group Limited Ordinary Shares | 5.41 |  |  | -49% | -47% |  |  |
+| NZX:GXH | Green Cross Health Limited Ordinary Shar | 1.89 |  |  | +73% | -10% |  |  |
+| NZX:HFL | Henderson Far East Income Limited Ordina | 6.0 |  |  | +5% | -10% |  |  |
+| NZX:HGH | Heartland Group Holdings Limited Ordinar | 1.25 |  |  | +15% | -5% |  |  |
+| NZX:HLG | Hallenstein Glasson Holdings Limited Ord | 13.55 |  |  | +40% | -11% |  |  |
+| NZX:IKE | ikeGPS Group Limited Ordinary Shares | 0.88 |  |  | -23% | -33% |  |  |
+| NZX:INF | Smart Global Infrastructure ETF Units | 3.252 |  |  | +7% | -3% |  |  |
+| NZX:IPL | Investore Property Limited (NS) Ordinary | 1.02 |  |  | -14% | -16% |  |  |
+| NZX:JPN | Smart Japan ESG ETF Units | 3.91 |  |  | +22% | -5% |  |  |
+| NZX:KFL | Kingfish Limited Ordinary Shares | 1.141 |  |  | -15% | -15% |  |  |
+| NZX:KMD | KMD Brands Limited Ordinary Shares | 2.17 |  |  | +675% | -15% |  |  |
+| NZX:KPG | Kiwi Property Group Limited Ordinary Sha | 0.92 |  |  | -15% | -15% |  |  |
+| NZX:LIV | Smart Healthcare Innovation ETF Units | 4.67 |  |  | +30% | +0% |  |  |
+| NZX:MCK | Millennium & Copthorne Hotels NZ Limited | 3.09 |  |  | +8% | -14% |  |  |
+| NZX:MDZ | Smart NZ Mid Cap ETF Units | 5.695 |  |  | -8% | -10% |  |  |
+| NZX:MFB | My Food Bag Group Limited Ordinary Share | 0.295 |  |  | +20% | -9% |  |  |
+| NZX:MHJ | Michael Hill International Ltd Ordinary  | 0.405 |  |  | +3% | -26% |  |  |
+| NZX:MLN | Marlin Global Limited Ordinary Shares | 0.698 |  |  | -26% | -27% |  |  |
 | ... | 59 more in reports/research_screen.csv | | | | | | | |
 
 Notes: market value only where ASIC's daily files give a share count; dividends from Norgate's total-return series; NZX shows price facts only (the feed has no volumes or dividends). Gaming, wagering and racing names wait for Cam's excluded list.

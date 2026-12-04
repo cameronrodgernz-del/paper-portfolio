@@ -1,121 +1,121 @@
-# Research candidates, 28 November 2026
+# Research candidates, 5 December 2026
 
 The weekly research sweep (rulebook section 5a, docs/RESEARCH_TASK.md). Places to look for the next company, not buy signals: one company is chosen in chat, then the case for, the case against, the debate and Cam's decision. This is a simulation and not financial advice.
 
 Data dates:
-- ASX screen: Norgate's whole-market export as of 30 October 2026 (29 days old, inside the six-week limit). It passes six weeks on 11 December, so it needs refreshing before the sweep of 12 December. ASIC share counts and shorts come with it.
-- NZX screen: closes to 13 November 2026. The exchanges' company data was fetched again on 28 November (tools/research_company_data.py, 472 ASX companies and 76 NZX instruments, no refusals).
-- Prices quoted below: the ASX's own company data (last trade at 27 November) and NZX closes of 27 November. The stored closes in data/prices still stop at 16 November because the nightly job has failed its rate test since 17 November.
-- Sweep: reports/research_sweep.md, run dated 28 November so that this week's headlines count: 599 on the screen, 242 tagged. Ranking: reports/research_rank.md (250 ranked, 35 special situations). Substantial holder builds are from the last run of tools/holder_notices.py, not refreshed this week.
-- Announcements read from the ASX announcements pages and the NZX announcements API on 28 November 2026 (NZ time). The same sixteen NZX company lists as last week returned HTTP 403 and were not retried (research/picks/INDEX.md, note 14).
+- ASX screen: Norgate's whole-market export as of 30 October 2026 (36 days old, inside the six-week limit today). It passes six weeks on 11 December, so it needs refreshing before the sweep of 12 December. ASIC share counts and shorts come with it.
+- NZX screen: closes to 13 November 2026. The exchanges' company data was fetched again on 5 December (tools/research_company_data.py, 371 ASX companies and 76 NZX instruments, no refusals).
+- Prices quoted below: the ASX's own company data (last trade on 4 December) and NZX closes of 4 December. The stored closes in data/prices still stop at 16 November because the nightly job has failed its rate test since 17 November.
+- Sweep: reports/research_sweep.md, 598 on the screen, 239 tagged, 29 software companies left out. Ranking: reports/research_rank.md (251 ranked, 35 special situations). Substantial holder builds are from the last run of tools/holder_notices.py, not refreshed this week.
+- Announcements read from the ASX announcements pages, the NZX announcements pages and the NZX API on 5 December 2026 (NZ time).
 
-No watch-list company was newly reopened this week (INDEX.md note 14). Closest: Stride (SPG) set out a plan on 26 November to sell assets to prove its NZ$1.67 NTA against a NZ$1.06 price and to consider a capital return ([NZX 484462](https://www.nzx.com/announcements/484462)); its file reopens on a sale near book, a buyback or a return, and a plan is none of those yet. Monash IVF (MVF) closed below its A$0.665 trigger but said FY27 profit will be "materially below FY26", the exception in its file ([CEO address, 26 Nov](https://announcements.asx.com.au/asxpdf/20261126/pdf/0773m0202y9nh2.pdf)).
+Two watch-list companies reopened this week, both on a price hit with the rest of their file's conditions met: Dusk Group (DSK) at A$0.68 and My Food Bag (MFB) at NZ$0.29 (research/picks/INDEX.md, note 15). Two more hit their prices but don't reopen: Helloworld (HLO, A$1.27) because Flight Centre is down 12% since 6 November, so the fall is the sector's; and Oceania (OCA, NZ$0.53) because the fall followed the hung election count, which the file says needs a re-run first.
 
-Left out on the rules or on reading: live deal targets (the deal sleeve's list), Cam's excluded list (empty, confirmed 8 Nov), software, and companies deep-dived since late August unless reopened or moved 15% or more. Most of the top 30 are again explorers, developers and drug companies that have raised money while losing it (Lotus, True North Copper, Kalamazoo, Caspin, Recce, Starpharma, Forrestania); their bad case is another raising and there's no floor. This week's director notices in the top 50 were mostly plan issues, not buys: Starpharma ([Maley, performance rights](https://announcements.asx.com.au/asxpdf/20261124/pdf/076zy4gvwskmm2.pdf)), Airtasker ([rights for fees](https://announcements.asx.com.au/asxpdf/20261123/pdf/076yp62dx7l3b5.pdf)), Orthocell ([performance rights](https://announcements.asx.com.au/asxpdf/20261127/pdf/0775z4f16vh39l.pdf)) and Cettire (below). Murray Cod (MCA) drops off: its AGM showed operating cash burn of A$26.6m in FY26 against A$4.1m of cash at June ([AGM presentation, 26 Nov](https://announcements.asx.com.au/asxpdf/20261126/pdf/0774289f7swkw1.pdf)), so its bad case is another raising whatever the director paid. Steel & Tube (NZX:STU, NZ$0.26) returned to a small positive normalised EBIT in July to October, but net debt of NZ$55.8m at 31 October is more than the shares are worth ([ASM presentation, 23 Nov](https://www.nzx.com/announcements/484243)); not kept for now.
+Left out on the rules or on reading: live deal targets (the deal sleeve's list), Cam's excluded list (empty, confirmed 8 Nov), software, and companies deep-dived since early September unless reopened or moved 15% or more. Most of the top 30 are again explorers, developers and drug companies that have raised money while losing it (Peninsula, Lotus, True North Copper, Recce, Starpharma, Kalamazoo, Caspin, Proteomics); their bad case is another raising and there's no floor. Director notices in the top 50 this week were mostly plan issues: SomnoMed's four were options approved at the AGM ([Borg](https://announcements.asx.com.au/asxpdf/20261204/pdf/077h73byv8xhrf.pdf), [Gisz](https://announcements.asx.com.au/asxpdf/20261204/pdf/077h6pdgnd37fc.pdf)), Oneview's were RSU vestings ([Asaria](https://announcements.asx.com.au/asxpdf/20261201/pdf/077brq9y9xck0w.pdf)), Forrestania's were performance rights ([Geraghty](https://announcements.asx.com.au/asxpdf/20261201/pdf/077bmf1t5k3y0g.pdf)), Caspin's the same ([Tremain](https://announcements.asx.com.au/asxpdf/20261203/pdf/077fh547p8kydc.pdf)). The exception is Vysarn (VYS, A$0.62, about A$376m): two directors bought about A$143,000 on market at about A$0.613 after the 27 November AGM ([Hutchinson](https://announcements.asx.com.au/asxpdf/20261130/pdf/07775yk6stt52t.pdf), [Dropulich](https://announcements.asx.com.au/asxpdf/20261130/pdf/0777vt2c77gqt2.pdf)), but at about 25 times FY26 profit of A$15.1m ([FY26 results](https://announcements.asx.com.au/asxpdf/20260826/pdf/0736tcs4t7tqhg.pdf)) the buying is the only signal and there's no floor, so it's noted, not kept. Aeris (AIS, A$0.325), NTAW (NTD, A$0.18) and Duxton Farms (DBF, A$0.30) drop off to make room for the two reopened names and PEXA; none had news this week.
 
-One to watch next week: Ramsay Health Care's demerger of its 52.79% of Ramsay Santé became effective on 27 November, and Ramsay Santé CDIs trade on the ASX from 1 December, normally from 10 December ([RHC, 27 Nov](https://announcements.asx.com.au/asxpdf/20261127/pdf/07756g38jcw7x5.pdf)). Australian holders receiving a French hospital group's CDIs are classic forced sellers. It isn't kept yet: it has no ASX price, and its net financial debt was €3.73bn (€1.79bn before leases, 5.1 times EBITDA) at September ([1Q FY27 update](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769knrwdgrtdp.pdf)), so a bad case with no floor is likely. The Paul Ramsay Foundation also sold RHC shares in a block trade, down to 9.32% ([26 Nov](https://announcements.asx.com.au/asxpdf/20261126/pdf/07734lcwfh3p85.pdf)).
+Also seen this week: Ramsay Santé CDIs (RGS) began trading on the ASX on 1 December ([ASX notice, 30 Nov](https://announcements.asx.com.au/asxpdf/20261130/pdf/07783x6bmyl01c.pdf)) and last traded A$3.00. Australian holders handed a French hospital group are natural sellers, but last week's reason still stands: net financial debt of about €3.7bn against a small equity value means no floor. Not kept.
 
-## 1. ASX:ATG, Articore Group (reopened)
+## 1. ASX:DSK, Dusk Group (reopened this week)
 
-- Price A$0.33, market value about A$97m ([ASX company data](https://asx.api.markitdigital.com/asx-research/1.0/companies/ATG/header)).
-- Where found: the watch list. It closed at its A$0.345 trigger on 10 November and the evening desk marked it reopened (research/picks/INDEX.md). There has still been no announcement since 14 November (the ASX's 2026 list for ATG); the price is up 5% on the week but below the trigger.
-- Why the price could be wrong: on the deep dive's own outcomes (A$0.22, A$0.39, A$0.55 at 30%, 50%, 20%) the expected price is about A$0.37, some 12% above today's before costs, with no company news behind the fall.
-- Hard floor: none. The A$40.5m of cash is all float (free cash about minus A$5.2m at June 2026, research/picks/ATG.md). At A$0.33 the bad case is 33% below the price, still just outside the value test.
+- Price A$0.68, market value about A$42m on 62.3m shares ([ASX company data](https://asx.api.markitdigital.com/asx-research/1.0/companies/DSK/header)).
+- Where found: the watch list. The last trade on 4 December, A$0.68, is at the deep dive's trigger (research/picks/DSK.md, written at A$0.72 on 8 Nov), and nothing worse has been announced: a new director with retail finance experience ([16 Nov](https://announcements.asx.com.au/asxpdf/20261116/pdf/076n23h98v8r98.pdf)) and the CFO's resignation, effective 22 January 2027, with the senior finance manager stepping up as interim CFO ([26 Nov](https://announcements.asx.com.au/asxpdf/20261126/pdf/0773tpqw55zkxt.pdf)). Nothing on the ACCC case.
+- Why the price could be wrong: the file's own outcomes (A$0.48, A$0.75, A$1.02 at 30%, 50%, 20%) give about A$0.72, so at A$0.68 the expected gain clears the minimum with nothing else changing; the selling has come with no trading news.
+- Hard floor: partly. Net cash of about A$17.3m at June 2026 after the final dividend, about 28c a share, less the ACCC button battery penalty, which the file puts at about A$8m with costs (A$4m to A$14m), each A$1m being 1.6c a share (research/picks/DSK.md, from the FY26 accounts).
+- What Cam might read better: a multi-site specialty retailer going into its Christmas half; whether like-for-like growth of 7.2% to mid-October carries through, and how much a CFO leaving a month after Christmas says about the half.
+- The question: does the Christmas half come in at the middling case or better (about 9% growth in first-half profit), with a penalty near A$8m rather than City Beach's A$14m?
+
+## 2. NZX:MFB, My Food Bag (reopened this week)
+
+- Price NZ$0.29, market value about NZ$74m on 254.5m shares (NZX close of 4 December).
+- Where found: the watch list. The close of NZ$0.29 on 4 December is at the trigger, inside the month after an in-line 1H27 result: revenue NZ$89.0m (+4.3%), EBITDA NZ$8.0m (+11.4%), NPAT NZ$3.0m, free cash flow NZ$5.8m, all bank debt repaid with NZ$1.0m cash at 30 September ([1H27 release, 19 Nov](https://www.nzx.com/announcements/483956)). The 0.9c interim went ex on 30 November, which explains part of the fall from 32c. No announcement since.
+- Why the price could be wrong: the deep dive's middling value was NZ$0.305 plus dividends (research/picks/NZ_MFB.md), and the half that followed it was at the top of the middling case on cash, so the price has moved down while the business did what the file needed.
+- Hard floor: none in the assets; no bank debt and NZ$1.0m of cash at 30 September. The old chair and the new chair bought at 25c to 26c in November 2025 (research/picks/NZ_MFB.md).
+- What Cam might read better: a New Zealand consumer subscription business; whether customer numbers and order values hold as household budgets stay tight, and how far price competition from supermarkets' own meal ranges reaches.
+- The question: at 29c, does the business on its first-half run rate (free cash flow of NZ$5.8m in the half) clear the value test, and would a capital return in 2027 be paid from cash or from new borrowing?
+
+## 3. ASX:ATG, Articore Group (reopened 10 November)
+
+- Price A$0.335, market value about A$100m ([ASX company data](https://asx.api.markitdigital.com/asx-research/1.0/companies/ATG/header)).
+- Where found: the watch list. It closed at its A$0.345 trigger on 10 November and the evening desk marked it reopened (research/picks/INDEX.md). Still no announcement since 14 November; the price is up 2% on the week and below the trigger.
+- Why the price could be wrong: on the deep dive's own outcomes (A$0.22, A$0.39, A$0.55 at 30%, 50%, 20%) the expected price is about A$0.37, some 10% above today's before costs, with no company news behind the fall.
+- Hard floor: none. The A$40.5m of cash is all float (free cash about minus A$5.2m at June 2026, research/picks/ATG.md). The bad case is about 34% below the price, still just outside the value test.
 - What Cam might read better: an online marketplace (Redbubble, TeePublic) whose profit comes from cost cuts rather than sales; whether cutting paid marketing is shrinking the customer base.
-- The question: is gross profit after paid marketing holding at -4% to +3% in constant currency through the Christmas quarter? The reopen means the deep dive is re-run against today's price and the file's conditions; it is not re-run here.
+- The question: is gross profit after paid marketing holding at -4% to +3% in constant currency through the Christmas quarter? The reopen means the deep dive is re-run against today's price; it is not re-run here.
 
-## 2. ASX:SMG, Seven Media Group, formerly Southern Cross Media (reopened)
+## 4. ASX:ASG, Autosports Group (reopened 21 November)
 
-- Price A$0.415, market value about A$192m ([ASX company data](https://asx.api.markitdigital.com/asx-research/1.0/companies/SMG/header)).
-- Where found: the watch list. It closed A$0.44 on 16 November, at its trigger, and the evening desk marked it reopened on 17 November (research/desk_log.md). Nothing has been announced since the plan paperwork of 20 November ([Appendix 3Y, 20 Nov](https://announcements.asx.com.au/asxpdf/20261120/pdf/076vwsc9ndzv0l.pdf)).
-- Why the price could be wrong: the deep dive's outcomes (A$0.30, A$0.46, A$0.66 at 30%, 45%, 25%) give an expected price of about A$0.46, about 11% above today's before costs, with the Stokes group at 23.19% and able to buy another 3% from about 17 February 2027 (research/picks/SXL.md).
-- Hard floor: none. Net debt is about A$363m against the A$192m market value, so each A$10m of EBITDA is worth about 8.4c a share either way.
-- What Cam might read better: radio and regional TV under the limits on wagering advertising from 1 January 2027, a rule change in Cam's own field.
-- The question: does the cost programme hold first-half EBITDA at A$96m or more (the file's close-out level) against a shrinking TV ad market and the end of Google news payments?
-
-## 3. ASX:ASG, Autosports Group (reopened)
-
-- Price A$0.88, market value about A$190m ([ASX company data](https://asx.api.markitdigital.com/asx-research/1.0/companies/ASG/header)).
-- Where found: the watch list, reopened on 21 November when the AGM gave H1 FY27 revenue of A$1.70bn to A$1.75bn and no profit figure ([AGM addresses, 20 Nov](https://announcements.asx.com.au/asxpdf/20261120/pdf/076ty2jd0cjwxt.pdf)). The price fell 9% this week with no ASG announcement. What changed is a peer: on 23 November Peter Warren said it expects an underlying loss before tax of A$9.5m to A$11.5m for the same half, from lower new-car gross profit per unit as new brands cut prices, over-stocking, buyers trading down and A$3m more interest ([PWR trading update](https://announcements.asx.com.au/asxpdf/20261123/pdf/076xmwpxsn7x5v.pdf)).
-- Why the price could be wrong: on the file's cautious chances (40% A$0.60, 45% A$1.23, 15% A$1.88) the expected price is about A$1.08, some 23% above today's before costs, if prestige brands hold up better than the volume dealers Peter Warren mostly sells.
+- Price A$0.825, market value about A$179m ([ASX company data](https://asx.api.markitdigital.com/asx-research/1.0/companies/ASG/header)).
+- Where found: the watch list, reopened on 21 November when the AGM gave H1 FY27 revenue of A$1.70bn to A$1.75bn and no profit figure ([AGM addresses, 20 Nov](https://announcements.asx.com.au/asxpdf/20261120/pdf/076ty2jd0cjwxt.pdf)). Down another 6% this week. The only releases were the CEO's performance rights from the AGM ([Appendix 3Y, 3 Dec](https://announcements.asx.com.au/asxpdf/20261203/pdf/077fmchhgv2h3r.pdf)) and a 5.24% holding that came to Channel Capital through its merger with Fidante, not a purchase ([form 603, 2 Dec](https://announcements.asx.com.au/asxpdf/20261202/pdf/077dd3mvknpk8z.pdf)). The Pagent family's 105.6m shares (about half the company) are unchanged.
+- Why the price could be wrong: on the file's cautious chances (40% A$0.60, 45% A$1.23, 15% A$1.88) the expected price is about A$1.08, some 31% above today's before costs, if prestige brands hold up better than the volume dealers Peter Warren mostly sells.
 - Hard floor: none, and debt is the risk: each 0.25% on rates costs about A$3m a year in interest (the AGM addresses).
-- What Cam might read better: a multi-site prestige car dealership network, his own ground: whether Peter Warren's problem (Chinese entrants pricing hard, stock building up) reaches the prestige end, and whether ASG's stock clearance at "temporary gross margin costs" is the same disease.
-- The question: is H1 normalised profit above or below A$20m? Below it, the file's kill condition applies, and Peter Warren's warning makes below more likely than it was a week ago.
+- What Cam might read better: a multi-site prestige car dealership network, his own ground: whether Peter Warren's problem (an expected H1 loss before tax of A$9.5m to A$11.5m from Chinese entrants pricing hard and stock building up, [PWR, 23 Nov](https://announcements.asx.com.au/asxpdf/20261123/pdf/076xmwpxsn7x5v.pdf)) reaches the prestige end.
+- The question: is H1 normalised profit above or below A$20m? Below it, the file's kill condition applies.
 
-## 4. ASX:CTT, Cettire
+## 5. ASX:SMG, Seven Media Group, formerly Southern Cross Media (reopened 17 November)
 
-- Price A$0.23, market value about A$82m ([ASX company data](https://asx.api.markitdigital.com/asx-research/1.0/companies/CTT/header)).
-- Where found: the sweep's third name (director buying after a 66% fall; the founder building a stake). Four months to October: sales revenue A$246.2m (+15%), delivered margin 17.1% (15.3%), adjusted EBITDA A$6.9m (A$4.6m), net cash A$27m and no debt ([trading update, 18 Nov](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qrvvjkh5s12.pdf)). Founder Dean Mintz bought 11,437,140 shares on market on 30 September at about A$0.239 ([Appendix 3Y](https://announcements.asx.com.au/asxpdf/20261001/pdf/074t79swqmz54w.pdf)), taking him to about 39%. This week's notice is a plan issue, not a buy: 30,499,056 performance rights approved by holders, his 148,620,065 shares unchanged ([Appendix 3Y, 27 Nov](https://announcements.asx.com.au/asxpdf/20261127/pdf/077611tncg58wx.pdf)).
-- Why the price could be wrong: the shares sit below what the founder paid two months ago, after an update showing higher margins and profit, with net cash about a third of the market value.
-- Hard floor: net cash A$27m (33% of the market value), plus a non-binding term sheet to factor €16.1m of VAT receivable for at least €13.7m, about A$22m ([market update, 29 Sep](https://announcements.asx.com.au/asxpdf/20260929/pdf/074p9zw6s7pq29.pdf)); the founder's own price, about A$0.239.
-- What Cam might read better: online luxury retail and how far discounting, returns and duties eat margin, now with US sales down 3% and paid acquisition up to 5.9% of sales.
-- The question: did the market sell on the cash (A$41m a year earlier, A$27m now) and the US, and is Mintz, at 39% and allowed to add 3% from about April 2027, the likely buyer of the company at a low price?
+- Price A$0.41, market value about A$201m ([ASX company data](https://asx.api.markitdigital.com/asx-research/1.0/companies/SMG/header)).
+- Where found: the watch list. It closed A$0.44 on 16 November, at its trigger, and the evening desk marked it reopened on 17 November (research/desk_log.md). Nothing has been announced since the plan paperwork of 20 November ([Appendix 3Y](https://announcements.asx.com.au/asxpdf/20261120/pdf/076vwsc9ndzv0l.pdf)).
+- Why the price could be wrong: the deep dive's outcomes (A$0.30, A$0.46, A$0.66 at 30%, 45%, 25%) give about A$0.46, some 12% above today's before costs, with the Stokes group at 23.19% and able to buy another 3% from about 17 February 2027 (research/picks/SXL.md).
+- Hard floor: none. Net debt is about A$363m against the market value, so each A$10m of EBITDA is worth about 8.4c a share either way.
+- What Cam might read better: radio and regional TV under the limits on wagering advertising from 1 January 2027, a rule change in his own field.
+- The question: does the cost programme hold first-half EBITDA at A$96m or more against a shrinking TV ad market and the end of Google news payments?
 
-## 5. ASX:GEM, G8 Education (a special situation)
+## 6. ASX:PXA, PEXA Group (new this week)
 
-- Price A$0.165, market value about A$121m ([ASX company data](https://asx.api.markitdigital.com/asx-research/1.0/companies/GEM/header)).
-- Where found: the news of 12 November, still the biggest gap on the list. G8 received a non-binding A$0.26 cash scheme proposal from Majority Capital Partners with a scrip option, bank and equity commitment letters and up to six weeks' exclusivity, and the directors intend to recommend a binding deal ([process deed](https://announcements.asx.com.au/asxpdf/20261112/pdf/076j2yjqrjg2r6.pdf)); Allan Gray, manager of 19.59%, supports it ([13 Nov](https://announcements.asx.com.au/asxpdf/20261113/pdf/076kwhtf32hxfv.pdf)). Nothing has been announced since. Not binding, so not in the deal sleeve.
-- Why the price could be wrong: at A$0.165 against A$0.26 the market prices roughly a 45% chance of a binding deal (taking the 8 Nov deep dive's middling A$0.09 as "nothing happens"), with the board and the largest holder on side and exclusivity running to about 24 December.
-- Hard floor: none in the assets (A$0.04 to A$0.20 on its own, research/picks/GEM.md). The deep dive is within three months, but the price is about 65% above the A$0.10 it was written at, so it qualifies.
+- Price A$6.51, market value about A$1.14bn on 175.9m shares ([ASX company data](https://asx.api.markitdigital.com/asx-research/1.0/companies/PXA/header)); 59% below its 52-week high of A$16.05.
+- Where found: two of the places at once. A rule change: IPART's final report on electronic lodgement fees recommends cutting PEXA Exchange's regulated revenue by about 16%, about A$50m a year from FY28, moderated from the draft's 20% (A$70m); ARNECC decides in the second half of FY27 ([PEXA, 18 Nov](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qhyvxz312ml.pdf)). And a forced seller: S&P removes PEXA from the S&P/ASX 200 before the open on 21 December ([S&P DJI, 4 Dec](https://announcements.asx.com.au/asxpdf/20261204/pdf/077h7yjldggg1d.pdf)). On the other side, First Sentier became a substantial holder with 5.22% on 18 November, the day the report came out ([form 603](https://announcements.asx.com.au/asxpdf/20261120/pdf/076w72vcsr68xk.pdf)). The CEO's only notice this week is performance rights ([2 Dec](https://announcements.asx.com.au/asxpdf/20261202/pdf/077c6xjn2s9dg9.pdf)). It sits inside the S&P/ASX 300, so the screen doesn't see it.
+- Why the price could be wrong: index funds must sell a regulated monopoly (90% of Australian property settlements) into 21 December after the fee cut is already public and smaller than the draft, while transfer volumes are at a cyclical low (1Q27 transfers down 15.2%, [trading update, 11 Nov](https://announcements.asx.com.au/asxpdf/20261111/pdf/076gg2t2yjc7wz.pdf)).
+- Hard floor: none in assets. FY26 group EBITDA was A$151.7m, free cash flow A$93.5m, net debt 1.0 times EBITDA ([FY26 results](https://announcements.asx.com.au/asxpdf/20260828/pdf/073cr30kn9sfbq.pdf)), so the market value is about 12 times last year's free cash before the fee cut.
+- What Cam might read better: a regulated business facing a price review, his own ground: how ARNECC and the state registrars usually treat an IPART recommendation, and whether PEXA's argument against a building-block method for a digital platform gets anywhere.
+- The question: what does PEXA Exchange earn after ARNECC's decision and a normal year of transfers, and is the A$50m cut the worst case or the starting point?
+
+## 7. ASX:GEM, G8 Education (a special situation)
+
+- Price A$0.175, market value about A$129m ([ASX company data](https://asx.api.markitdigital.com/asx-research/1.0/companies/GEM/header)).
+- Where found: the news of 12 November. G8 received a non-binding A$0.26 cash scheme proposal from Majority Capital Partners with bank and equity commitment letters and up to six weeks' exclusivity, and the directors intend to recommend a binding deal ([process deed](https://announcements.asx.com.au/asxpdf/20261112/pdf/076j2yjqrjg2r6.pdf)); Allan Gray, manager of 19.59%, supports it ([13 Nov](https://announcements.asx.com.au/asxpdf/20261113/pdf/076kwhtf32hxfv.pdf)). Nothing announced since. Not binding, so not in the deal sleeve.
+- Why the price could be wrong: at A$0.175 against A$0.26 the market prices about a 50% chance of a binding deal (taking the 8 Nov deep dive's middling A$0.09 as "nothing happens"), with the board and the largest holder on side and exclusivity running to about 24 December.
+- Hard floor: none in the assets (A$0.04 to A$0.20 on its own, research/picks/GEM.md). The deep dive is within three months, but the price is 75% above the A$0.10 it was written at, so it qualifies.
 - What Cam might read better: a regulated childcare network with a Fair Work Ombudsman case and covenant waivers: what a buyer's due diligence will find in occupancy, wages and the regulator's view.
 - The question: what are the odds Majority Capital signs at or near A$0.26 by the end of exclusivity, and where does G8 trade if it walks away?
 
-## 6. NZX:WHS, The Warehouse Group
+## 8. ASX:CTT, Cettire
 
-- Price NZ$0.705, market value about NZ$244m (NZX close of 27 November; about 346m shares).
-- Where found: NZX announcements and Cam's own ground. The Q1 FY27 update showed group sales NZ$678.8m (+0.7%) and gross margin 33.5% (+110 points) ([NZX 483608, 13 Nov](https://www.nzx.com/announcements/483608)). This week's annual meeting added the full-year base and the plans for cash: FY26 operating profit NZ$22.6m (from NZ$1.3m) on NZ$3,027.6m of sales, cost of doing business down NZ$29.8m, a new dividend policy and the intention to consider resuming dividends for FY27, with imputation credits able to fully impute about 80 cents a share of future dividends ([NZX 484561, 27 Nov](https://www.nzx.com/announcements/484561)).
-- Why the price could be wrong: the market values a NZ$3bn-a-year retailer at about 8% of sales on a thin profit, while each point of gross margin on that sales base is worth roughly NZ$30m a year before costs, and its imputation credits could fully impute about 80 cents a share of future dividends, more than the share price.
+- Price A$0.26, market value about A$111m ([ASX company data](https://asx.api.markitdigital.com/asx-research/1.0/companies/CTT/header)).
+- Where found: the sweep's second name (director buying after a 66% fall; the founder building a stake). Four months to October: sales revenue A$246.2m (+15%), delivered margin 17.1%, adjusted EBITDA A$6.9m, net cash A$27m and no debt ([trading update, 18 Nov](https://announcements.asx.com.au/asxpdf/20261118/pdf/076qrvvjkh5s12.pdf)). Founder Dean Mintz bought 11,437,140 shares on market on 30 September at about A$0.239 ([Appendix 3Y](https://announcements.asx.com.au/asxpdf/20261001/pdf/074t79swqmz54w.pdf)), taking him to about 39%. Up 13% this week with no announcement.
+- Why the price could be wrong: the market still values a business with A$27m of net cash and rising margins at about A$84m for everything else, a few weeks after the founder paid A$0.239.
+- Hard floor: net cash A$27m (24% of the market value), plus a non-binding term sheet to factor €16.1m of VAT receivable for at least €13.7m ([29 Sep](https://announcements.asx.com.au/asxpdf/20260929/pdf/074p9zw6s7pq29.pdf)); the founder's price, about A$0.239, now 8% below the market.
+- What Cam might read better: online luxury retail and how far discounting, returns and duties eat margin, with US sales down 3% and paid acquisition up to 5.9% of sales.
+- The question: did the market sell on the cash (A$41m a year earlier, A$27m now) and the US, and is Mintz, at 39% and allowed to add 3% from about April 2027, the likely buyer of the company at a low price?
+
+## 9. NZX:WHS, The Warehouse Group
+
+- Price NZ$0.72, market value about NZ$249m (NZX close of 4 December; about 346m shares).
+- Where found: NZX announcements and Cam's own ground. Q1 FY27 group sales NZ$678.8m (+0.7%) and gross margin 33.5% (+110 points) ([NZX 483608, 13 Nov](https://www.nzx.com/announcements/483608)); the annual meeting gave FY26 operating profit NZ$22.6m on NZ$3,027.6m of sales, a new dividend policy, the intention to consider resuming dividends for FY27, and imputation credits able to fully impute about 80 cents a share of future dividends ([NZX 484561, 27 Nov](https://www.nzx.com/announcements/484561)). Nothing since.
+- Why the price could be wrong: the market values a NZ$3bn-a-year retailer at about 8% of sales on a thin profit, while each point of gross margin on that sales base is worth about NZ$30m a year before costs.
 - Hard floor: none found yet; owned property and the balance sheet are for a deep dive.
-- What Cam might read better: whether store discipline and range changes are lasting margin gains through the festive quarter, or promotional timing; the CEO expects "highly competitive" conditions through Christmas with sales the priority.
+- What Cam might read better: whether store discipline and range changes are lasting margin gains through the festive quarter, or promotional timing, when the CEO expects "highly competitive" conditions with sales the priority.
 - The question: does the margin recovery carry FY27 operating profit well above FY26's NZ$22.6m once wages, rent and interest are counted, so that dividends actually resume?
 
-## 7. ASX:AIS, Aeris Resources
+## 10. ASX:MMI, Metro Mining
 
-- Price A$0.305, market value about A$443m ([ASX company data](https://asx.api.markitdigital.com/asx-research/1.0/companies/AIS/header)).
-- Where found: the sweep's top name (substantial holders left; a demerger; this week a restructuring headline). Tribeca ceased to be a substantial holder on 9 November ([form 605](https://announcements.asx.com.au/asxpdf/20261109/pdf/076dll92yq5s9q.pdf)), after two others in September. On 23 November Aeris replaced Washington H. Soul Pattinson's A$60m guarantee facility with a cheaper two-year A$50m facility from Swiss Re, which with Queensland's financial provisioning scheme should release about A$20m of restricted cash ([23 Nov](https://announcements.asx.com.au/asxpdf/20261123/pdf/076xqvp4080t27.pdf)).
-- Why the price could be wrong: funds are leaving a debt-free copper and gold producer while it spends on Constellation, so the selling may be about the spending, not the value.
-- Hard floor: cash A$128m and no debt at the AGM ([AGM presentation, 19 Nov](https://announcements.asx.com.au/asxpdf/20261119/pdf/076sn4h724wzb4.pdf)), plus about A$20m of bond cash to be freed, together about a third of the market value.
-- What Cam might read better: nothing in particular.
-- The question: what are Tritton, Cracow and Constellation worth after the build spend, and does the cash last until Constellation produces?
-
-## 8. ASX:MMI, Metro Mining
-
-- Price A$0.88, market value about A$255m ([ASX company data](https://asx.api.markitdigital.com/asx-research/1.0/companies/MMI/header)).
-- Where found: the sweep (a substantial holder left; director buying after a 55% fall). Pinnacle ceased to be a substantial holder on 28 October ([form 605](https://announcements.asx.com.au/asxpdf/20261030/pdf/07623kdqt2n0sb.pdf)); four directors then bought about A$190,000 on market at about A$0.80 ([Ritchie](https://announcements.asx.com.au/asxpdf/20261103/pdf/0765mhh2f458nf.pdf), [Purdie and others](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769lps1kzkzd8.pdf)). On 27 November it moved the larger US$17.8m tranche of its Nebari loan to interest only until a bullet payment, saving about US$7.6m (A$11.5m) of cash to June 2027 ([senior debt update](https://announcements.asx.com.au/asxpdf/20261127/pdf/077550sjrqs950.pdf)). Up 8% on the week.
-- Why the price could be wrong: a fund sold out after a weather and channel problem that looks temporary, and the directors bought just after; the debt change reads two ways, room to recover or a sign cash was tight.
-- Hard floor: none in assets; the directors' price, about A$0.80, now 9% below the market. Cash A$16.8m and secured debt US$24.8m at 30 September ([quarterly](https://announcements.asx.com.au/asxpdf/20261029/pdf/075y30tpq2d987.pdf)).
+- Price A$0.955, market value about A$281m ([ASX company data](https://asx.api.markitdigital.com/asx-research/1.0/companies/MMI/header)).
+- Where found: the sweep (a substantial holder left; director buying after a 55% fall). Pinnacle left on 28 October ([form 605](https://announcements.asx.com.au/asxpdf/20261030/pdf/07623kdqt2n0sb.pdf)); four directors then bought about A$190,000 on market at about A$0.80 ([Ritchie](https://announcements.asx.com.au/asxpdf/20261103/pdf/0765mhh2f458nf.pdf), [Purdie and others](https://announcements.asx.com.au/asxpdf/20261106/pdf/0769lps1kzkzd8.pdf)). This week: a record 862,000 wet tonnes shipped in November, 5.63m tonnes for the year to date against guidance of 6.0m to 6.5m, and US$113m of 2027 currency hedging at about US$0.665 ([November update, 4 Dec](https://announcements.asx.com.au/asxpdf/20261204/pdf/077gb9ntpb5m23.pdf)); FIL went from 9.14% to 8.14% ([form 604, 3 Dec](https://announcements.asx.com.au/asxpdf/20261203/pdf/077dn0wpfs3pmq.pdf)). Up 9% on the week.
+- Why the price could be wrong: a fund sold out after a weather and channel problem that now looks temporary on November's shipping, and the directors bought just after; the 27 November move of the larger Nebari tranche to interest only ([senior debt update](https://announcements.asx.com.au/asxpdf/20261127/pdf/077550sjrqs950.pdf)) reads either as room to recover or as a sign cash was tight.
+- Hard floor: none in assets; the directors' price, about A$0.80, now 16% below the market. Cash A$16.8m and secured debt US$24.8m at 30 September ([quarterly](https://announcements.asx.com.au/asxpdf/20261029/pdf/075y30tpq2d987.pdf)).
 - What Cam might read better: little; a single-mine bauxite exporter.
-- The question: what does Bauxite Hills earn in a normal 7m-tonne year at today's bauxite price, and was 2026's shortfall a one-off or the reason the lender had to give ground?
-
-## 9. ASX:NTD, NTAW Holdings
-
-- Price A$0.195, market value about A$33m ([ASX company data](https://asx.api.markitdigital.com/asx-research/1.0/companies/NTD/header)).
-- Where found: the sweep (holders that aren't funds building a stake). Tony Young went from 16.80% to 21.25% and Ryan Young from 15.10% to 19.40% over four notices to 21 September ([form 604, 22 Sep](https://announcements.asx.com.au/asxpdf/20260922/pdf/074cmsbmk8fvsq.pdf); reports/holder_builds.md). Director John Cunningham bought 250,000 on market at A$0.20 on 28 September ([Appendix 3Y](https://announcements.asx.com.au/asxpdf/20261002/pdf/074vysg6k0hn3t.pdf)). No announcement this week.
-- Why the price could be wrong: two holders named Young, together about 40%, keep buying a tyre distributor that is shrinking to its core and paying down debt (bank debt down A$13.9m in FY26, [FY26 presentation](https://announcements.asx.com.au/asxpdf/20260827/pdf/073b8lm3vrb5hx.pdf)), which is either a cheap creep toward control or a read on value.
-- Hard floor: none; net debt with leases is about A$126m (sweep, from the exchange's data), more than the shares, so the bad case may be a raising.
-- What Cam might read better: tyre wholesale and retail networks in Australia and New Zealand (Tyres4U New Zealand, a new NZ wheel business, Carter's Tyre), multi-site and partly NZ, his ground.
-- The question: are the two Youngs associated, and if so how close are they to a control threshold, and can the business carry its debt without a raising at this price?
-
-## 10. ASX:DBF, Duxton Farms (new this week)
-
-- Price A$0.32, market value about A$34m ([ASX company data](https://asx.api.markitdigital.com/asx-research/1.0/companies/DBF/header)).
-- Where found: the sweep (director notices after a 64% fall, latest 26 November). The notice is not an on-market buy: director Ed Peter took A$1,482,088 of the convertible notes left over from the September entitlement offer ([Appendix 3Y, 26 Nov](https://announcements.asx.com.au/asxpdf/20261126/pdf/0773nwdgy74rdk.pdf)), with a meeting called to approve shortfall notes for him and Richard Magides ([notice of meeting, 20 Nov](https://announcements.asx.com.au/asxpdf/20261120/pdf/076vd9488fcp9v.pdf)). The notes run four years to September 2030, pay 12% capitalised or 7.5% cash, and convert at 90% of the lowest 30-day VWAP, with a A$0.20 floor (the same notice).
-- Why the price could be wrong: the shares trade at about 30% of statutory net assets of A$1.07 a share at June 2026, after independent farm valuations had already been written down ([FY26 preliminary report](https://announcements.asx.com.au/asxpdf/20260828/pdf/073dywp8vlcfd1.pdf)).
-- Hard floor: land, water and orchards at June 2026 independent valuations, inside net assets of A$115.1m (land alone A$46.6m); but borrowings and overdraft of about A$104m against cash of A$1.2m (same report), so the floor sits behind the banks and the noteholders.
-- What Cam might read better: a regulated primary producer (water entitlements, dairy, apples sold) where the question is what the land and water would fetch if sold, not what the farms earn.
-- The question: can asset sales cut the debt before the banks or the notes force a raising or conversion near A$0.20, and are the directors funding the company at terms that favour them over other holders?
+- The question: what does Bauxite Hills earn in a normal 7m-tonne year at today's bauxite price, and does December's shipping reach the bottom of guidance?
 
 ## Last week's list
 
-None of the ten was chosen for a deep dive this week (no new file in research/picks, research/against, research/debate or research/cards since 21 November). Price moves are from the quotes used on 21 and 28 November.
+None of the ten was chosen for a deep dive this week (no new file in research/picks, research/against, research/debate or research/cards since 28 November). Price moves are from the quotes used on 28 November and 5 December.
 
-- ATG, Articore: reopened, not yet re-run; A$0.315 to A$0.33 (+5%), no news. Kept, first.
-- SMG, Seven Media: reopened, not yet re-run; A$0.41 to A$0.415 (+1%), no news. Kept.
-- ASG, Autosports: reopened, not yet re-run; A$0.97 to A$0.88 (-9%) after Peter Warren's warning. Kept, with the warning.
-- CTT, Cettire: passed over; A$0.225 to A$0.23 (+2%); the only notice was the founder's performance rights. Kept.
-- GEM, G8 Education: passed over; A$0.17 to A$0.165 (-3%), no news. Kept.
-- MCA, Murray Cod: passed over; A$0.14 to A$0.15 (+7%). Dropped: FY26 operating cash burn of A$26.6m against A$4.1m of cash.
-- NTD, NTAW: passed over; A$0.19 to A$0.195 (+3%), no news. Kept.
-- MMI, Metro Mining: passed over; A$0.815 to A$0.88 (+8%); senior debt moved to interest only. Kept.
-- AIS, Aeris: passed over; A$0.31 to A$0.305 (-2%); guarantee facility refinanced. Kept.
-- WHS, The Warehouse: passed over; NZ$0.71 to NZ$0.705 (-1%); annual meeting on 27 Nov. Kept, higher.
+- ATG, Articore: reopened, not yet re-run; A$0.33 to A$0.335 (+2%), no news. Kept.
+- SMG, Seven Media: reopened, not yet re-run; A$0.415 to A$0.41 (-1%), no news. Kept.
+- ASG, Autosports: reopened, not yet re-run; A$0.88 to A$0.825 (-6%); plan rights and a merger-driven holding only. Kept.
+- CTT, Cettire: passed over; A$0.23 to A$0.26 (+13%), no news. Kept.
+- GEM, G8 Education: passed over; A$0.165 to A$0.175 (+6%), no news, exclusivity to about 24 Dec. Kept.
+- WHS, The Warehouse: passed over; NZ$0.705 to NZ$0.72 (+2%), no news. Kept.
+- AIS, Aeris: passed over; A$0.305 to A$0.325 (+7%), no news. Dropped for room, not on a reading.
+- MMI, Metro Mining: passed over; A$0.88 to A$0.955 (+9%); record November shipping. Kept.
+- NTD, NTAW: passed over; A$0.195 to A$0.18 (-8%), no news. Dropped for room.
+- DBF, Duxton Farms: passed over; A$0.32 to A$0.30 (-6%), no news. Dropped for room.
