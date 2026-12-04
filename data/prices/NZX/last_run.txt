@@ -1,4 +1,4 @@
-run 2026-12-04 09:42 UTC, 2 requests
-2026-12-03: no rows (a holiday, or not yet published)
+run 2026-12-04 19:04 UTC, 2 requests
+2026-12-03: 160 shares
 2026-12-04: no rows (a holiday, or not yet published)
 no problems

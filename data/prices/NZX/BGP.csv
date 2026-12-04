@@ -856,3 +856,4 @@ date,open,high,low,close,volume,adj_close,dividend,split,source
 2026-11-30,4.01,4.12,4.01,4.06,,,,,finfeed
 2026-12-01,4.06,4.1,4.03,4.06,,,,,finfeed
 2026-12-02,4.06,4.08,4,4,,,,,finfeed
+2026-12-03,4,4.04,3.98,3.98,,,,,finfeed
