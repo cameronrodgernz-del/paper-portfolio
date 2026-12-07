@@ -672,3 +672,26 @@ Research watch list (reports/watch_triggers.md is still the 17 Nov one; no new h
 Analysed: no card tonight. With no 4 Dec valuation in the ledger, section 3 bars any card. No research card is "ready" and none is held; no special situation type has passed.
 
 Placed: nothing.
+
+## 2026-12-07, Nightly job started by the desk and failed the same stale rate test a fifteenth night, so no valuation and nothing placed; Peet (PPC) holders approved the Ingenia scheme and Warburg Pincus withdrew from Ingenia; Reliance Worldwide (RWC) scheme approved by the court, payment 18 Dec
+
+Checked:
+- All 19 test files in tests/ pass under python3 -I on the repository's data (before and after tonight's changes).
+- No "Nightly data" commit for 7 Dec and no run had started by 9:45pm NZ (runs 70 and 71 on 5 Dec NZ were the weekend schedule; 71 was stopped by the gate). The desk wrote "Desk run 2026-12-07 21:46 NZ: the 8:17pm job had not landed" to config/run_now.txt and pushed it (b0a7abc). Run 72 started at once (8:46 UTC), fetched rates, SEC filings, end-of-day and NZX prices, then failed at "Engine checks" at 9:48pm NZ on the same check as the last fourteen nights: tests/test_hedges.py, "NZ monthly average is not used before its month ends" (0.0298 against FRED's ('2026-10-15', 0.0313), ('2026-11-15', 0.0325)). Nothing saved. The run had finished, so waiting longer could not bring a valuation.
+- The desk again did not change the test (the fix waits for Cam, see the 17 Nov entry). The practice ledger has now missed fifteen sessions (17 Nov to 7 Dec). No orders, nothing entered in the ledger; watching only.
+- reports/data_checks.md is still the 16 Nov one: no price flags. Key dates passed since files were checked: RWC second court (7 Dec) and PPC meeting (7 Dec), both handled below.
+
+Live deals:
+- RWC (Reliance Worldwide, Brookfield): Federal Court (Justice Beach) approved the scheme on 7 Dec; orders to be lodged with ASIC, last trading 7 Dec, record 7pm 9 Dec, implementation Fri 18 Dec at US$3.38 cash. File stage vote_passed to court_approved, court moved to conditions met; deal_files.py --add carried it into the row. Terms unchanged. Source: Kalkine summary of the ASX release (https://kalkinemedia.com/au/news/announcements/reliance-worldwide-corporation-scheme-approved-by-federal-court-asx-trading-to-halt-on-7-december-2026).
+- PPC (Peet, Ingenia): scheme meeting on 7 Dec approved the scheme, 99.67% of votes and 94.61% of holders for. Second court 15 Dec, effective 16 Dec, record 18 Dec, implementation 4 Jan 2027 (unchanged). Also on 7 Dec Warburg Pincus withdrew from the Ingenia contest; AVID's A$5.60 non-binding proposal stands, with its binding offer deadline moved to 5pm 9 Dec. Ingenia can still walk from Peet for a Bidder Superior Proposal up to 8am 15 Dec, now with one bidder left. Ingenia fell about 13% on the day, which cuts the scrip part of Peet's price. The 2 Dec indicative election results (maximum cash scaled back to about A$0.7224 plus 0.3268 securities) were also added. File stage booklet_out to vote_passed, ACCC and the vote to conditions met; row updated by deal_files.py --add. Sources: Kalkine (https://kalkinemedia.com/au/news/announcements/peet-limited-shareholders-endorse-ingenia-communities-acquisition-scheme-at-december-7-meeting), Wisevoter (https://wisevoter.com/world/au/2026/12/07/warburg-pincus-withdraws-ingenia-takeover), Business News Today, The Weekly Source; all secondary, releases not read.
+- AUC: implementation 11 Dec unchanged; deal_files.py again reports the file's all-scrip default against the row's all-elect mix, row kept.
+- MPG: still no offer document on NZX (last item the 16 Nov takeover notice); Code window to about 16 Dec. MMA: nothing new after the 4 Dec bid. Nothing new found for AX1, BET, OML, SDF, MEI, CWY, FPR, A11, RTH, GL1, BRI or MYX. Searches only; "nothing found" is a search result, not proof.
+- No deal completed or ended, so the deal database and the base rates were not rerun. src/deal_monitor.py rerun (prices still the stored 16 Nov closes, so the gaps shown are stale). US leads watched only (test 9b not passed).
+
+Research watch list (reports/watch_triggers.md is still the 17 Nov one; no new hits; earlier reopened rows stand). No event in research/watch_events.csv falls on 5 to 7 Dec. No research card is "ready" and none is held.
+
+Analysed: no card tonight. With no 7 Dec valuation in the ledger, section 3 bars any card; no special situation type has passed.
+
+Placed: nothing.
+
+Next: Ingenia binding offer deadline (AVID) 9 Dec; RWC record 9 Dec; OML implementation 10 Dec; AUC implementation 11 Dec; PPC second court 15 Dec; MPG offer due by about 16 Dec; BET Phase 2 submissions 16 Dec; MMA offers open about 18 Dec; RWC implementation 18 Dec.
