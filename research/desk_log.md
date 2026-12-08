@@ -695,3 +695,26 @@ Analysed: no card tonight. With no 7 Dec valuation in the ledger, section 3 bars
 Placed: nothing.
 
 Next: Ingenia binding offer deadline (AVID) 9 Dec; RWC record 9 Dec; OML implementation 10 Dec; AUC implementation 11 Dec; PPC second court 15 Dec; MPG offer due by about 16 Dec; BET Phase 2 submissions 16 Dec; MMA offers open about 18 Dec; RWC implementation 18 Dec.
+
+## 2026-12-08, Nightly job started by the desk and failed the same stale rate test a sixteenth night, so no valuation and nothing placed; AVID will not bid binding for Ingenia at A$5.60, so the threat to the Peet (PPC) scheme eases; Metro Glass (MPG) takeover offer sent, open to 29 Jan 2027
+
+Checked:
+- All 19 test files in tests/ pass under python3 -I on the repository's data (before and after tonight's changes).
+- No "Nightly data" commit for 8 Dec and no run had started by 9:45pm NZ (run 73, a scheduled run at 9:50am NZ 8 Dec, failed at Engine checks; run 74 was stopped by the gate). The desk wrote "Desk run 2026-12-08 21:46 NZ: the 8:17pm job had not landed" to config/run_now.txt and pushed it. Run 75 started at once (8:46 UTC), fetched rates, SEC filings, end-of-day and NZX prices, then failed at "Engine checks" at 9:48pm NZ on the same check as the last fifteen nights: tests/test_hedges.py, "NZ monthly average is not used before its month ends" (0.0298 against FRED's ('2026-10-15', 0.0313), ('2026-11-15', 0.0325)). Nothing saved. The run had finished, so waiting longer could not bring a valuation.
+- The desk again did not change the test (the fix waits for Cam, see the 17 Nov entry). The practice ledger has now missed sixteen sessions (17 Nov to 8 Dec). No orders, nothing entered in the ledger; watching only.
+- reports/data_checks.md is still the 16 Nov one: no price flags. No deal file key date passed today (PPC's 9 Dec AVID deadline fell away, see below).
+
+Live deals:
+- PPC (Peet, Ingenia): on 8 Dec AVID told Ingenia it cannot proceed at A$5.60 a security and will not make a binding offer on terms no less favourable than its proposal. It still wants to work toward a binding offer and keeps due diligence access, but the non-exclusive process deed ended on its notice, so the 9 Dec binding offer deadline no longer applies. Ingenia's board has not found a Bidder Superior Proposal and says it keeps working to implement the Peet scheme. Ingenia can still walk up to 8am 15 Dec (A$10m reverse break fee), but there is now no binding rival bid. Ingenia securities were reported at about A$4.35 after the Warburg exit, which cuts the scrip part of Peet's price. Open condition in the file reworded; stage (vote_passed) and dates unchanged; deal_files.py --add carried it into the row. Sources: StockWireX summary of the Ingenia release (https://stockwirex.com/asx-stock-news/real-estate-reits/ina-ingenia-communities-avid-proposal-update-december-2026/), Wisevoter citing The West Australian (https://wisevoter.com/world/au/2026/12/08/avid-declines-ingenia-offer-keeps-talks); secondary, release not read.
+- MPG (Metro Performance Glass, Amari): offer document despatched 8 Dec (rule 45 notice, https://www.nzx.com/announcements/485193). NZ$1.65 cash unchanged; open until at least 29 Jan 2027; over-50% condition to be met by Metro Glass Investments' 51% acceptance within one working day; also subject to customary conditions not listed in the coverage, and holders are paid only once it goes unconditional. Target company statement by 22 Dec with Clarien Partners' report; non-conflicted directors say take no action for now. File stage announced to booklet_out (offer sent), booklet date 8 Dec, close 29 Jan 2027; payment estimate moved from 15 Jan to 5 Feb 2027 (unconditional at close plus 7 days, a cautious estimate until the conditions are read). Row updated by deal_files.py --add. Sources: Sharecafe (https://www.sharecafe.com.au/2026/12/08/amari-metals-dispatches-full-takeover-offer-document-for-metro-performance-glass/, https://www.sharecafe.com.au/2026/12/08/metro-performance-glass-receives-full-takeover-offer-from-amari-metals-australia/); secondary, the offer document not opened.
+- AUC: implementation 11 Dec unchanged; deal_files.py again reports the file's all-scrip default against the row's all-elect mix, row kept.
+- Nothing new found for AX1, BET, OML, AUC, SDF, RWC, MEI, CWY, FPR, A11, RTH, GL1, BRI, MYX or MMA. Searches only; "nothing found" is a search result, not proof.
+- No new binding ASX or NZX control deal of A$100m or more found. No deal completed or ended, so the deal database and the base rates were not rerun. src/deal_monitor.py rerun (prices still the stored 16 Nov closes, so the gaps shown are stale). US leads watched only (test 9b not passed).
+
+Research watch list (reports/watch_triggers.md is still the 17 Nov one; no new hits; earlier reopened rows stand). No event in research/watch_events.csv falls on 8 Dec. No research card is "ready" and none is held.
+
+Analysed: no card tonight. With no 8 Dec valuation in the ledger, section 3 bars any card; no special situation type has passed.
+
+Placed: nothing.
+
+Next: RWC record 9 Dec; OML implementation 10 Dec; AUC implementation 11 Dec; PPC second court and end of Ingenia's walk right 15 Dec; BET Phase 2 submissions 16 Dec; MMA offers open about 18 Dec; RWC implementation 18 Dec; MPG target company statement by 22 Dec; MPG offer closes 29 Jan 2027.

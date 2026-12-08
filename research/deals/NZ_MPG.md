@@ -11,30 +11,30 @@ scrip_ratio: 0
 acquirer_ticker:
 currency: NZD
 announce_date: 2026-11-16
-booklet_date:
+booklet_date: 2026-12-08
 first_court_date:
 meeting_date:
-offer_close_date:
+offer_close_date: 2027-01-29
 second_court_date:
 effective_date:
 record_date:
-implementation_date: 2027-01-15
+implementation_date: 2027-02-05
 end_date:
-dates_basis: Takeover notice (Takeovers Code rule 41) given and announced Monday 16 Nov 2026; trading halted pre-open and resumed the same morning. Under the Code the offer must be sent 14 to 30 days after the notice, so between about 30 Nov and 16 Dec 2026 (not yet dated). Metro Glass Investments' acceptance within one working day of dispatch satisfies the only reported condition (more than 50%), so the offer could be unconditional soon after dispatch, with payment within 7 days of that for earlier acceptances. Implementation 15 Jan 2027 is the desk's estimate, not a date from any document
-stage: announced
+dates_basis: Takeover notice (rule 41) 16 Nov 2026. Offer document despatched 8 Dec 2026 (rule 45 despatch notice on NZX, 12:20am 8 Dec). The offer must stay open until at least 11:59pm 29 Jan 2027 and can't be closed early, withdrawn or cut without Panel consent. Target company statement by 22 Dec 2026, with Clarien Partners' independent adviser's report. Metro Glass Investments (51%) agreed to accept within one working day, which meets the over-50% condition; the offer is also subject to customary conditions not yet read, and holders are paid only once it goes unconditional (within 7 days under the Code). Payment 5 Feb 2027 is the desk's cautious estimate (unconditional at the 29 Jan close, plus 7 days); it is earlier if the offer goes unconditional sooner
+stage: booklet_out
 vote_threshold: none (takeover offer); acceptances above 50% (already covered by the 51% holder's lock-up); 90% for compulsory acquisition
 bidder_stake_pct: 51
 intentions_pct: 51
 blocking_holders: Metro Glass Investments 51% (related to Amari; locked up to accept within one working day of dispatch and not to sell otherwise)
-board: Not yet given. Metro has formed an independent committee to deal with Amari; holders told to wait for the offer document and the target company statement
-ier: Not yet appointed or released (an independent adviser's report will come with the target company statement)
+board: Not yet given. The non-conflicted directors (all but Stephen Robertson, related to Amari) advise holders to take no action until the target company statement (by 22 Dec 2026)
+ier: Clarien Partners appointed; report due with the target company statement by 22 Dec 2026
 break_fee: none (takeover offer)
 reverse_break_fee: none
 regulators: No OIO or other regulatory condition reported in the coverage of the notice; to confirm from the offer terms
-conditions_open: Offer to be sent (14 to 30 days after 16 Nov 2026); acceptances above 50% (expected to be met by the 51% holder's lock-up on dispatch); any other conditions in the offer document (none reported)
-conditions_met: Takeover notice given (16 Nov 2026)
+conditions_open: Acceptances above 50% (Metro Glass Investments, 51%, to accept within one working day of despatch); customary conditions in the offer document (not yet read); offer to go unconditional
+conditions_met: Takeover notice given (16 Nov 2026); offer despatched (8 Dec 2026)
 ticking_fee: none
-last_checked: 2026-11-17
+last_checked: 2026-12-08
 ---
 ## In short
 Amari Metals Australia, related to Metro Glass's 51% holder Metro Glass Investments, gave notice on 16 November 2026 that it will make a full takeover offer at NZ$1.65 cash a share, about NZ$40.6m for the company. That is 64.2% above the NZ$1.01 close on 13 November, the last close before the notice. The 51% holder will accept within one working day of the offer going out, and that meets the only condition reported (more than 50%), so the offer should go unconditional soon after dispatch. The questions are whether the offer actually goes out on these terms (the Code requires it within 30 days of the notice) and what the independent committee and its adviser say; minority holders can't block it, but if Amari falls short of 90% the rest stay holders in a company that won't pay dividends. MPG traded about NZ$1.52 on 16 November, an 8.6% gap to the offer.
@@ -58,6 +58,7 @@ Amari Metals Australia, related to Metro Glass's 51% holder Metro Glass Investme
 - Timing: payment could slip into February 2027 if the offer goes out late and the lock-up acceptance is slow to be processed.
 
 ## Recent announcements
+- 8 Dec 2026: Amari despatched the full takeover offer (rule 45 despatch notice, NZX 8 Dec 12:20am, https://www.nzx.com/announcements/485193). Per the Sharecafe summaries of the offer and of Metro's response: NZ$1.65 cash, options nil, rights NZ$1.65 only if Amari reaches 90%; open until at least 29 Jan 2027; subject to the over-50% condition (MGI's 51% to accept within one working day) and customary conditions not listed in the coverage; holders paid only once unconditional. Metro: target company statement by 22 Dec 2026 with Clarien Partners' report; non-conflicted directors say take no action for now. Header: stage announced to booklet_out (offer sent), offer close 29 Jan 2027, payment estimate moved from 15 Jan to 5 Feb 2027 (cautious, until the conditions are read). Sources: https://www.sharecafe.com.au/2026/12/08/amari-metals-dispatches-full-takeover-offer-document-for-metro-performance-glass/ and https://www.sharecafe.com.au/2026/12/08/metro-performance-glass-receives-full-takeover-offer-from-amari-metals-australia/ (secondary; the offer document PDF not opened).
 - 17 Nov 2026 (desk recheck): the NZX announcement page for the notice was read (https://www.nzx.com/announcements/483704, released 15 Nov 2026 9pm, attachments dated 16 Nov: the takeover notice, Amari's and MGI's substantial holder notices, a Northington Partners report). It confirms NZ$1.65 cash, Amari and MGI in the same wholly owned group, MGI would accept, the independent committee (Shawn Beck, Julia Mayne, Pramod Khatri), and a target company statement with an independent adviser's report within 10 working days of any offer. Its summary puts the offer window at 10 to 20 working days after the notice (about 27 Nov to 11 Dec 2026), narrower than the 14 to 30 days written last night; to settle from the notice PDF. Conditions, financing and OIO are not in the page text. The attached PDFs could not be opened.
 - 16 Nov 2026: takeover notice from Amari at NZ$1.65 cash, full offer for all shares, options and performance rights; Metro Glass Investments (51%) to accept; Metro forms an independent committee; trading halt pre-open, lifted the same morning. Sources: TipRanks summary of the notice; The Bottom Line market report; b2bnews (all secondary; the NZX notice could not be opened from the desk).
 
