@@ -718,3 +718,27 @@ Analysed: no card tonight. With no 8 Dec valuation in the ledger, section 3 bars
 Placed: nothing.
 
 Next: RWC record 9 Dec; OML implementation 10 Dec; AUC implementation 11 Dec; PPC second court and end of Ingenia's walk right 15 Dec; BET Phase 2 submissions 16 Dec; MMA offers open about 18 Dec; RWC implementation 18 Dec; MPG target company statement by 22 Dec; MPG offer closes 29 Jan 2027.
+
+## 2026-12-09, Nightly job started by the desk and failed the same stale rate test a seventeenth night, so no valuation and nothing placed; Reliance Worldwide (RWC) record date passed, only the 18 Dec payment left; no other deal news found
+
+Checked:
+- All 19 test files in tests/ pass under python3 -I on the repository's data (before and after tonight's changes).
+- No "Nightly data" commit for 9 Dec and no run had started by 9:45pm NZ (runs 76 and 77 on the morning of 9 Dec NZ were schedule runs: 76 failed, 77 was stopped by the gate). The desk wrote "Desk run 2026-12-09 21:47 NZ: the 8:17pm job had not landed" to config/run_now.txt and pushed it (28a1e22). Run 78 started at once (8:46 UTC), fetched rates, SEC filings, end-of-day and NZX prices, then failed at "Engine checks" at 9:48pm NZ on the same check as the last sixteen nights: tests/test_hedges.py, "NZ monthly average is not used before its month ends" (0.0298 against FRED's ('2026-10-15', 0.0313), ('2026-11-15', 0.0325)). Nothing saved. The run had finished, so waiting longer could not bring a valuation.
+- The desk again did not change the test (the fix waits for Cam, see the 17 Nov entry). The practice ledger has now missed seventeen sessions (17 Nov to 9 Dec). No orders, nothing entered in the ledger; watching only.
+- reports/data_checks.md is still the 16 Nov one: no price flags. Key date passed since files were checked: RWC's record date (9 Dec), handled below.
+
+Live deals:
+- RWC (Reliance Worldwide, Brookfield): scheme record date 7pm 9 Dec passed as timetabled; no timetable change found. File stage court_approved to unconditional, only the 18 Dec payment of US$3.38 cash left open; deal_files.py --add carried it into the row. Terms unchanged. Source: the 7 Dec court approval release timetable (Kalkine summary, https://kalkinemedia.com/au/news/announcements/reliance-worldwide-corporation-scheme-approved-by-federal-court-asx-trading-to-halt-on-7-december-2026; Listcorp, https://www.listcorp.com/asx/rwc/reliance-worldwide-corporation-limited/news/result-of-second-court-hearing-3448300.html).
+- PPC (Peet, Ingenia): nothing new after AVID's 8 Dec update; Ingenia's walk right runs to 8am 15 Dec, second court 15 Dec.
+- AUC: implementation 11 Dec unchanged; deal_files.py again reports the file's all-scrip default against the row's all-elect mix, row kept.
+- OML: implementation 10 Dec unchanged, nothing new found.
+- Nothing new found for AX1, BET, SDF, MEI, CWY, FPR, A11, RTH, GL1, BRI, MYX, MMA or MPG. Searches only; the ASX and NZX announcement pages were not opened, so "nothing found" is a search result, not proof.
+- No new binding ASX or NZX control deal of A$100m or more found. No deal completed or ended, so the deal database and the base rates were not rerun. src/deal_monitor.py rerun (prices still the stored 16 Nov closes, so the gaps shown are stale). US leads watched only (test 9b not passed).
+
+Research watch list (reports/watch_triggers.md is still the 17 Nov one; no new hits; earlier reopened rows stand). No event in research/watch_events.csv falls on 9 Dec. No research card is "ready" and none is held.
+
+Analysed: no card tonight. With no 9 Dec valuation in the ledger, section 3 bars any card; no special situation type has passed.
+
+Placed: nothing.
+
+Next: OML implementation 10 Dec; AFG warehouse facility 10 Dec (watch event); AUC implementation 11 Dec; GDI distribution 11 Dec (watch event); PPC second court and end of Ingenia's walk right 15 Dec; BET Phase 2 submissions 16 Dec; MMA offers open about 18 Dec; RWC implementation 18 Dec; MPG target company statement by 22 Dec; MPG offer closes 29 Jan 2027.
