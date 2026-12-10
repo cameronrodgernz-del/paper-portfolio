@@ -742,3 +742,31 @@ Analysed: no card tonight. With no 9 Dec valuation in the ledger, section 3 bars
 Placed: nothing.
 
 Next: OML implementation 10 Dec; AFG warehouse facility 10 Dec (watch event); AUC implementation 11 Dec; GDI distribution 11 Dec (watch event); PPC second court and end of Ingenia's walk right 15 Dec; BET Phase 2 submissions 16 Dec; MMA offers open about 18 Dec; RWC implementation 18 Dec; MPG target company statement by 22 Dec; MPG offer closes 29 Jan 2027.
+
+## 2026-12-10, Nightly job started by the desk and failed the same stale rate test an eighteenth night, so no valuation and nothing placed; oOh!media (OML) implementation day, no release seen yet; no other deal news found
+
+Checked:
+- All 19 test files in tests/ pass under python3 -I on the repository's data.
+- No "Nightly data" commit for 10 Dec and no run had started by 9:45pm NZ (runs 79 and 80 on the morning of 10 Dec NZ were schedule runs: 79 failed, 80 was stopped by the gate). The desk wrote "Desk run 2026-12-10 21:45 NZ: the 8:17pm job had not landed" to config/run_now.txt and pushed it (722615e). Run 81 started at once (8:45 UTC), fetched rates, SEC filings, end-of-day and NZX prices, then failed at "Engine checks" at 9:48pm NZ on the same check as the last seventeen nights: tests/test_hedges.py, "NZ monthly average is not used before its month ends" (0.0298 against FRED's ('2026-10-15', 0.0313), ('2026-11-15', 0.0325)). Nothing saved. The run had finished, so waiting longer could not bring a valuation.
+- The desk again did not change the test (the fix waits for Cam, see the 17 Nov entry). The practice ledger has now missed eighteen sessions (17 Nov to 10 Dec). No orders, nothing entered in the ledger; watching only.
+- reports/data_checks.md is still the 16 Nov one: no price flags. Key date passed since files were checked: OML's implementation (10 Dec), handled below.
+
+Live deals:
+- OML (oOh!media, I Squared): implementation date 10 Dec (A$1.58 scheme cash). Searches found no implementation release by about 9:50pm NZ, so the deal stays live at unconditional until the payment is confirmed; line added to the file. Nothing points to a delay. Sources: searches only (latest seen is the 19 Nov effective release, https://www.mi-3.com.au/19-11-2026/court-clears-oohmedia-takeover-168-share-deal-enters-final-stretch).
+- AUC: implementation 11 Dec unchanged; deal_files.py again reports the file's all-scrip default against the row's all-elect mix, row kept.
+- PPC (Peet, Ingenia): nothing new after AVID's 8 Dec update; Ingenia's walk right runs to 8am 15 Dec, second court 15 Dec.
+- RWC: payment 18 Dec unchanged.
+- MPG: nothing new; target company statement due by 22 Dec.
+- Nothing new found for AX1, BET, SDF, MEI, CWY, FPR, A11, RTH, GL1, BRI, MYX or MMA. Searches only; the ASX and NZX announcement pages were not opened, so "nothing found" is a search result, not proof.
+- No new binding ASX or NZX control deal of A$100m or more found. No deal completed or ended (OML not yet confirmed), so the deal database and the base rates were not rerun. src/deal_files.py --add made no changes; src/deal_monitor.py rerun (prices still the stored 16 Nov closes, so the gaps shown are stale). US leads watched only (test 9b not passed).
+
+Research watch list (reports/watch_triggers.md is still the 17 Nov one; no new hits; earlier reopened rows stand):
+- AFG, warehouse facility due 10 Dec: no announcement found on renewal or terms. Not reopened (no price or margin condition met on what was seen). Searches only.
+- GDI, interim distribution and December valuations (about 11 Dec, inferred): not yet out; check tomorrow.
+- No research card is "ready" (the only card, 2026-11-02-MEI, is "waiting") and none is held.
+
+Analysed: no card tonight. With no 10 Dec valuation in the ledger, section 3 bars any card; no special situation type has passed.
+
+Placed: nothing.
+
+Next: confirm OML implementation; AUC implementation 11 Dec; GDI distribution 11 Dec (watch event); PPC second court and end of Ingenia's walk right 15 Dec; BET Phase 2 submissions 16 Dec; MMA offers open about 18 Dec; RWC implementation 18 Dec; MPG target company statement by 22 Dec; MPG offer closes 29 Jan 2027.
