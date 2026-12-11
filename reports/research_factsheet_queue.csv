@@ -1,11 +1,10 @@
 market,ticker,why,points
-ASX,AIS,"ranked, 7 points",7
 ASX,BRK,"ranked, 7 points",7
 ASX,PPK,"ranked, 7 points",7
+ASX,AIS,"ranked, 6 points",6
 ASX,SHJ,"ranked, 6 points",6
 ASX,ARA,"ranked, 5 points",5
 ASX,COS,"ranked, 5 points",5
-ASX,CTD,"ranked, 5 points",5
 ASX,DAI,"ranked, 5 points",5
 ASX,LAT,"ranked, 5 points",5
 ASX,MAM,"ranked, 5 points",5
@@ -14,8 +13,9 @@ ASX,NOL,"ranked, 5 points",5
 ASX,SHM,"ranked, 5 points",5
 ASX,SVR,"ranked, 5 points",5
 ASX,AAL,"ranked, 4 points",4
-NZX,GXH,"ranked, 3 points",3
+ASX,ALC,"ranked, 4 points",4
 NZX,NZL,"ranked, 3 points",3
 NZX,APL,"ranked, 2 points",2
+NZX,GXH,"ranked, 2 points",2
 NZX,TWR,"ranked, 1 points",1
-NZX,WHS,"ranked, 1 points",1
+NZX,AFT,"ranked, 0 points",0
