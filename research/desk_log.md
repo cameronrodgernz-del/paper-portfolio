@@ -770,3 +770,29 @@ Analysed: no card tonight. With no 10 Dec valuation in the ledger, section 3 bar
 Placed: nothing.
 
 Next: confirm OML implementation; AUC implementation 11 Dec; GDI distribution 11 Dec (watch event); PPC second court and end of Ingenia's walk right 15 Dec; BET Phase 2 submissions 16 Dec; MMA offers open about 18 Dec; RWC implementation 18 Dec; MPG target company statement by 22 Dec; MPG offer closes 29 Jan 2027.
+
+## 2026-12-11, Nightly job started by the desk and failed the same stale rate test a nineteenth night, so no valuation and nothing placed; oOh!media (OML) implemented 10 Dec and removed from the live list; Ausgold (AUC) implementation day, no release seen yet
+
+Checked:
+- All 19 test files in tests/ pass under python3 -I on the repository's data.
+- No "Nightly data" commit for 11 Dec and no run had started by 9:45pm NZ (runs 82 and 83 on the morning of 11 Dec NZ were schedule runs: 82 failed, 83 was stopped by the gate). The desk wrote "Desk run 2026-12-11 21:47 NZ: the 8:17pm job had not landed" to config/run_now.txt and pushed it (fee9f14). Run 84 started at 8:46 UTC, fetched rates, SEC filings, end-of-day and NZX prices, then failed at "Engine checks" at 9:49pm NZ on the same check as the last eighteen nights: tests/test_hedges.py, "NZ monthly average is not used before its month ends" (0.0298 against FRED's ('2026-10-15', 0.0313), ('2026-11-15', 0.0325)). Nothing saved. The run had finished, so waiting longer could not bring a valuation.
+- The desk again did not change the test (the fix waits for Cam, see the 17 Nov entry). The practice ledger has now missed nineteen sessions (17 Nov to 11 Dec). No orders, nothing entered in the ledger; watching only.
+- reports/data_checks.md is still the 16 Nov one: no price flags. Key dates passed since files were checked: OML's implementation (10 Dec) and AUC's implementation (11 Dec), both handled below.
+
+Live deals:
+- OML (oOh!media, I Squared): implemented 10 Dec 2026; BidCo acquired all shares for A$1.58 scheme cash after the A$0.10 Permitted Dividend paid 2 Dec (A$1.68 in all); removal from the official list from the close of 11 Dec. Not held. Removed from config/live_deals.csv; deal file stage set to implemented; deal database row AU-2026-17: outcome completed, outcome and implementation date 10 Dec 2026, 122 days. Base rates and odds rerun (ASX 286 resolved, 82% completed, median 118 days). Source: Kalkine Media summary of the implementation release, https://kalkinemedia.com/au/news/announcements/oohmedias-acquisition-finalized-bidco-purchases-all-shares-at-168-cash-each (secondary; the ASX release was not opened).
+- AUC (Ausgold, OceanaGold): implementation date 11 Dec. Searches found no implementation release by about 9:55pm NZ, so it stays live at unconditional until payment is confirmed; line added to the file. deal_files.py again reports the file's all-scrip default against the row's all-elect mix, row kept.
+- PPC (Peet, Ingenia): nothing new after AVID's 8 Dec update; Ingenia's walk right runs to 8am 15 Dec, second court 15 Dec.
+- RWC: payment 18 Dec unchanged. MPG: nothing new since the 8 Dec despatch; target company statement due by 22 Dec.
+- Nothing new found for AX1, BET, SDF, MEI, CWY, FPR, A11, RTH, GL1, BRI, MYX or MMA. Searches only; the ASX and NZX announcement pages were not opened, so "nothing found" is a search result, not proof.
+- No new binding ASX or NZX control deal of A$100m or more found. src/deal_files.py --add changed only AUC's checked date; src/deal_monitor.py rerun (prices still the stored 16 Nov closes, so the gaps shown are stale). US leads watched only (test 9b not passed).
+
+Research watch list (reports/watch_triggers.md is still the 17 Nov one; no new hits; earlier reopened rows stand):
+- GDI, interim distribution and December valuations (about 11 Dec, inferred): no release found by search tonight; date left as inferred, check again Monday.
+- No research card is "ready" and none is held.
+
+Analysed: no card tonight. With no 11 Dec valuation in the ledger, section 3 bars any card; no special situation type has passed.
+
+Placed: nothing.
+
+Next: confirm AUC implementation; GDI distribution; PPC second court and end of Ingenia's walk right 15 Dec; SND earn-out 15 Dec; BET Phase 2 submissions 16 Dec; MMA offers open about 18 Dec; RWC implementation 18 Dec; GL1 meeting 22 Dec; MPG target company statement by 22 Dec; SDF second court 22 Dec. The practice ledger ends 31 Dec; the stale rate test still needs Cam's decision before any valuation can be saved.
