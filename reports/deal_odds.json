@@ -1,50 +1,50 @@
 {
- "made": "2026-12-11",
- "resolved": 323,
- "completed_rate": 0.8111,
- "paid_rate": 0.87,
+ "made": "2026-12-14",
+ "resolved": 324,
+ "completed_rate": 0.8117,
+ "paid_rate": 0.8704,
  "stages": {
   "scheme|announced": {
    "structure": "scheme",
    "stage": "announced",
-   "n": 236,
-   "paid": 214,
-   "rate_known": 0.9068,
-   "rate": 0.9051,
-   "n_cautious": 236,
+   "n": 237,
+   "paid": 215,
+   "rate_known": 0.9072,
+   "rate": 0.9055,
+   "n_cautious": 237,
    "undated_failures": 0,
    "undated_wins": 0
   },
   "scheme|booklet_out": {
    "structure": "scheme",
    "stage": "booklet_out",
-   "n": 213,
-   "paid": 203,
-   "rate_known": 0.9531,
-   "rate": 0.9196,
-   "n_cautious": 229,
+   "n": 214,
+   "paid": 204,
+   "rate_known": 0.9533,
+   "rate": 0.9199,
+   "n_cautious": 230,
    "undated_failures": 8,
    "undated_wins": 8
   },
   "scheme|vote_passed": {
    "structure": "scheme",
    "stage": "vote_passed",
-   "n": 204,
-   "paid": 202,
+   "n": 205,
+   "paid": 203,
    "rate_known": 0.9902,
-   "rate": 0.9878,
-   "n_cautious": 204,
+   "rate": 0.9879,
+   "n_cautious": 205,
    "undated_failures": 0,
    "undated_wins": 0
   },
   "scheme|court_approved": {
    "structure": "scheme",
    "stage": "court_approved",
-   "n": 202,
-   "paid": 202,
+   "n": 203,
+   "paid": 203,
    "rate_known": 1.0,
    "rate": 0.9975,
-   "n_cautious": 202,
+   "n_cautious": 203,
    "undated_failures": 0,
    "undated_wins": 0
   },
@@ -84,84 +84,84 @@
   "all|announced": {
    "structure": "all",
    "stage": "announced",
-   "n": 323,
-   "paid": 281,
-   "rate_known": 0.87,
-   "rate": 0.8688,
-   "n_cautious": 323,
+   "n": 324,
+   "paid": 282,
+   "rate_known": 0.8704,
+   "rate": 0.8692,
+   "n_cautious": 324,
    "undated_failures": 0,
    "undated_wins": 0
   },
   "all|booklet_out": {
    "structure": "all",
    "stage": "booklet_out",
-   "n": 287,
-   "paid": 264,
-   "rate_known": 0.9199,
-   "rate": 0.881,
-   "n_cautious": 314,
+   "n": 288,
+   "paid": 265,
+   "rate_known": 0.9201,
+   "rate": 0.8813,
+   "n_cautious": 315,
    "undated_failures": 14,
    "undated_wins": 13
   },
   "all|vote_passed": {
    "structure": "all",
    "stage": "vote_passed",
-   "n": 204,
-   "paid": 202,
+   "n": 205,
+   "paid": 203,
    "rate_known": 0.9902,
-   "rate": 0.9878,
-   "n_cautious": 204,
+   "rate": 0.9879,
+   "n_cautious": 205,
    "undated_failures": 0,
    "undated_wins": 0
   },
   "all|court_approved": {
    "structure": "all",
    "stage": "court_approved",
-   "n": 262,
-   "paid": 262,
+   "n": 263,
+   "paid": 263,
    "rate_known": 1.0,
    "rate": 0.9981,
-   "n_cautious": 262,
+   "n_cautious": 263,
    "undated_failures": 0,
    "undated_wins": 0
   }
  },
  "timing": {
   "scheme|announced": {
-   "median": 125,
+   "median": 124,
    "q1": 107,
    "q3": 154,
-   "n": 187
+   "n": 188
   },
   "scheme|booklet_out": {
    "median": 59,
    "q1": 53,
    "q3": 69,
-   "n": 142
+   "n": 143
   },
   "scheme|vote_passed": {
    "median": 20,
    "q1": 16,
    "q3": 24,
-   "n": 174
+   "n": 175
   },
   "scheme|court_approved": {
    "median": 14,
    "q1": 11,
    "q3": 16,
-   "n": 171
+   "n": 172
   },
   "scheme|announced|ACCC": {
-   "median": 151,
+   "median": 147,
    "q1": 126,
-   "q3": 178,
-   "n": 36
+   "q3": 177,
+   "n": 37
   },
   "scheme|announced|FIRB": {
-   "median": 125,
+   "median": 124,
    "q1": 106,
    "q3": 155,
-   "n": 75
+   "n": 76
   },
   "scheme|announced|OIO": {
    "median": 135,
@@ -215,30 +215,30 @@
  "model": {
   "used": true,
   "C": 1.0,
-  "brier_model": 0.0951,
-  "brier_structure": 0.1097,
-  "intercept": 2.5333,
+  "brier_model": 0.0953,
+  "brier_structure": 0.1095,
+  "intercept": 2.5272,
   "coef": {
-   "takeover": -0.252,
-   "partial": -0.282,
-   "private_equity": -0.362,
-   "infrastructure": -0.205,
-   "existing_holder": 0.013,
-   "consortium": -0.519,
-   "scrip_or_mixed": -0.183,
-   "board_for": -0.107,
-   "board_not_for": -2.111,
-   "firb": -0.054,
-   "accc": -0.71,
-   "oio": 0.79,
-   "overseas": 0.284,
-   "lockups_15": 0.785,
-   "stake_20": 0.158,
-   "premium_40": 0.592,
-   "nzx": -1.165,
-   "small": -0.45
+   "takeover": -0.253,
+   "partial": -0.28,
+   "private_equity": -0.367,
+   "infrastructure": -0.209,
+   "existing_holder": 0.01,
+   "consortium": -0.524,
+   "scrip_or_mixed": -0.169,
+   "board_for": -0.102,
+   "board_not_for": -2.11,
+   "firb": -0.026,
+   "accc": -0.692,
+   "oio": 0.786,
+   "overseas": 0.27,
+   "lockups_15": 0.78,
+   "stake_20": 0.162,
+   "premium_40": 0.584,
+   "nzx": -1.158,
+   "small": -0.455
   },
-  "n": 323,
+  "n": 324,
   "why": "scores better out of sample than the structure rate"
  },
  "features": [

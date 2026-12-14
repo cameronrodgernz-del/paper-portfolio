@@ -1,6 +1,6 @@
 # Deal database: base rates
 
-354 rows in all (47 NZX, 307 ASX); 9 majority-holder buy-outs left out of the rates. 323 resolved deals and 17 pending.
+354 rows in all (47 NZX, 307 ASX); 9 majority-holder buy-outs left out of the rates. 324 resolved deals and 16 pending.
 
 The Australian 2015 to 2024 rows are still incomplete after one follow-up pass (deals/au_hist/followup): some deals could not be reached on free sources, and 115 rows have fewer than five of the six key fields. Treat the rates as provisional.
 
@@ -8,7 +8,7 @@ The Australian 2015 to 2024 rows are still incomplete after one follow-up pass (
 
 | Measure | Value |
 | --- | --- |
-| Completed, of resolved deals | 81% (262 of 323) |
+| Completed, of resolved deals | 81% (263 of 324) |
 | Median days, announcement to outcome | 119 (middle half 94 to 147) |
 | Median days, completed deals | 120 |
 | Deals with a rival bid | 19% |
@@ -18,14 +18,14 @@ The Australian 2015 to 2024 rows are still incomplete after one follow-up pass (
 
 | Market | Resolved | Completed | Completion | Median days |
 | --- | --- | --- | --- | --- |
-| ASX | 286 | 234 | 82% | 118 |
+| ASX | 287 | 235 | 82% | 117 |
 | NZX | 37 | 28 | 76% | 123 |
 
 ## By structure
 
 | Structure | Resolved | Completed | Completion | Median days |
 | --- | --- | --- | --- | --- |
-| scheme | 236 | 202 | 86% | 124 |
+| scheme | 237 | 203 | 86% | 123 |
 | full_takeover | 79 | 55 | 70% | 72 |
 | partial_takeover | 8 | 5 | 62% | 98 |
 
@@ -33,7 +33,7 @@ The Australian 2015 to 2024 rows are still incomplete after one follow-up pass (
 
 | Bidder | Resolved | Completed | Completion | Median days |
 | --- | --- | --- | --- | --- |
-| trade | 202 | 168 | 83% | 121 |
+| trade | 203 | 169 | 83% | 121 |
 | private_equity | 44 | 38 | 86% | 114 |
 | existing_holder | 41 | 28 | 68% | 70 |
 | consortium | 23 | 19 | 83% | 134 |
@@ -46,7 +46,7 @@ The Australian 2015 to 2024 rows are still incomplete after one follow-up pass (
 | --- | --- | --- | --- | --- |
 | cash | 214 | 179 | 84% | 116 |
 | scrip | 52 | 40 | 77% | 127 |
-| mixed | 45 | 34 | 76% | 120 |
+| mixed | 46 | 35 | 76% | 120 |
 | unknown | 12 | 9 | 75% |  |
 
 ## Why deals failed
