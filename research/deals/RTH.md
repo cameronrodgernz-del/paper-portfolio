@@ -11,17 +11,17 @@ scrip_ratio: 0
 acquirer_ticker:
 currency: AUD
 announce_date: 2026-10-19
-booklet_date:
-first_court_date: 2026-12-04
+booklet_date: 2026-12-10
+first_court_date: 2026-12-03
 meeting_date: 2027-01-22
 offer_close_date:
-second_court_date: 2027-01-29
-effective_date: 2027-02-01
-record_date: 2027-02-03
-implementation_date: 2027-02-10
+second_court_date: 2027-02-05
+effective_date: 2027-02-08
+record_date: 2027-02-10
+implementation_date: 2027-02-17
 end_date: 2027-04-18
 dates_basis: Announce date confirmed (19 Oct 2026; deed dated 18 Oct 2026). All other dates are indicative, from Schedule 1 of the Scheme Implementation Deed (booklet lodged with ASIC 18 Nov 2026, first court 4 Dec, booklet despatch 8 Dec, meeting 22 Jan 2027, second court 29 Jan, effective 1 Feb, record 3 Feb, implementation 10 Feb 2027). The announcement itself says booklet "early December 2026", meeting "late January 2027", implementation "February 2027". End date is my calculation: the deed says six months after the date of the deed (dated 18 Oct 2026), so 18 Apr 2027, unless the parties agree another date.
-stage: announced
+stage: booklet_out
 vote_threshold: 75% of votes cast and a majority by number of RAS shareholders present and voting (Corporations Act s411(4)(a)(ii)), then Federal Court of Australia approval
 bidder_stake_pct: none disclosed
 intentions_pct: 34.0
@@ -31,10 +31,10 @@ ier: Not yet released; the independent expert had not been named publicly as at 
 break_fee: RAS pays The PA 1% of the equity value implied by the scheme price (about A$0.5 million) in set cases (competing deal completes, change of recommendation, material breach); not payable just because the vote fails
 reverse_break_fee: None found in the Scheme Implementation Deed
 regulators: Federal Court of Australia (first and second court hearings); ASIC review of the scheme booklet; no FIRB, ACCC, due diligence or financing condition (announcement says so expressly); general condition that no court or regulator restrains the scheme
-conditions_open: Independent expert concludes the scheme is in the best interests of shareholders, and does not change that view before 8am on the second court date; shareholder approval; court approval; no court or regulatory restraint; no target prescribed occurrence; target and bidder warranties true; all RAS options and performance rights vested, settled in cash, lapsed or cancelled; no target material adverse change (A$800,000 recurring annualised hit to FY27 or FY28 adjusted EBITDA, or a cyber incident costing over A$500,000); none of the named key employees leaves or gives or receives notice
-conditions_met: None announced as at 1 Nov 2026
+conditions_open: Independent expert does not change its view before 8am on the second court date; shareholder approval; court approval; no court or regulatory restraint; no target prescribed occurrence; target and bidder warranties true; all RAS options and performance rights vested, settled in cash, lapsed or cancelled; no target material adverse change (A$800,000 recurring annualised hit to FY27 or FY28 adjusted EBITDA, or a cyber incident costing over A$500,000); none of the named key employees leaves or gives or receives notice
+conditions_met: Independent expert (Grant Thornton) concluded fair and reasonable and in the best interests of holders, absent a superior proposal (booklet, 3 Dec 2026); first court orders 3 Dec 2026
 ticking_fee: None
-last_checked: 2026-11-01
+last_checked: 2026-12-15
 ---
 ## In short
 UK-based The Press Association (part of PA Media Group, owner of the Podium racing data business) signed a binding Scheme Implementation Deed on 18 October 2026, announced 19 October, to buy all of RAS Technology Holdings for A$1.04 cash a share. That is an equity value of about A$49.8 million on 47,885,899 shares, so it is under the A$100m screen but was asked for specifically. The board recommends it unanimously and the two co-founders, who hold 34.0%, intend to vote for it, so the vote is very likely to pass if the expert says the price is in shareholders' best interests. There is no FIRB, ACCC or financing condition, so timing is mainly the court and booklet process, with payment indicated for 10 February 2027. The last price was A$1.015 (bid 1.01, ask 1.015 on the ASX quote page), a gross spread of about 2.5% to A$1.04 over roughly three and a half months.
@@ -75,6 +75,7 @@ UK-based The Press Association (part of PA Media Group, owner of the Podium raci
 - Competing bid (helps a holder): low, about 5 to 10%. Racing data has a few logical buyers, but the deal has no-shop, no-talk and matching rights, the founders' support is "in the absence of a superior proposal", and the break fee is only about A$0.5m. The share price trading below A$1.04 suggests the market isn't pricing a contest.
 
 ## Recent announcements
+- 3 and 10 Dec 2026 (read 15 Dec): the Federal Court ordered the scheme meeting on 3 Dec and the booklet went out on 10 Dec. Grant Thornton finds the scheme fair, reasonable and in holders' best interests absent a superior proposal (valuation range not seen). Meeting 11am Sydney Fri 22 Jan 2027, as before; second court 5 Feb, effective 8 Feb, record 10 Feb, implementation 17 Feb 2027, a week later than the old dates. A$1.04 cash unchanged. Sources: Kalkine, https://kalkinemedia.com/au/news/announcements/ras-technology-holdings-gains-federal-court-approval-to-hold-scheme-meeting-for-pa-media-acquisition-at-104-per-share and https://kalkinemedia.com/au/news/announcements/ras-technology-holdings-sends-scheme-booklet-for-upcoming-pa-media-group-acquisition-vote (secondary).
 - 26 Oct 2026: Change in substantial holding, Harvest Lane Asset Management 9.31% to 12.60% (change on 22 Oct).
 - 23 Oct 2026: Change in substantial holding, Harvest Lane 5.61% to 9.31% (change on 21 Oct).
 - 22 Oct 2026: Becoming a substantial holder, Harvest Lane 5.61% (from 20 Oct).

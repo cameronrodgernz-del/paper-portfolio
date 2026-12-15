@@ -21,7 +21,7 @@ record_date: 2026-10-29
 implementation_date: 2026-11-05
 end_date: 2026-12-31
 dates_basis: Confirmed by ASX announcements - First Court orders and ASIC registration of the booklet 15 Sep 2026; booklet dispatched 22 Sep 2026; meetings 22 Oct 2026; Second Court approval 26 Oct 2026; Effective (orders lodged with ASIC) 27 Oct 2026; Record Date 29 Oct 2026 (as scheduled; no separate confirmation announcement yet). Indicative - Implementation Date 5 Nov 2026, new CRML shares to begin trading on Nasdaq 6 Nov 2026, EUR removed from the ASX Official List at 10.00am AEDT on 6 Nov 2026. End Date 31 Dec 2026 under the amended SID (or a later agreed date).
-stage: unconditional
+stage: implemented
 vote_threshold: 75% of votes cast and a majority by number of holders present and voting (passed 22 Oct 2026 - Share Scheme 99.96% of votes cast and 97.22% by number; Option Scheme 100.00% and 100.00%)
 bidder_stake_pct:
 intentions_pct: 10.28
@@ -34,7 +34,7 @@ regulators: Supreme Court of Western Australia - approved 26 Oct 2026; ASIC and 
 conditions_open: None. The schemes are Effective and binding; only implementation (issue of new CRML shares on 5 Nov 2026) remains.
 conditions_met: Shareholder approval (22 Oct 2026); Optionholder approval (22 Oct 2026); Related Party Resolutions (22 Oct 2026); Independent Expert best interests conclusion; Security Cancellation Deeds; Minimum Cash Condition; ASIC and ASX approvals; no restraints; Court approval (26 Oct 2026); orders lodged with ASIC (27 Oct 2026)
 ticking_fee: None
-last_checked: 2026-11-01
+last_checked: 2026-12-15
 ---
 ## In short
 This is a live deal that is all but finished, not a stale one. Critical Metals Corp. (Nasdaq: CRML) is acquiring European Lithium by schemes of arrangement; holders get 0.045 new CRML shares per EUR share, because CRML's share price fell below the US$8.00 collar floor and the maximum ratio applied. Both schemes were approved on 22 October 2026, the Court approved them on 26 October and they became Effective on 27 October, when EUR shares were suspended. The record date was 29 October and the new CRML shares are due to be issued on 5 November 2026, trading on Nasdaq from 6 November. The deal is well over the A$100m threshold: about A$995m at the announced terms (A$0.58 implied on 1,716,366,113 shares) and about A$810m at the final ratio (0.045 x US$7.25 Scheme VWAP / 0.7021 = about A$0.465 on 1,742,542,187 shares).
@@ -74,6 +74,7 @@ This is a live deal that is all but finished, not a stale one. Critical Metals C
 - Note for the database: the expert found the Share Scheme not fair (but reasonable), which is unusual and worth recording.
 
 ## Recent announcements
+- 5 Nov 2026 (read 15 Dec): implemented as timetabled. All shares went to Critical Metals and holders got 0.045 new CRML shares each; 90,539,994 new CRML shares issued in all. Source: Critical Metals' release, https://investingnews.com/critical-metals-corp-completes-acquisition-of-european-lithium/.
 - 29 Oct 2026: Quarterly activities report and Appendix 5B.
 - 28 Oct 2026: Option Scheme Consideration - exchange rate 0.7021, 0.0353158621 CRML shares per option; Appendix 2A shows 1,742,542,187 EUR shares on issue.
 - 27 Oct 2026: Schemes become Effective; ASX suspension from close of trading.

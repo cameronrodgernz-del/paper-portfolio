@@ -19,7 +19,7 @@ second_court_date:
 effective_date:
 record_date:
 implementation_date: 2027-03-31   # coverage says the parties target "early 2027"; the day is the desk's placeholder
-end_date:
+end_date: 2027-08-17   # nine months after the deed date (Schedule 1), to confirm against the deed's date; can extend, capped at 15 months
 dates_basis: Scheme implementation deed signed and announced before the open on Tuesday 17 Nov 2026 (TipRanks summary timestamped 16 Nov 22:59 UTC). No timetable seen beyond implementation in early 2027; end date not yet read
 stage: announced
 vote_threshold: 75% of votes cast and, unless the Court orders otherwise, a majority by number of holders voting (the usual scheme test; to confirm in the booklet)
@@ -30,11 +30,11 @@ board: Unanimous in favour, in the absence of a Superior Proposal and subject to
 ier: Not yet appointed or named
 break_fee: not yet read
 reverse_break_fee: not yet read
-regulators: "Customary regulatory approvals" per the announcement summary; FIRB named in one report (Motley Fool) and US antitrust in another (Dealroom); neither confirmed from the deed. The Evaris Pharma sale of Mayne's international and Australian manufacturing business, itself needing ACCC approval, must complete first
-conditions_open: Holder approval; Court approval; Independent Expert concluding best interests; customary regulatory approvals (FIRB and US antitrust reported, to confirm); completion of the sale of the International business to Evaris Pharma (needs ACCC approval); usual no Material Adverse Change and no Prescribed Occurrence (to confirm)
+regulators: FIRB (clause 3.1(a)) and US HSR (3.1(b)), both outstanding; voluntary CFIUS declaration planned, not a listed condition; ACCC approval needed for the separate sale of the international business to Evaris Pharma
+conditions_open: FIRB; US HSR; Holder approval; Court approval; Independent Expert concluding best interests; completion of the sale of the International business to Evaris Pharma (needs ACCC approval); no Material Adverse Change; no Prescribed Occurrence; no restraint; no convertible securities left at the record date
 conditions_met: none yet; no financing condition (Richter funds from its own cash, per the coverage)
 ticking_fee:
-last_checked: 2026-11-17
+last_checked: 2026-12-15
 ---
 ## In short
 Gedeon Richter agreed on 17 November 2026 to buy Mayne Pharma by scheme for A$6.40 cash a share, about A$604m, 99.4% above the A$3.21 close on 16 November and 124% above the 30-day average. The board recommends it unanimously, subject to the expert and no better offer, and the three largest holders (about 22%) support it. Beyond the vote, the expert and the Court, it waits on customary regulatory approvals and on the completion of Mayne's sale of its international business to Evaris Pharma, which needs the ACCC. Mayne's A$41.1m of convertible notes due 31 December 2026 and its earlier failed A$7.40 scheme with Cosette (terminated in 2025, then litigated) are the background. MYX traded about A$5.71 to A$5.81 on 17 November, 9% to 11% below the offer.
@@ -61,6 +61,7 @@ Gedeon Richter agreed on 17 November 2026 to buy Mayne Pharma by scheme for A$6.
 - Undisturbed price: no earlier Richter approach was found, so the undisturbed date stays 16 Nov 2026. The Cosette scheme was a different deal that ended in 2025; the share has traded freely since.
 
 ## Recent announcements
+- 17 Nov 2026 deed (primary, first read 15 Dec): conditions 3.1(a) to (j) confirmed as FIRB, US HSR, expert, Court, holders, no restraint, no Prescribed Occurrence, no Material Adverse Change, completion of the International Business Divestment, and no convertibles at the record date. Break fee and reverse break fee A$6m each. End Date nine months after the deed. Timetable: first court and booklet mid-December 2026, meeting late January 2027, second court March, implementation mid to late March 2027. No court or booklet release found by 15 Dec. Source: https://announcements.asx.com.au/asxpdf/20261117/pdf/076p3c2f8vv7cz.pdf (first 200,000 characters read).
 - 17 Nov 2026: Mayne enters a scheme implementation deed with Gedeon Richter at A$6.40 cash a share; unanimous board recommendation subject to the expert and no superior proposal; Funicular, Mathieson and Trium (about 22.14%) support. Sources: TipRanks summary of the release, Investing.com, Inside FMCG, Motley Fool, Dealroom (all secondary; the ASX release could not be opened from the desk).
 
 ## Sources

@@ -31,10 +31,10 @@ ier: Kroll Australia Pty Ltd appointed; report not yet released
 break_fee: Cleanaway pays A$69,794,325 in specified circumstances
 reverse_break_fee: Sedum pays A$69,794,325, but only if it fails to pay the Scheme Consideration or Cleanaway terminates for Sedum's material breach; no reverse fee for regulatory failure
 regulators: FIRB (Treasurer no objection under FATA) - not announced as lodged or decided; ACCC (determination under the mandatory regime in force from 1 Jan 2026) - not announced as notified, and no entry could be found (register not directly searchable from here); Kuwait Competition Protection Authority (only if a mandatory filing applies) - not announced; Saudi General Authority for Competition (only if a mandatory filing applies) - not announced; ASIC and ASX - pending; Federal Court of Australia (Melbourne) - pending. The deed requires each party to apply for its regulatory approvals within 15 Business Days of 19 Oct 2026, which is 10 Nov 2026 (Melbourne Cup Day, 3 Nov, is not a Business Day).
-conditions_open: FIRB; ACCC; Kuwait; Saudi Arabia; other regulatory approvals required by law; ASIC and ASX; Independent Expert concludes best interests; no Material Adverse Change; no Prescribed Occurrence; Specified Contract change of control consents by 5.00pm on 14 Dec 2026 (or later agreed date); shareholder approval; no restraints in Australia, Saudi Arabia or Kuwait; Court approval
-conditions_met: None disclosed
+conditions_open: FIRB; Kuwait; Saudi Arabia; other regulatory approvals required by law; ASIC and ASX; Independent Expert concludes best interests; no Material Adverse Change; no Prescribed Occurrence; shareholder approval; no restraints in Australia, Saudi Arabia or Kuwait; Court approval
+conditions_met: ACCC (determination that the scheme need not be notified, 4 Dec 2026 release, condition 3.2(b)); Specified Contract consents condition 3.2(j) waived by EQT (4 Dec 2026)
 ticking_fee: A$0.0002 per share per day from 1 Jun 2027 to the Implementation Date, if implementation is after 31 May 2027
-last_checked: 2026-11-01
+last_checked: 2026-12-15
 ---
 ## In short
 EQT Infrastructure, through Sedum Group, has agreed to buy Cleanaway by scheme for A$3.095 cash per share less any dividends Cleanaway pays before the deal, with a fully franked special dividend of about 14.5 to 19 cents expected inside that price. The deed was signed on 19 October 2026 and nothing has been filed publicly yet: no booklet, no expert report, and no announced FIRB or ACCC lodgement. Payment by the end of March 2027 depends on FIRB, the ACCC (under the new mandatory regime) and two Middle East competition approvals arriving before a Second Court Date in early March 2027. A ticking fee of A$0.0002 per share per day starts on 1 June 2027, which gives holders some protection against slippage. The last price was A$3.00, about 3.1% below A$3.095 before counting franking credits.
@@ -81,6 +81,7 @@ EQT Infrastructure, through Sedum Group, has agreed to buy Cleanaway by scheme f
 - Competing bid (helps holders): Cleanaway ran exclusivity with EQT since August, and EQT has matching rights. Another infrastructure fund could still bid during the scheme period. Rough chance of a rival proposal: 5%.
 
 ## Recent announcements
+- 4 Dec 2026 (read 15 Dec): the ACCC determined the scheme does not need to be notified, meeting condition 3.2(b), and EQT waived the Specified Contract consents condition 3.2(j), which had a 14 Dec deadline. Still open: the remaining regulatory approvals (not listed in the release), holders and the Court. Cleanaway expects to ask the Federal Court for the meeting orders on or about 17 Dec, with the booklet soon after. Board recommendation unchanged. Source: the ASX release, https://announcements.asx.com.au/asxpdf/20261204/pdf/077g700mxxk959.pdf.
 - 30 Oct 2026: Pentwater GN20 disclosure - cash-settled swaps over 134,975,427 shares as at 28 Oct 2026 (up from 112,531,448 at 20 Oct 2026).
 - 28 Oct 2026: State Street change in substantial holding to 11.84%.
 - 27 Oct 2026: UBS Group became a substantial holder at 5.31%.

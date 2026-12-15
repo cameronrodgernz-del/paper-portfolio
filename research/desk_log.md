@@ -824,3 +824,41 @@ Analysed: no card tonight. With no 14 Dec valuation in the ledger, section 3 bar
 Placed: nothing.
 
 Next: PPC second court and end of Ingenia's walk right 15 Dec; SND earn-out, PGW guidance and SKC Grand Hotel settlement 15 Dec (watch events); BET Phase 2 submissions, CAA anti-dumping and SAN annual meeting 16 Dec; Nuix hard exclusivity ends 16 Dec; RWC implementation 18 Dec; MMA offers open about 18 Dec; GL1 meeting, SDF second court and MPG target company statement 22 Dec; A11 new meeting date to be announced. The practice ledger ends 31 Dec; the stale rate test still needs Cam's decision before any valuation can be saved.
+
+## 2026-12-15, Nightly job started by the desk and failed the same stale rate test a twenty-first night, so no valuation and nothing placed; court approves the Peet scheme (PPC); Metro Glass (MPG) offer found unconditional since 9 Dec; six more deal files caught up
+
+Checked:
+- All 19 test files in tests/ pass under python3 -I on the repository's data (before and after tonight's changes).
+- No "Nightly data" commit for 15 Dec. Two scheduled runs started on the evening of 15 Dec NZ, before the desk: 49457537234 (3:45 UTC) failed and 49469128871 (5:12 UTC) ended as a success with nothing saved, which fits the season gate. The desk wrote "Desk run 2026-12-15 21:46 NZ: the 8:17pm job had not landed" to config/run_now.txt and pushed it (2d7b68f). Run 49500687275 started at 8:46 UTC, fetched the data, then failed at "Engine checks" at 9:50pm NZ on the same check as before: tests/test_hedges.py, "NZ monthly average is not used before its month ends" (0.0298 against FRED's ('2026-10-15', 0.0313), ('2026-11-15', 0.0325)). Nothing saved. The run had finished, so the 45-minute wait was not needed.
+- The desk again did not change the test (it is one of the job's safety checks, so the fix waits for Cam; see the 17 Nov entry for the two-line change). The practice ledger has now missed twenty-one sessions (17 Nov to 15 Dec), and the deal size trial has had no nightly run either. Neither can be backdated. No orders, nothing entered in the ledger; watching only.
+- The weekly "ASIC short positions" workflow is still failing (12 Dec run; cause in the 14 Dec entry).
+- reports/data_checks.md is still the 16 Nov one: no price flags. Key date passed: PPC's second court (15 Dec), handled below.
+
+Live deals changed (sources are in each deal file):
+- PPC (Peet, Ingenia): the Federal Court approved the scheme on 15 Dec; Ingenia did not use its right to walk. Effective and last trading 16 Dec, record 18 Dec, payment 4 Jan 2027. Stage to court_approved. Source: Kalkine summary, 15 Dec (secondary).
+- MPG (Metro Glass, Amari): unconditional since 9 Dec, after MGI accepted for 51% and Amari waived the rest. Holders are paid within five working days of accepting, and by Christmas if they accept by 17 Dec. Amari at 57.656% on 11 Dec. Stage to unconditional. The desks of 9 to 14 Dec missed this and logged "nothing new". The row keeps 5 Feb 2027 as the latest payment date. Sources: the NZX notice page and Amari's offer site.
+- RTH (RAS Technology, PA Media): meeting orders 3 Dec, booklet sent 10 Dec, Grant Thornton says fair and reasonable. Second court moves from 29 Jan to 5 Feb and payment from 10 to 17 Feb 2027; meeting still 22 Jan. Stage to booklet_out. Missed on 3 and 10 Dec.
+- CWY (Cleanaway, EQT): ACCC condition met and the contract consents condition waived, both 4 Dec; first court about 17 Dec. Missed on 4 Dec. Source: the ASX release.
+- GL1 (Global Lithium, Titan): ACCC waiver granted 1 Dec, so no regulator is left. This settles the open point in the 14 Dec entry. Source: the ASX release.
+- SDF (Steadfast): ACCC cleared, reported 8 Dec; FIRB, FCA and MAS still open a week before the 22 Dec court date. Missed on 8 Dec.
+- FPR (FleetPartners, SG Fleet): NZ Commerce Commission condition met, reported 11 Dec; ACCC, FIRB and OIO open.
+- RWC: A$ payment fixed at A$5.0817 a share, paid 18 Dec. AX1: Frasers at 26.98% after purchases to 4 Dec.
+- MYX and BRI: the November releases were read for the first time (MYX in part, the first 200,000 characters). MYX: FIRB and US HSR are conditions, A$6m fees each way, end date nine months after the deed (set to 17 Aug 2027, to confirm). BRI: end date 12 Jun 2027, one day earlier. No court or booklet news found for either.
+- MEI: booklet still due in December, no Brazil filing found; the mine's installation licence has slipped to early 2027.
+- Terms notes rewritten by hand for AX1, SDF, PPC, RWC, MEI, CWY, FPR, RTH, GL1, MPG and MYX. No cash or scrip terms changed.
+- Nothing new found for BET, A11 or MMA (offers open about 18 Dec). Their files keep their check dates. Several company and NZX pages opened tonight, but the ASX and NZX announcement lists were not read, so "nothing found" is a search result, not proof.
+- EUR (European Lithium, not on the live list): completion on 5 Nov confirmed from Critical Metals' release. Database row AU-2026-11: completed, outcome date 5 Nov 2026, 170 days; file stage to implemented. Base rates and odds rerun (ASX 288 resolved, 82% completed, median 118 days). RCT's 30 Nov payment is not confirmed in its file.
+- No new binding ASX or NZX control deal of A$100m (NZ$20m) or more found. Still non-binding, so not added: Tourism Holdings (Indie Campers NZ$3.30, exclusive to 5pm 23 Dec), MAAS Group (CEO-linked entity, A$4.25), G8 Education (A$0.26, six weeks' exclusivity from 12 Nov), Nuix (Haveli A$2.75).
+- src/deal_files.py --add then reported no changes. src/deal_monitor.py rerun. Its prices are still the stored mid-November closes, so the gaps shown (PPC, GL1, MPG and MYX above all) are stale and are not signals. US leads watched only (test 9b not passed).
+
+Research watch list (reports/watch_triggers.md is still the 17 Nov one; its hits, SMG and AWJ, were dealt with on 17 Nov):
+- SND, Aqua Metro earn-out: already done. The full A$12m was earned (A$7.0m cash, A$5m in shares; StockWire X, 23 Nov, https://stockwirex.com/?p=57655) and 6,568,843 shares were issued on 2 Dec (Kalkine, https://kalkine.com.au/news/announcements/saunders-international-issues-6568843-shares-for-aqua-metro-acquisition), about 76c each by the desk's arithmetic. The cash is A$0.15m more than the A$6.85m the event line allowed for. No Ahrens notice, bid or block sale seen. Not reopened. Event date corrected to 2 Dec.
+- SKC, Grand Hotel sale: completed 15 Dec for NZ$221m before adjustments; SkyCity manages the hotel to 30 Jun 2027 (https://www.nzx.com/announcements/485642). No fresh price tonight; last noted NZ$0.66 on 11 Dec against NZ$0.635. Not reopened.
+- PGW, guidance reassessment (an inferred date): no guidance update found; latest seen is a company secretary resignation on 10 Dec (https://www.nzx.com/announcements/485354). Not reopened; look again tomorrow.
+- No research card is "ready" and none is held.
+
+Analysed: no card tonight. With no 15 Dec valuation in the ledger, section 3 bars any card; no special situation type has passed.
+
+Placed: nothing.
+
+Next: PPC effective and last trading, BET Phase 2 submissions, CAA anti-dumping and SAN annual meeting 16 Dec; CWY first court about 17 Dec; RWC payment, PPC record, MMA offers open and the practice run review 18 Dec; GL1 meeting, SDF second court and MPG target company statement 22 Dec; Tourism Holdings exclusivity ends 23 Dec; PPC payment 4 Jan 2027. The practice ledger ends 31 Dec; the stale rate test still needs Cam's decision before any valuation can be saved.

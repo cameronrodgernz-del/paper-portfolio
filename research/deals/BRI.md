@@ -19,7 +19,7 @@ second_court_date:
 effective_date:
 record_date:
 implementation_date: 2027-02-26  # indicative "late February 2027"; the day is the desk's placeholder
-end_date: 2027-06-13             # "7 months after the announcement date" per the coverage; calendar date is the desk's arithmetic, to confirm against the deed
+end_date: 2027-06-12             # seven months after the 12 Nov 2026 deed date (primary)
 dates_basis: Indicative timetable of 13 Nov 2026 as reported: draft booklet to ASIC end Nov 2026, first Court hearing mid Dec 2026, despatch late Dec 2026 or early Jan 2027, scheme meeting early Feb 2027, second Court hearing mid Feb 2027, record and implementation late Feb 2027. No exact dates yet
 stage: announced
 vote_threshold: Requisite majorities (75% of votes cast and, unless the Court orders otherwise, a majority by number of holders voting). CTL's own 19.9% is expected to be excluded from or voted in a separate class; to confirm in the booklet
@@ -34,7 +34,7 @@ regulators: ACCC merger clearance (may be a notification waiver): open. FIRB not
 conditions_open: Holder approval; Court approval; Independent Expert concluding best interests; ACCC clearance (or notification waiver); no Material Adverse Change to profitability or net tangible assets and no Prescribed Occurrence; change-of-control consents from counterparties to a limited number of contracts
 conditions_met: Confirmatory due diligence completed during exclusivity (not a condition); no financing condition (CTL funds from cash reserves and debt under a financier's commitment letter)
 ticking_fee:
-last_checked: 2026-11-13
+last_checked: 2026-12-15
 ---
 ## In short
 CTL, a private vehicle run by Shan Kanji that already owns 19.9% of Big River, signed a binding scheme implementation deed on 13 November 2026 to buy the rest for A$1.62 cash a share (about A$156m equity, A$216m enterprise value). That is a 45.9% premium to the A$1.11 close on 12 November. The board backs it unanimously, and Anacacia and NAOS, holding about 59.5% between them, intend to vote for it, so the vote looks safe. The open items are the independent expert, ACCC clearance and the Court; payment is pencilled in for late February 2027. Part of the price may come as a franked special dividend of up to 21c.
@@ -70,6 +70,7 @@ Sydney time (NZDT is 2 hours ahead). All from the 13 Nov 2026 release as reporte
 - Competing proposal: low. The bidder holds 19.9% and the two largest holders have committed intentions, which a rival would have to dislodge.
 
 ## Recent announcements
+- 13 Nov 2026 release (primary, first read 15 Dec): conditions, the A$0.21 special dividend cap and the A$1.56m fees each way match this file. ACCC may be met by a waiver. ASIC and ASX consents and dealing with equity incentives are also conditions. The deed is dated 12 Nov, so the End Date is about 12 Jun 2027 (was 13 Jun). Implementation targeted for the first quarter of 2027. No ACCC, court or booklet release found by 15 Dec. Source: https://announcements.asx.com.au/asxpdf/20261113/pdf/076khx5z584442.pdf.
 - 13 Nov 2026: binding Scheme Implementation Deed with CTL (Aust) Pty Ltd at A$1.62 cash a share; unanimous board recommendation; Anacacia and NAOS (about 59.5%) intend to vote in favour; special dividend of up to A$0.21 may be paid and deducted; reciprocal A$1.56m break fees; implementation targeted for late Feb 2027. Source: secondary reports of the release (below); the ASX release itself could not be opened; to confirm against the primary.
 
 ## Sources
