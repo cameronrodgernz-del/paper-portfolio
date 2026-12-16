@@ -14,30 +14,30 @@ announce_date: 2026-12-04
 booklet_date:
 first_court_date:
 meeting_date:
-offer_close_date: 2027-01-18     # desk's estimate: offer opens 18 Dec and stays open at least one month; no close date seen
+offer_close_date: 2027-01-27     # 7pm Sydney, unless extended (Maronan, 15 Dec)
 second_court_date:
 effective_date:
 record_date:
-implementation_date: 2027-01-18  # desk's estimate of payment for an early acceptance; the offer is unconditional, so payment runs from acceptance under the bidder's statement terms (not yet read)
+implementation_date: 2027-01-27  # desk's estimate, set to the close date; the offer is unconditional, so payment runs from acceptance under the bidder's statement terms (not yet read)
 end_date:
-dates_basis: Bid implementation deed and bidder's statement announced 4 Dec 2026 (bidder's statement lodged with ASIC and served that day). Register date for the bid class 8am Sydney 7 Dec 2026. Offer expected to open 18 Dec 2026 for at least one month. Target's statement due by 4 Jan 2027. Close and payment dates are the desk's estimates, not from a document
-stage: announced              # the bid is unconditional, but offers are not yet sent (open about 18 Dec), so it stays announced until they open
+dates_basis: Bid implementation deed and bidder's statement announced 4 Dec 2026 (bidder's statement lodged with ASIC and served that day). Register date for the bid class 8am Sydney 7 Dec 2026. Revised 15 Dec 2026: offer opens 21 Dec, closes 7pm Sydney 27 Jan 2027 unless extended; target's statement and expert's report together by 5 Jan 2027 (all indicative). The payment date is the desk's estimate
+stage: announced              # the bid is unconditional, but offers are not yet sent (open 21 Dec), so it stays announced until they open
 vote_threshold: none (takeover bid); no minimum acceptance condition
 bidder_stake_pct:                # largest holder; percentage not seen yet, to read from the bidder's statement
 intentions_pct:
 blocking_holders: None can block an unconditional bid. Holders who do not accept are left in a company controlled by Kinterra if it passes 50% but not 90%
 board: Unanimous recommendation to accept, in the absence of a superior proposal and subject to the independent expert concluding fair and reasonable or not fair but reasonable
-ier: Not yet named or released (comes with the target's statement, due by 4 Jan 2027)
+ier: Not yet named or released (comes with the target's statement, due by 5 Jan 2027)
 break_fee: A$2.43 million reimbursement fee payable by Maronan in certain circumstances
 reverse_break_fee: none reported
 regulators: None reported as conditions (the offer is unconditional); FIRB not mentioned in the coverage seen
 conditions_open: none (offer unconditional); the board's recommendation depends on the independent expert and no superior proposal
 conditions_met: Bid implementation deed signed 4 Dec 2026; bidder's statement lodged 4 Dec 2026
 ticking_fee: none
-last_checked: 2026-12-04
+last_checked: 2026-12-16
 ---
 ## In short
-Isa Resources, part of Kinterra and already Maronan's largest shareholder, signed a bid implementation deed on 4 December 2026 and lodged an unconditional, best and final, off-market takeover bid at A$0.63 cash a share, about A$243m fully diluted. That is 56% above the A$0.405 close on 1 December and 71% above the 30-day VWAP of A$0.368. With no conditions and no minimum acceptance, holders who accept get paid whether or not anyone else does; the main risk to a holder is not completion but the price drifting if the expert or a rival changes nothing. The offer opens about 18 December for at least a month; the target's statement and expert's report are due by 4 January 2027.
+Isa Resources, part of Kinterra and already Maronan's largest shareholder, signed a bid implementation deed on 4 December 2026 and lodged an unconditional, best and final, off-market takeover bid at A$0.63 cash a share, about A$243m fully diluted. That is 56% above the A$0.405 close on 1 December and 71% above the 30-day VWAP of A$0.368. With no conditions and no minimum acceptance, holders who accept get paid whether or not anyone else does; the main risk to a holder is not completion but the price drifting if the expert or a rival changes nothing. The offer opens on 21 December and closes on 27 January 2027 unless extended; the target's statement and expert's report are due together by 5 January 2027.
 
 ## Conditions
 - None: the offer is unconditional with no minimum acceptance (TipRanks and Mining.com.au summaries of the 4 Dec releases).
@@ -49,9 +49,9 @@ Sydney time (NZDT is 2 hours ahead). From secondary coverage of the 4 Dec releas
 - 1 Dec 2026: last close quoted before the bid, A$0.405 (5-day VWAP A$0.369, 30-day VWAP A$0.368). October 2026 placement at A$0.40.
 - 4 Dec 2026: bid implementation deed and bidder's statement announced. Confirmed.
 - 7 Dec 2026, 8am: register date for holders in the bid class. Confirmed by the bidder's statement summary.
-- 18 Dec 2026: offer expected to open, for at least one month. Indicative.
-- 4 Jan 2027: target's statement with the expert's report due. Indicative.
-- About 18 Jan 2027: earliest close. Desk's estimate.
+- 21 Dec 2026: offer opens (was 18 Dec). Indicative.
+- 5 Jan 2027: target's statement with the expert's report due (was 4 Jan). Indicative; Maronan has asked ASIC for more time if needed.
+- 27 Jan 2027, 7pm: offer closes unless extended. Indicative.
 
 ## Risks to completion
 - Non-payment for an accepting holder: very small, the bid is unconditional and Kinterra is the funder (funding not yet read from the bidder's statement).
@@ -60,6 +60,7 @@ Sydney time (NZDT is 2 hours ahead). From secondary coverage of the 4 Dec releas
 - Undisturbed price: the 1 Dec close A$0.405 is used. No earlier approach found; the October 2025 Takeovers Panel application (by a holder, about a placement) was withdrawn on 10 Nov 2025 and named no bidder.
 
 ## Recent announcements
+- 2026-12-15 (found 16 Dec): timetable revised. Offer opens 21 Dec, at Kinterra's request (one business day later), and closes 7pm Sydney 27 Jan 2027 unless extended. Target's statement and expert's report to be released together by 5 Jan 2027; Maronan has applied to ASIC for extra time if needed, with no decision yet. Terms unchanged. Source: Kalkine summary, https://kalkine.com.au/news/announcements/maronan-metals-updates-takeover-targets-statement-timetable-offer-opens-21-december-2026 (secondary; the release itself not read).
 - 2026-12-04: Bid implementation deed with Isa Resources (Kinterra) at A$0.63 cash, unconditional, best and final; board recommends; bidder's statement lodged.
 
 ## Sources

@@ -862,3 +862,35 @@ Analysed: no card tonight. With no 15 Dec valuation in the ledger, section 3 bar
 Placed: nothing.
 
 Next: PPC effective and last trading, BET Phase 2 submissions, CAA anti-dumping and SAN annual meeting 16 Dec; CWY first court about 17 Dec; RWC payment, PPC record, MMA offers open and the practice run review 18 Dec; GL1 meeting, SDF second court and MPG target company statement 22 Dec; Tourism Holdings exclusivity ends 23 Dec; PPC payment 4 Jan 2027. The practice ledger ends 31 Dec; the stale rate test still needs Cam's decision before any valuation can be saved.
+
+## 2026-12-16, Nightly job started by the desk and failed the same stale rate test a twenty-second night, so no valuation and nothing placed; Sanford (SAN) reopened after a probable Umios nominee joined its board; Peet scheme (PPC) legally effective; Maronan (MMA) offer opens 21 Dec and closes 27 Jan
+
+Checked:
+- All 19 test files in tests/ pass under python3 -I on the repository's data (before and after tonight's changes).
+- No "Nightly data" commit for 16 Dec. Two scheduled runs had started earlier on 16 Dec (UTC): 49706052694 (2:58) failed and 49712553125 (3:44) ended as a success with nothing saved, which fits the season gate. The desk wrote "Desk run 2026-12-16 21:46 NZ: the 8:17pm job had not landed" to config/run_now.txt and pushed it (e1d7568). Run 49756627726 started at 8:46 UTC, fetched the data, then failed at "Engine checks" at 9:50pm NZ: tests/test_hedges.py, "NZ monthly average is not used before its month ends" (0.0298 against FRED's ('2026-11-15', 0.0325), ('2026-12-15', 0.0319)). Nothing saved. The run had finished, so the 45-minute wait was not needed.
+- The fetch now brings in the November average as well, so the two entries the test looks at have moved on by another month. It will not clear by itself; the two-line change in the 17 Nov entry is still what is needed. The desk again did not change the test, because it is one of the job's safety checks and waits for Cam.
+- The practice ledger has now missed twenty-two sessions (17 Nov to 16 Dec), and neither it nor the deal size trial can be backdated. No orders, nothing entered in the ledger; watching only.
+- reports/data_checks.md is still the 16 Nov one: no price flags. Key dates passed or due: PPC effective date (16 Dec), handled below.
+
+Live deals changed (sources are in each deal file):
+- PPC (Peet, Ingenia): the court orders were lodged with ASIC on 16 Dec, so the scheme is effective. Peet expected to be suspended from the close; record 18 Dec, payment 4 Jan 2027. Ingenia expects to issue up to 159,582,309 securities on 31 Dec. Stage to unconditional (only the payment is left). Terms unchanged. Source: Kalkine summaries, 16 Dec (secondary).
+- MMA (Maronan, Kinterra): timetable revised on 15 Dec. Offer opens 21 Dec (was 18 Dec) and closes 27 Jan 2027 unless extended; target's statement and expert's report together by 5 Jan (was 4 Jan), with more time sought from ASIC. Expected payment moved from 18 to 27 Jan 2027, still the desk's estimate. Terms unchanged. Source: Kalkine summary, 15 Dec (secondary).
+- Both terms notes updated by hand. src/deal_files.py --add carried the rest.
+
+Live deals, nothing new found: CWY (first court still expected about 17 Dec), MYX (first court and booklet were due mid-December; no result found), BET, AX1, SDF, MEI, FPR, A11, RTH, GL1, BRI, MPG and RWC (payment due 18 Dec). Their files keep their check dates. These were searches and secondary pages: the ASX and NZX announcement lists were not read (three NZX company lists needed an approval no one was there to give), so "nothing found" is a search result, not proof.
+
+New deals: no new binding ASX or NZX control deal of A$100m (NZ$20m) or more found. Still non-binding, so not added: MAAS Group (the independent committee says the CEO's A$4.25 undervalues the company; Business News Australia, 16 Dec, https://www.businessnewsaustralia.com/articles/maas-group-pushes-back-on-14b-privatisation-bid-by-founder-for-undervaluing-the-business.html), Nuix (no update found on the day hard exclusivity ends) and Tourism Holdings (exclusive to 23 Dec). US leads watched only (test 9b not passed).
+
+Deal database unchanged (no deal completed or ended), so base rates and odds were not rerun. src/deal_monitor.py rerun; its prices are still mid-November closes, so the gaps shown are stale and are not signals.
+
+Research watch list (reports/watch_triggers.md is still the 17 Nov one; its hits, SMG and AWJ, were dealt with on 17 Nov):
+- SAN, annual meeting 16 Dec: all four resolutions passed (https://www.nzx.com/announcements/485742). Hiroshi Yahata was elected a director. The meeting notice classed him and John Strowger as not independent because of links to substantial holders (TipRanks summary, https://www.tipranks.com/news/company-announcements/sanford-announces-2026-annual-shareholder-meeting-and-board-resolutions). Strowger is linked to the Tasman group, and Umios (15.53%, Japan) had no seat, so Yahata is most likely Umios's nominee. This is the desk's inference: no source seen names his employer, he isn't on Umios's own board page, and the notice itself could not be opened. The second reopen condition in research/picks/NZ_SAN.md is "a Umios nominee in the notice of meeting", with no price limit, so the INDEX row is marked reopened for the research desk, which should confirm the link first. The notice came out on 17 Nov; the 18 Nov desk did not pick this up. Last close seen NZ$7.00 on 14 Dec (NZX Explorer, secondary). No order: a fresh deep dive and card are needed.
+- CAA, anti-dumping recommendation: not due today. The Trade Remedies Commission extended the final report to 23 Dec in a notice dated 20 Nov (https://www.industry.gov.au/sites/default/files/atrc/public-record/2026-11/691-821-notice-trn-2026-172-extenssion-of-time-to-publish-final-report.pdf). Event date corrected in research/watch_events.csv. Not reopened.
+- PGW, guidance reassessment (inferred 15 Dec): looked again, no update found. Not reopened.
+- No research card is "ready" and none is held.
+
+Analysed: no card tonight. With no 16 Dec valuation in the ledger, section 3 bars any card; no special situation type has passed.
+
+Placed: nothing.
+
+Next: CWY first court about 17 Dec; RWC payment, PPC record, CAA buyback end and the practice run review 18 Dec; MMA offer opens 21 Dec; GL1 meeting, SDF second court and MPG target company statement 22 Dec; CAA anti-dumping report and Tourism Holdings exclusivity 23 Dec; PPC payment 4 Jan 2027. The practice ledger ends 31 Dec; the stale rate test still needs Cam's decision before any valuation can be saved.
