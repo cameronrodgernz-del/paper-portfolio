@@ -894,3 +894,37 @@ Analysed: no card tonight. With no 16 Dec valuation in the ledger, section 3 bar
 Placed: nothing.
 
 Next: CWY first court about 17 Dec; RWC payment, PPC record, CAA buyback end and the practice run review 18 Dec; MMA offer opens 21 Dec; GL1 meeting, SDF second court and MPG target company statement 22 Dec; CAA anti-dumping report and Tourism Holdings exclusivity 23 Dec; PPC payment 4 Jan 2027. The practice ledger ends 31 Dec; the stale rate test still needs Cam's decision before any valuation can be saved.
+
+## 2026-12-17, Nightly job started by the desk and failed the same stale rate test a twenty-third night, so no valuation and nothing placed; Cleanaway (CWY) booklet out, vote 9 Mar 2027; Meteoric (MEI) booklet out, vote 1 Feb and payment moved up to 17 Feb 2027
+
+Checked:
+- All 19 test files in tests/ pass under python3 -I on the repository's data (before and after tonight's changes).
+- No "Nightly data" commit for 17 Dec. Two scheduled runs had started on the morning of 17 Dec NZ: 49866856555 (18:03 UTC on 16 Dec) failed and 49878202817 (18:57 UTC) ended as a success with nothing saved, which fits the season gate. The desk wrote "Desk run 2026-12-17" to config/run_now.txt and pushed it (81e8375). Run 50013375127 started at 8:46 UTC, fetched the data, then failed at "Engine checks" at 9:50pm NZ: tests/test_hedges.py, "NZ monthly average is not used before its month ends" (0.0298 against FRED's ('2026-11-15', 0.0325), ('2026-12-15', 0.0319)). Nothing saved. The run had finished, so the 45-minute wait was not needed.
+- The desk again did not change the test: it is one of the job's safety checks and waits for Cam. The two-line change is in the 17 Nov entry.
+- The practice ledger has now missed twenty-three sessions (17 Nov to 17 Dec), and neither it nor the deal size trial can be backdated. No orders, nothing entered in the ledger; watching only.
+- reports/data_checks.md is still the 16 Nov one: no price flags. No key date passed without its file being updated.
+
+Live deals changed (sources are in each deal file; all are secondary summaries, and neither booklet was opened):
+- CWY (Cleanaway, EQT): the Federal Court ordered the scheme meeting for 9 Mar 2027 and the booklet was registered, both 17 Dec. Kroll says fair and reasonable, value A$2.78 to A$3.22 against A$3.095. The Saudi condition is met; FIRB, Kuwait, holders and the Court are open. The vote is later than the end of February first indicated, so payment by 31 Mar 2027 is tight; the row keeps that date until a new one is seen. Stage to booklet_out.
+- MEI (Meteoric, Lynas): the Supreme Court of WA ordered the meeting on 16 Dec; booklet registered 17 Dec; Grant Thornton says fair and reasonable. Meeting 1 Feb, second court not before 5 Feb, record 10 Feb, payment 17 Feb 2027 (the row had 5 Mar). The summaries say nothing about Brazil's approval, last reported as a January filing with up to 45 days to decide. If it is required, 17 Feb looks too early. Stage to booklet_out.
+- SDF (Steadfast): the 7.25c special has record date 23 Dec and payment 24 Dec, conditional on the scheme becoming effective. Second court still 22 Dec. No report seen that FIRB, the FCA or MAS have approved.
+- Terms notes for CWY, MEI and SDF updated by hand. No cash or scrip terms changed. src/deal_files.py --add carried the rest.
+
+Live deals, nothing new found: AX1, BET, PPC, RWC (payment due 18 Dec), FPR, A11, RTH, GL1 (meeting 22 Dec), BRI, MPG and MMA (offer opens 21 Dec). MYX: its first court hearing and booklet were due mid-December and no result was found. Their files keep their check dates. The ASX and NZX announcement lists were not read (the ASX list needed an approval no one was there to give), so "nothing found" is a search result, not proof.
+
+New deals: no new binding ASX or NZX control deal of A$100m (NZ$20m) or more found.
+- Not added: Resouro Strategic Metals (RAU), an unsolicited C$0.24 cash proposal from Integra Capital with no formal offer yet (https://www.marketindex.com.au/news/asx-200-live-today-thursday-17th-december). Motio, which IVE is buying: holders approved on 17 Dec, court 21 Dec, payment 6 Jan (https://www.sharecafe.com.au/2026/12/17/motio-securityholders-vote-in-favour-of-acquisition-schemes-by-ive-group-australia/); about A$20.9m at most (research/facts/IGL.md), below the A$100m floor.
+- Still non-binding: MAAS Group (A$4.25), Nuix (no update found after hard exclusivity ended on 16 Dec) and Tourism Holdings (exclusive to 23 Dec). US leads watched only (test 9b not passed).
+
+Deal database unchanged (no deal completed or ended), so base rates and odds were not rerun. src/deal_monitor.py rerun; its prices are still mid-November closes, so the gaps shown are stale and are not signals.
+
+Research watch list (reports/watch_triggers.md is still the 17 Nov one; its hits, SMG and AWJ, were dealt with on 17 Nov):
+- No event in research/watch_events.csv is dated 17 Dec. PGW's guidance reassessment (inferred 15 Dec): looked again, no update found, and the NZX company page did not load its list. Not reopened.
+- IGL (IVE): the Motio vote above is a step in a deal its file already counts. Not a reopen condition.
+- No research card is "ready" and none is held. MEI's deal card stays "waiting": it needs a Cimce filing with a decision date or a ruling that the regime does not apply, and neither was found.
+
+Analysed: no card tonight. With no 17 Dec valuation in the ledger, section 3 bars any card; no special situation type has passed.
+
+Placed: nothing.
+
+Next: read the MEI booklet for the Brazilian approval and the CWY booklet for its court and payment dates; RWC payment, PPC record, CAA buyback end and the practice run review 18 Dec; MMA offer opens 21 Dec; GL1 meeting, SDF second court and MPG target company statement 22 Dec; CAA anti-dumping report and Tourism Holdings exclusivity 23 Dec; PPC payment 4 Jan 2027. The practice ledger ends 31 Dec; the stale rate test still needs Cam's decision before any valuation can be saved.

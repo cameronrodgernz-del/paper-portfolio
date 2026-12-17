@@ -11,33 +11,33 @@ scrip_ratio: 0.0207
 acquirer_ticker: LYC
 currency: AUD
 announce_date: 2026-10-01
-booklet_date:
-first_court_date:
-meeting_date:
+booklet_date: 2026-12-17
+first_court_date: 2026-12-16
+meeting_date: 2027-02-01
 offer_close_date:
-second_court_date:
-effective_date:
-record_date:
-implementation_date:
+second_court_date: 2027-02-05
+effective_date: 2027-02-08
+record_date: 2027-02-10
+implementation_date: 2027-02-17
 end_date: 2027-04-01
-dates_basis: No date is confirmed. Indicative only, from the 1 Oct 2026 joint presentation timetable - First Court Date mid November 2026; booklet dispatch mid December 2026; Scheme Meeting late January 2027; Second Court Date and Effective Date late January or early February 2027; Record Date early February 2027; Implementation Date early March 2027. The 29 Oct 2026 Business Update restated booklet dispatch in December 2026, meeting in January 2027 and implementation by March 2027. End Date is 6 months after the 1 Oct 2026 deed (1 Apr 2027), extendable by 3 months (to about 1 Jul 2027) by agreement if a Brazilian change of control approval is required and not yet obtained.
-stage: announced
+dates_basis: Meeting 10am Perth 1 Feb 2027 is court-ordered (16 Dec 2026). Second court (not before 10am Perth 5 Feb), effective 8 Feb, record 5pm Perth 10 Feb and implementation 17 Feb 2027 are indicative, from summaries of the 16 Dec release. They sit ahead of the Brazilian approval reported in November (filing in January, up to 45 days), so a delay is likely if that approval turns out to be required. End Date is 6 months after the 1 Oct 2026 deed (1 Apr 2027), extendable by 3 months (to about 1 Jul 2027) by agreement if a Brazilian change of control approval is required and not yet obtained.
+stage: booklet_out
 vote_threshold: 75% of votes cast and a majority by number of Meteoric shareholders present and voting
 bidder_stake_pct:
 intentions_pct: 9.3
 blocking_holders: Tolga Kumova and associated entities about 6.7% (intends to vote in favour, but has reserved the right to sell before the meeting); Meteoric directors together 2.6%. No other holder over 5% disclosed in the announcements reviewed.
 board: Unanimous, in the absence of a Superior Proposal and subject to the independent expert concluding (and continuing to conclude) the scheme is in the best interests of Meteoric shareholders
-ier: Not yet released; expert not named in the documents reviewed
+ier: Grant Thornton Corporate Finance Pty Ltd. Fair and reasonable and in the best interests of holders, in the absence of a superior proposal; value range not in the summary read
 break_fee: Meteoric pays Lynas A$8,800,000 in specified circumstances
 reverse_break_fee: Lynas pays Meteoric A$8,800,000, including if the scheme does not become effective because a required Brazilian change of control approval is refused, becomes definitively unobtainable or is not obtained before the End Date and the deed is then terminated
 regulators: Brazil CIMCE (National Council for the Industrialisation of Critical and Strategic Minerals) homologation of the change of control under Law No. 15,506/2026, only if it becomes required by law before the Second Court Date - status not disclosed, no application announced; ASIC and ASX - pending; Supreme Court of Western Australia - pending; any other approval the parties agree is needed - none named; FIRB - no condition in the deed; ACCC - no condition in the deed; Brazil CADE - Meteoric warranted its economic group had Brazilian revenue below R$75m in the last fiscal year, so no merger filing is expected
-conditions_open: Brazilian change of control approval (if required); independent expert concluding best interests; Meteoric shareholder approval; Court approval; ASIC and ASX consents; any other agreed regulatory approvals; no regulatory restraint; no Meteoric or Lynas prescribed event or material adverse effect; ASX quotation of new Lynas shares; no material enforcement action against Meteoric; no outstanding Meteoric share rights at the Record Date
-conditions_met: None disclosed
+conditions_open: Brazilian change of control approval (if required); independent expert not changing its view; Meteoric shareholder approval; Court approval; ASIC and ASX consents; any other agreed regulatory approvals; no regulatory restraint; no Meteoric or Lynas prescribed event or material adverse effect; ASX quotation of new Lynas shares; no material enforcement action against Meteoric; no outstanding Meteoric share rights at the Record Date
+conditions_met: Independent Expert's Report concluding best interests (booklet, 17 Dec 2026)
 ticking_fee: None
-last_checked: 2026-12-15
+last_checked: 2026-12-17
 ---
 ## In short
-Lynas is buying Meteoric, owner of the Caldeira ionic clay rare earths project in Minas Gerais, Brazil, by scheme for 0.0207 new Lynas shares per Meteoric share. The deed was signed on 1 October 2026 and the deal is at the start: no booklet, no expert report, no court dates. The deciding factor is Brazil's new critical minerals law (Law No. 15,506 of 16 September 2026), which gives a new council, the CIMCE, power to approve ("homologate") changes of control of companies holding critical or strategic mineral rights. The council's rules, timelines and even whether this deal needs approval are not yet settled, and the deed's End Date is only 1 April 2027 (extendable to about 1 July 2027). At last prices (LYC A$12.10, MEI A$0.22) the implied value is about A$0.2505 a share, about 14% above the market price, which shows the market prices in real doubt about timing and completion.
+Lynas is buying Meteoric, owner of the Caldeira ionic clay rare earths project in Minas Gerais, Brazil, by scheme for 0.0207 new Lynas shares per Meteoric share. The deed was signed on 1 October 2026; the booklet was registered on 17 December, the expert (Grant Thornton) says fair and reasonable, holders vote on 1 February 2027 and payment is indicated for 17 February 2027. The deciding factor is Brazil's new critical minerals law (Law No. 15,506 of 16 September 2026), which gives a new council, the CIMCE, power to approve ("homologate") changes of control of companies holding critical or strategic mineral rights. The council's rules, timelines and even whether this deal needs approval are not yet settled, and the deed's End Date is only 1 April 2027 (extendable to about 1 July 2027). At last prices (LYC A$12.10, MEI A$0.22) the implied value is about A$0.2505 a share, about 14% above the market price, which shows the market prices in real doubt about timing and completion.
 
 ## Conditions
 - Brazilian change of control approval (clause 3.1(e)): applies only if, before the Second Court Date, a Brazilian approval "becomes required by law" as a result of Bill No. 2,780/2024, Bill No. 4,443/2025 or other Brazilian critical minerals legislation. The law has now been enacted as Law No. 15,506/2026 (in force on publication, 16 Sep 2026). Article 3 section 2 and Article 41 give the CIMCE, with the national mining agency (ANM), a screening ("triagem") power to homologate changes of control, including indirect ones. Decree No. 13,118/2026 of the same date puts the decision with the CIMCE Executive Committee, which can find the rules do not apply, approve, approve with conditions, or refuse; the Committee meets monthly, needs an opinion from the Ministry of Mines and Energy, and the detailed procedure is left to internal rules (regimento interno) not yet published. Neither the law nor the decree sets a decision deadline. Article 45 of the law requires the CIMCE to be formally installed within 90 days of 16 Sep 2026, so by about 15 Dec 2026. Lynas is responsible for applying and is not required to accept a "materially burdensome condition". Status: no application or ruling announced as at 1 Nov 2026. Lynas' 29 Oct 2026 quarterly describes it as "any approval that may become required".
@@ -73,6 +73,8 @@ Lynas is buying Meteoric, owner of the Caldeira ionic clay rare earths project i
 - Competing bid (helps holders): Lynas is a strategic buyer and the asset is rare; other Western rare earths groups could be interested, but the same Brazilian approval would apply to them and Lynas has matching rights. Rough chance of a rival proposal: 5%.
 
 ## Recent announcements
+- 17 Dec 2026: Scheme Booklet registered with ASIC; Grant Thornton says fair and reasonable and in holders' best interests. Board still unanimous. Posted to holders about 23 Dec. Neither this summary nor the two below mentions the Brazilian approval; the booklet itself was not opened, so its status is the first thing to read there. Source: Kalkine, https://kalkinemedia.com/au/news/announcements/meteoric-resources-scheme-booklet-approved-by-asic-for-lynas-rare-earths-takeover (secondary).
+- 16 Dec 2026: the Supreme Court of WA ordered the Scheme Meeting for 10am Perth 1 Feb 2027. Second court not before 5 Feb, effective 8 Feb, record 10 Feb, implementation 17 Feb 2027 (was early March). Sources: Kalkine, https://kalkinemedia.com/au/news/announcements/meteoric-resources-secures-court-approval-to-host-scheme-meeting-for-lynas-acquisition and https://kalkinemedia.com/au/news/announcements/lynas-rare-earths-to-hold-scheme-meeting-on-1-february-2027-following-court-mandate-for-meteoric-acquisition (both secondary).
 - 15 Dec 2026 (desk check): booklet still indicated for December and the meeting for January 2027; no booklet, court or Cimce filing found. The Caldeira installation licence has moved to early 2027 and Meteoric must answer the state agency by the end of December. Sources: https://meteoric.com.au/lynas-takeover-offer/; Kalkine, https://kalkinemedia.com/au/stocks/rare-earth-minerals/meteoric-resources-asxmei-rare-earths-explorer-readies-for-its-lynas-scheme-booklet (secondary).
 - 13 Nov 2026 (press, not a company release): Agencia iNFRA interview with Meteoric Brasil's executive director, Marcelo Carvalho: the change-of-control request to Brazil is expected to be filed in January 2027, with approval expected within up to 45 days as a priority project. Brazil's critical-minerals council (Cimce, created by Lei 15.506/2026) met first on 5 Nov and put rare earths in its high-priority group; the foreign-investment screening rules are still undefined and were to be taken up at its next meeting on 20 Nov 2026. If that holds, approval lands about late February to mid-March 2027, close to the row's 5 Mar payment and the 1 Apr 2027 end date. Not yet confirmed by an ASX release; header dates left unchanged. Source: https://agenciainfra.com/blog/terras-raras-meteoric-deve-protocolar-venda-a-lynas-em-janeiro-de-2027/ (secondary).
 - 29 Oct 2026: Meteoric Business Update - scheme on track; booklet December 2026, meeting January 2027, implementation by March 2027 if the Brazilian approval is obtained; LI now expected early 2027.
