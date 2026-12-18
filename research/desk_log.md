@@ -928,3 +928,33 @@ Analysed: no card tonight. With no 17 Dec valuation in the ledger, section 3 bar
 Placed: nothing.
 
 Next: read the MEI booklet for the Brazilian approval and the CWY booklet for its court and payment dates; RWC payment, PPC record, CAA buyback end and the practice run review 18 Dec; MMA offer opens 21 Dec; GL1 meeting, SDF second court and MPG target company statement 22 Dec; CAA anti-dumping report and Tourism Holdings exclusivity 23 Dec; PPC payment 4 Jan 2027. The practice ledger ends 31 Dec; the stale rate test still needs Cam's decision before any valuation can be saved.
+
+## 2026-12-18, Nightly job started by the desk and failed the same stale rate test a twenty-fourth night, so no valuation and nothing placed; Steadfast (SDF) has every regulatory approval, court 22 Dec; Metro Glass (MPG) board says reject the NZ$1.65 offer
+
+Checked:
+- All 19 test files in tests/ pass under python3 -I on the repository's data (before and after tonight's changes).
+- No "Nightly data" commit for 18 Dec. The 8:17pm run for 17 Dec started about six hours late (50075503148, 14:26 UTC on 17 Dec) and failed at "Engine checks"; a second scheduled run (50083944234) ended as a success with nothing saved, which fits the season gate. No run for 18 Dec had started by 9:45pm. The desk wrote "Desk run 2026-12-18" to config/run_now.txt and pushed it (f9791f2). Run 50259799800 started at 8:46 UTC, fetched the data, then failed at "Engine checks" at about 9:50pm NZ: tests/test_hedges.py, "NZ monthly average is not used before its month ends" (0.0298 against FRED's ('2026-11-15', 0.0325), ('2026-12-15', 0.0319)). Nothing saved. The run had finished, so the 45-minute wait was not needed.
+- The desk again did not change the test: it is one of the job's safety checks and waits for Cam (the two-line change is in the 17 Nov entry).
+- The practice ledger has now missed twenty-four sessions (17 Nov to 18 Dec), and neither it nor the deal size trial can be backdated. No orders, nothing entered in the ledger; watching only.
+- reports/data_checks.md is still the 16 Nov one: no price flags. No key date passed without its file being updated.
+
+Live deals changed (sources are in each deal file; both are secondary summaries):
+- SDF (Steadfast, Dragoneer and KKR): all regulatory approvals in, 18 Dec. FIRB has no objection; UK FCA and Singapore MAS approved; the ACCC review period ended with no review application. Court approval at 9.15am 22 Dec is the main condition left. conditions_open and the terms note updated (src/deal_files.py --add carried the conditions; the terms note by hand). Source: https://kalkinemedia.com/au/news/announcements/steadfast-group-secures-all-necessary-regulatory-approvals-for-scheme-of-arrangement-ahead-of-court-hearing-on-22-december
+- MPG (Metro Glass, Amari, NZX): target company statement released 18 Dec. The independent directors unanimously recommend holders do not accept; Clarien Partners values the shares at NZ$2.09 to NZ$2.61 against the NZ$1.65 offer. The offer stays unconditional and open to 29 Jan 2027, so it cannot lapse and payment for accepting holders is unchanged; what changes is that Amari is now less likely to reach 90%. Board and expert fields and the terms note updated by hand. Source: https://www.nzx.com/announcements/485826
+- No cash or scrip terms changed.
+
+Live deals, nothing new found: AX1, BET, PPC (record date 18 Dec, payment 4 Jan), RWC, CWY, MEI, FPR, A11, RTH, GL1 (meeting 22 Dec), BRI, MYX and MMA (offer opens 21 Dec). RWC: payment of US$3.38, or A$5.0817 for A$ holders, was due today and no implementation release was found; the row stays until one is seen. MEI: no report found on the Brazilian approval. MYX: still no first court or booklet result found. The ASX and NZX announcement lists were not read in full, so "nothing found" is a search result, not proof.
+
+New deals: no new binding ASX or NZX control deal of A$100m (NZ$20m) or more found. Count (CUP) buying Fitzpatricks is a bolt-on by a listed buyer, not a control deal for a listed target. Still non-binding: MAAS Group (A$4.25), Tourism Holdings (NZ$3.30, exclusive to 23 Dec), Nuix. Titan Minerals: Lingbao withdrew its non-binding proposal (FNArena, https://fnarena.com/2026/12/18/next-week-at-a-glance-21-24-dec-2026). US leads watched only (test 9b not passed).
+
+Deal database unchanged (no deal completed or ended), so base rates and odds were not rerun. src/deal_monitor.py rerun; its prices are still mid-November closes, so the gaps shown are stale and are not signals.
+
+Research watch list (reports/watch_triggers.md is still the 17 Nov one; nothing new under "Hit"):
+- CAA, buyback ends 18 Dec: the event is information only. Its reopen conditions need the FY26 result (26 Feb 2027) and a new buyback; no new buyback was found. Not reopened.
+- No research card is "ready" and none is held. MEI's deal card stays "waiting".
+
+Analysed: no card tonight. With no 18 Dec valuation in the ledger, section 3 bars any card; no special situation type has passed.
+
+Placed: nothing.
+
+Next: SDF second court, GL1 meeting 22 Dec; CAA anti-dumping report and Tourism Holdings exclusivity 23 Dec; SDF special dividend 24 Dec; MMA offer opens 21 Dec; RWC implementation release; PPC payment 4 Jan 2027. The practice ledger ends 31 Dec; the stale rate test still needs Cam's decision before any valuation can be saved.
