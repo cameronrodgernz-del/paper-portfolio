@@ -1,8 +1,8 @@
 # Research screen
 
-Run 2026-12-11 19:34 UTC. A shortlist for deep dives (rulebook section 5a), not a buy list: the history tests showed screens alone don't beat the market after costs.
+Run 2026-12-18 19:34 UTC. A shortlist for deep dives (rulebook section 5a), not a buy list: the history tests showed screens alone don't beat the market after costs.
 
-479 ASX shares outside the S&P/ASX 300, tradable at our size and below most funds' radar; 119 NZX shares outside the NZX 20 that trade on most days.
+480 ASX shares outside the S&P/ASX 300, tradable at our size and below most funds' radar; 119 NZX shares outside the NZX 20 that trade on most days.
 
 ## Steady dividend payers (61)
 
@@ -160,7 +160,7 @@ Run 2026-12-11 19:34 UTC. A shortlist for deep dives (rulebook section 5a), not 
 | ASX:BVR | Bellavista Resources Ltd | 0.195 | 42.1 | 299.1 | -62% | -79% | +0% | +0% |
 | ... | 32 more in reports/research_screen.csv | | | | | | | |
 
-## Others (275)
+## Others (276)
 
 | Share | Name | Price | Value (A$m) | Traded a day (A$k) | 12 months | Below high | Dividends, 12 months | Short |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -178,6 +178,7 @@ Run 2026-12-11 19:34 UTC. A shortlist for deep dives (rulebook section 5a), not 
 | ASX:FRS | Forrestania Resources Limited | 0.29 | 715.7 | 1465.2 | +41% | -59% | +0% | +1% |
 | ASX:EHL | Emeco Holdings Limited | 1.335 | 689.4 | 667.9 | +14% | -8% | +0% | +0% |
 | ASX:AMI | Aurelia Metals Limited | 0.4 | 688.2 | 2843.3 | +74% | -24% | +2% | +0% |
+| ASX:AUC | Ausgold Limited | 1.205 | 665.0 | 2852.9 | +54% | -19% | +0% | +0% |
 | ASX:NXL | Nuix Limited | 1.785 | 613.2 | 1487.4 | -24% | -23% | +0% | +1% |
 | ASX:AIS | Aeris Resources Limited | 0.4 | 600.3 | 4269.6 | -12% | -41% | +0% | +2% |
 | ASX:CGS | Cogstate Ltd | 3.45 | 593.8 | 1163.8 | +24% | -9% | +1% | +0% |
@@ -223,8 +224,7 @@ Run 2026-12-11 19:34 UTC. A shortlist for deep dives (rulebook section 5a), not 
 | ASX:TBN | Tamboran Resources Corporation CDI 200:1 | 0.21 | 278.1 | 749.3 | +13% | -37% | +2% | +0% |
 | ASX:KAN | Kantra Copper Limited | 1.16 | 274.4 | 693.3 | +109% | -8% | -93% | +0% |
 | ASX:GLN | Galan Lithium Limited | 0.215 | 273.5 | 1219.4 | +43% | -61% | +0% | +0% |
-| ASX:CEL | Challenger Gold Limited | 1.57 | 268.9 | 273.6 | -37% | -44% | -95% | +0% |
-| ... | 215 more in reports/research_screen.csv | | | | | | | |
+| ... | 216 more in reports/research_screen.csv | | | | | | | |
 
 ## Listed investment companies and trusts (check the discount to net assets) (32)
 
