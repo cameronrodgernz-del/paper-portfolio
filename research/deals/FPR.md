@@ -11,33 +11,33 @@ scrip_ratio: 0
 acquirer_ticker:
 currency: AUD
 announce_date: 2026-10-19
-booklet_date:
-first_court_date:
-meeting_date:
+booklet_date: 2026-12-16
+first_court_date: 2026-12-16
+meeting_date: 2027-02-09
 offer_close_date:
-second_court_date:
-effective_date:
-record_date:
-implementation_date:
+second_court_date: 2027-02-12
+effective_date: 2027-02-15
+record_date: 2027-03-22
+implementation_date: 2027-03-31
 end_date: 2027-06-30
-dates_basis: No date is confirmed. Indicative only, from the 19 Oct 2026 announcement - booklet sent December 2026, Scheme Meeting February 2027, implementation March 2027. The deed's Timetable was agreed separately in writing and is not public. End Date 30 Jun 2027 is fixed in the deed (later only by written agreement).
-stage: announced
+dates_basis: Booklet registered 16 Dec 2026, sent by 21 Dec. Meeting 10am Sydney 9 Feb 2027 is court-ordered (Supreme Court of NSW, 16 Dec). Second court 9.15am 12 Feb, effective 15 Feb, special dividend record 5 Mar and payment 19 Mar (only if declared), scheme record 22 Mar and implementation 31 Mar 2027 are indicative (booklet). End Date 30 Jun 2027 is fixed in the deed
+stage: booklet_out
 vote_threshold: 75% of votes cast and a majority by number of FleetPartners shareholders present and voting
 bidder_stake_pct:
 intentions_pct:
 blocking_holders: Australian Retirement Trust 7.536% (notice of 21 Oct 2026, down from 8.745%). Goldman Sachs ceased to be a substantial holder on 19 Oct 2026 and Tribeca Investment Partners on 15 Oct 2026. Directors intend to vote their own shares in favour (percentage not stated).
 board: Unanimous, in the absence of a Superior Proposal and subject to the independent expert concluding (and continuing to conclude) the scheme is in the best interests of shareholders
-ier: Not yet released; expert not named in the announcement
+ier: Grant Samuel. Value A$4.78 to A$5.34 per share (control basis) against A$5.30; in the best interests of holders, in the absence of a superior proposal
 break_fee: FleetPartners pays a reimbursement fee of A$11,238,969 in specified circumstances
 reverse_break_fee: None in the SID
-regulators: FIRB (FATA no objection) - not announced as lodged or decided; NZ Overseas Investment Office (consent under the Overseas Investment Act 2005) - no decision on the LINZ decisions list; ACCC (mandatory regime) - not announced as notified, register not directly searchable from here; NZ Commerce Commission (confidential informal notification or formal clearance) - no public case register entry found; ASIC and ASX; Supreme Court of New South Wales
-conditions_open: FIRB; OIO; ACCC; shareholder approval; independent expert concludes best interests (before the booklet is registered and not withdrawn before the Second Court Date); Court approval; no restraints; no FleetPartners Prescribed Occurrence; no FleetPartners Regulated Event; no FleetPartners Material Adverse Change; Relevant Consent Contract consents (warehouse funding contracts)
-conditions_met: NZ Commerce Commission (written confirmation it does not intend to consider the scheme further, reported 11 Dec 2026, clause 3.1(a)(3))
+regulators: ACCC, notified 7 Dec 2026, Phase 1 under way (matter MN-01138, from the mergers.fyi copy of the register, secondary); FIRB (FATA no objection) - not announced as lodged or decided; NZ Overseas Investment Office (consent under the Overseas Investment Act 2005) - no decision on the LINZ decisions list; NZ Commerce Commission - condition met 11 Dec 2026; ASIC and ASX; Supreme Court of New South Wales
+conditions_open: FIRB; OIO; ACCC (notified 7 Dec 2026, Phase 1); shareholder approval; independent expert not withdrawing its view before the Second Court Date; Court approval; no restraints; no FleetPartners Prescribed Occurrence; no FleetPartners Regulated Event; no FleetPartners Material Adverse Change; Relevant Consent Contract consents (warehouse funding contracts)
+conditions_met: Independent Expert's Report concluding best interests (booklet, 16 Dec 2026); NZ Commerce Commission (written confirmation it does not intend to consider the scheme further, reported 11 Dec 2026, clause 3.1(a)(3))
 ticking_fee: None
-last_checked: 2026-12-15
+last_checked: 2026-12-21
 ---
 ## In short
-SG Fleet, controlled by Pacific Equity Partners funds, has agreed to buy FleetPartners by scheme for A$5.30 cash per share, less any FY26 final dividend (up to 14 cents) and special dividend (up to 12 cents) paid before completion. The price implies an equity value of about A$1.131 billion and came out of a contested auction against ORIX, a Sumitomo consortium and Element. The deal is at the start: no booklet, expert or regulator filings have been announced. The main question is competition review, because SG Fleet and FleetPartners are direct rivals in fleet management, leasing and salary packaging in both Australia and New Zealand; the ACCC and NZ Commerce Commission reviews will decide both whether and when holders are paid. There is no reverse break fee, and the last price was A$5.11, about 3.6% below A$5.30.
+SG Fleet, controlled by Pacific Equity Partners funds, has agreed to buy FleetPartners by scheme for A$5.30 cash per share, less any FY26 final dividend (up to 14 cents) and special dividend (up to 12 cents) paid before completion. The price implies an equity value of about A$1.131 billion and came out of a contested auction against ORIX, a Sumitomo consortium and Element. The booklet is out (16 December), the expert says best interests, and holders vote on 9 February 2027. The main question is competition review, because SG Fleet and FleetPartners are direct rivals in fleet management, leasing and salary packaging in both Australia and New Zealand; the ACCC and NZ Commerce Commission reviews will decide both whether and when holders are paid. There is no reverse break fee, and the last price was A$5.11, about 3.6% below A$5.30.
 
 ## Conditions
 - FIRB (clause 3.1(a)(1), cannot be waived): no objection notice, or the Treasurer is time-barred. Status: not announced. FIRB does not publish pending applications.
@@ -60,9 +60,9 @@ SG Fleet, controlled by Pacific Equity Partners funds, has agreed to buy FleetPa
 - 14 Sep 2026: revised proposals - SG Fleet A$4.55, ORIX A$4.65, Sumitomo consortium A$4.65; Element dropped out (confirmed).
 - 19 Oct 2026: SID with SG Fleet at A$5.30 announced (confirmed).
 - FY26 results (date not stated): any FY26 Final Dividend expected to be announced with them.
-- December 2026: booklet sent (indicative).
-- February 2027: Scheme Meeting (indicative).
-- March 2027: implementation and payment (indicative).
+- 16 Dec 2026: booklet registered (confirmed).
+- 9 Feb 2027: Scheme Meeting (court-ordered). 12 Feb 2027: second court (indicative).
+- 31 Mar 2027: implementation and payment (indicative).
 - 30 Jun 2027: End Date (confirmed, deed).
 
 ## Risks to completion
@@ -75,6 +75,8 @@ SG Fleet, controlled by Pacific Equity Partners funds, has agreed to buy FleetPa
 - Competing bid (helps holders): ORIX and the Sumitomo consortium both reached A$4.65 and have done due diligence; either could return, especially if SG Fleet runs into competition trouble, since they may face fewer overlap issues. SG Fleet has matching rights and the reimbursement fee is only A$11.2m. Rough chance of a rival proposal: 10%.
 
 ## Recent announcements
+- 16 Dec 2026 booklet (primary, read 21 Dec, missed on the night; first part only): registered with ASIC, sent by 21 Dec. Meeting 9 Feb, second court 12 Feb, effective 15 Feb, record 22 Mar, payment 31 Mar 2027. Grant Samuel: A$4.78 to A$5.34, best interests. Every regulatory approval is needed by 8am on 12 Feb. No special dividend declared yet; if one is paid it comes out of the A$5.30. Mitsubishi Motors and others are listed at 19.9%, Australian Retirement Trust 7.536%. Source: https://announcements.asx.com.au/asxpdf/20261216/pdf/077xrxdpp9qp3x.pdf.
+- 7 Dec 2026 (read 21 Dec): the ACCC was notified and the deal is in Phase 1 (up to 30 business days before any extension, so a decision could land close to the 12 Feb court date). Source: https://mergers.fyi/mergers/MN-01138/sg-fleet-fleetpartners (secondary copy of the ACCC register).
 - 11 Dec 2026 (read 15 Dec): the NZ Commerce Commission told SG Fleet in writing it does not intend to consider the scheme further, meeting clause 3.1(a)(3); it can reopen if new information or complaints come in. ACCC, FIRB and OIO not reported as decided. First court hearing still indicated for December and the meeting for February 2027; no date found. Source: Kalkine, https://kalkine.com.au/news/financial/fleetpartners-group-asx-fpr-nz-regulatory-clearance-scheme-of-arrangement-update (secondary).
 - 16 Nov 2026 (read 20 Nov): with the FY26 result FleetPartners said the first court hearing is now expected in December 2026 and the scheme meeting around February 2027; any special dividend (up to 26c, deducted from the A$5.30) decided nearer implementation. Regulatory approvals still open. Source: StockWire X, https://stockwirex.com/?p=56332 (secondary).
 - 21 Oct 2026: Goldman Sachs ceased to be a substantial holder (as at 19 Oct 2026).

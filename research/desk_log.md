@@ -958,3 +958,42 @@ Analysed: no card tonight. With no 18 Dec valuation in the ledger, section 3 bar
 Placed: nothing.
 
 Next: SDF second court, GL1 meeting 22 Dec; CAA anti-dumping report and Tourism Holdings exclusivity 23 Dec; SDF special dividend 24 Dec; MMA offer opens 21 Dec; RWC implementation release; PPC payment 4 Jan 2027. The practice ledger ends 31 Dec; the stale rate test still needs Cam's decision before any valuation can be saved.
+
+## 2026-12-21, Nightly job started by the desk and failed a twenty-fifth night, this time because FRED refused the rates download, so no valuation and nothing placed; Monash IVF (MVF) reopened on a new A$0.80 proposal; Reliance (RWC) paid 18 Dec and removed; Mayne (MYX) vote set for 3 Feb
+
+Checked:
+- All 19 test files in tests/ pass under python3 -I on the repository's data (before and after tonight's changes).
+- No "Nightly data" commit for 21 Dec, and no scheduled run for 21 Dec had started by 9:45pm. The desk wrote "Desk run 2026-12-21 21:46 NZ" to config/run_now.txt and pushed it (89c6e7f). Run 50763148436 failed at its first step, "Free currency and rate series", at 9:47pm NZ: fred.stlouisfed.org answered HTTP 403 (refused) in src/fetch_public.py. This is a new failure. The run stopped before the engine checks, so the stale rate test was not reached tonight; nothing has changed it, so it should still stop the job once the download works. Nothing saved. The run had finished, so the 45-minute wait was not needed, and the desk did not start a second one.
+- Whether the FRED refusal is a one-off or a lasting block isn't known; tomorrow's run will show. The desk changed neither the download nor the test: the test is one of the job's safety checks and waits for Cam (the two-line change is in the 17 Nov entry).
+- The practice ledger has now missed twenty-five sessions (17 Nov to 21 Dec), and neither it nor the deal size trial can be backdated. No orders, nothing entered in the ledger; watching only.
+- reports/data_checks.md is still the 16 Nov one: no price flags. Key date passed: RWC payment (18 Dec), handled below.
+
+Live deals changed (sources are in each deal file):
+- RWC (Reliance, Brookfield): implemented 18 Dec at US$3.38 cash (A$5.0817 for holders paid in A$); off the ASX list from the close on 21 Dec. Removed from config/live_deals.csv; database row AU-2026-21 set to completed, outcome and implementation 18 Dec. Source: Kalkine summary, 21 Dec (secondary).
+- MYX (Mayne Pharma, Richter): the NSW Supreme Court ordered the meeting on 21 Dec for 3 Feb 2027. Alvarez & Marsal says fair and reasonable, A$5.74 to A$6.73 against A$6.40. Second court 19 Mar; payment moved from 31 Mar to 2 Apr 2027. FIRB, US HSR and the Evaris sale still open. Stage to booklet_out. Source: Kalkine summary, 21 Dec (secondary).
+- FPR (FleetPartners, SG Fleet): booklet registered 16 Dec, missed by the desk that night. Grant Samuel A$4.78 to A$5.34, best interests. Meeting 9 Feb, second court 12 Feb, payment 31 Mar 2027 (unchanged). The ACCC was notified on 7 Dec and is in Phase 1; its decision could land close to the court date. FIRB and OIO open. Stage to booklet_out. Source: the ASX booklet (primary, first part read); a copy of the ACCC register for the notification (secondary).
+- CWY (Cleanaway, EQT): the 17 Dec release gives second court 12 Mar and implementation 6 Apr 2027, so payment moves from 31 Mar to 6 Apr. FIRB and Kuwait open. Source: the ASX release (primary, first part read).
+- MMA (Maronan, Kinterra): offer opened 21 Dec at A$0.63, unconditional, so stage to unconditional. The bidder's statement (primary, first part read) gives Isa's stake as 22.99% and payment within five business days of accepting, so the latest payment is 3 Feb 2027 (was the desk's estimate of 27 Jan).
+- MEI (Meteoric, Lynas): on 18 Dec a Minas Gerais court suspended an 11 Dec audit court ruling that had halted the Caldeira installation licence. The desk had missed that halt (announced 14 Dec); both are now in the file. Meteoric expects no change to the scheme timetable. The injunction is preliminary. Source: Kalkine summaries (secondary).
+- Terms notes for MYX, FPR, CWY, MMA and MEI updated by hand. No cash or scrip terms changed. src/deal_files.py --add carried the rest.
+
+Live deals, nothing new found: SDF (second court 9.15am 22 Dec), GL1 (meeting 22 Dec), PPC (payment 4 Jan), AX1, BET, A11, RTH, BRI and MPG. The ASX and NZX announcement lists were not read (the ASX list needed an approval no one was there to give), so "nothing found" is a search result, not proof.
+
+New deals: no new binding ASX or NZX control deal of A$100m (NZ$20m) or more found.
+- Not added: Janison (JAN), a binding A$0.16 cash scheme with Volaris announced 21 Dec, about A$43m, below the A$100m floor (https://stockwirex.com/asx-stock-news/tech-ai/jan-janison-education-group-volaris-takeover-scheme-december-2026/).
+- Still non-binding: Nuix (Haveli, A$2.75, exclusivity extended to 31 Jan 2027, https://kalkinemedia.com/au/news/announcements/nuix-extends-exclusivity-period-with-haveli-until-31-january-2027-for-a275-per-share-acquisition-proposal), Tourism Holdings (exclusive to 23 Dec), MAAS Group (A$4.25) and Monash IVF (below).
+- US leads watched only (test 9b not passed).
+
+Deal database changed (RWC), so src/history/deal_base_rates.py (ASX 237 of 289 paid, 82%; NZX 28 of 37) and src/history/deal_odds.py were rerun. src/deal_monitor.py rerun; its prices are still mid-November closes, so the gaps shown are stale and are not signals.
+
+Research watch list (reports/watch_triggers.md is still the 17 Nov one; its hits, SMG and AWJ, were dealt with on 17 Nov):
+- MVF (Monash IVF): reopened. On 21 Dec it announced a new non-binding proposal from Genesis Capital at an indicative A$0.80 a share by scheme, with Genesis saying its consortium with Soul Patts remains on foot. The board is assessing it with Macquarie and Clayton Utz. That meets condition 2 in research/picks/MVF.md (a new control proposal at A$0.80 or more). Last close before it A$0.575 (Market Index, https://www.marketindex.com.au/news/asx-200-live-today-monday-21st-december); the price after the news was not found. For the research desk: the same A$0.80 was turned down in Nov 2025 and A$0.90 in Apr 2026, but the 26 Nov AGM has since said FY27 profit will be materially below FY26. The file also says it "stays closed" if the AGM showed first-half EBITDA below last year's; no first-half figure was seen, so the desk read the control proposal as its own trigger. No order: a fresh deep dive and card are needed.
+- IGL (IVE): the court approved the Motio schemes on 21 Dec, payment 6 Jan 2027. Already counted in its file. Not a reopen condition.
+- CAA, anti-dumping report: due 23 Dec, nothing found early. PGW: no guidance update found. No event in research/watch_events.csv is dated 19 to 21 Dec.
+- No research card is "ready" and none is held. MEI's deal card stays "waiting".
+
+Analysed: no card tonight. With no 21 Dec valuation in the ledger, section 3 bars any card; no special situation type has passed.
+
+Placed: nothing.
+
+Next: SDF second court and GL1 meeting 22 Dec; CAA anti-dumping report and Tourism Holdings exclusivity 23 Dec; SDF special dividend 24 Dec; PPC payment 4 Jan; MMA target's statement by 5 Jan 2027. The practice ledger ends 31 Dec; the stale rate test needs Cam's decision, and the FRED refusal needs watching, before any valuation can be saved.

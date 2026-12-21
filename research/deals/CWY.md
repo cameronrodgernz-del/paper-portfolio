@@ -15,12 +15,12 @@ booklet_date: 2026-12-17
 first_court_date: 2026-12-17
 meeting_date: 2027-03-09
 offer_close_date:
-second_court_date:
-effective_date:
-record_date:
-implementation_date:
+second_court_date: 2027-03-12
+effective_date: 2027-03-12
+record_date: 2027-03-31
+implementation_date: 2027-04-06
 end_date: 2027-09-01
-dates_basis: Meeting 11am Melbourne time 9 Mar 2027 is court-ordered (17 Dec 2026), later than the "before the end of February" given on 19 Oct 2026. Second court, effective, record and implementation dates were not in the summary read on 17 Dec and the booklet itself was not opened; the deed timetable (Schedule 2) had second court in early March and implementation mid or late March 2027, so payment by 31 Mar 2027 is now tight. End Date 1 Sep 2027 is fixed in the deed (extendable only by agreement).
+dates_basis: Meeting 11am Melbourne time 9 Mar 2027 is court-ordered (17 Dec 2026). Second court 9.30am 12 Mar, effective 12 Mar, special dividend record 19 Mar and payment 30 Mar, scheme record 31 Mar and implementation 6 Apr 2027 are indicative, from the booklet release of 17 Dec 2026 (read 21 Dec). End Date 1 Sep 2027 is fixed in the deed (extendable only by agreement)
 stage: booklet_out
 vote_threshold: 75% of votes cast and a majority by number of Cleanaway shareholders present and voting
 bidder_stake_pct:
@@ -34,10 +34,10 @@ regulators: FIRB (Treasurer no objection under FATA) - not announced as lodged o
 conditions_open: FIRB; Kuwait; other regulatory approvals required by law; ASIC and ASX; Independent Expert not changing its view; no Material Adverse Change; no Prescribed Occurrence; shareholder approval; no restraints in Australia, Saudi Arabia or Kuwait; Court approval
 conditions_met: ACCC (determination that the scheme need not be notified, 4 Dec 2026 release, condition 3.2(b)); Specified Contract consents condition 3.2(j) waived by EQT (4 Dec 2026); Saudi Arabia (no-objection certificate, reported 17 Dec 2026, condition 3.2(d)); Independent Expert's Report concluding best interests (17 Dec 2026)
 ticking_fee: A$0.0002 per share per day from 1 Jun 2027 to the Implementation Date, if implementation is after 31 May 2027
-last_checked: 2026-12-17
+last_checked: 2026-12-21
 ---
 ## In short
-EQT Infrastructure, through Sedum Group, has agreed to buy Cleanaway by scheme for A$3.095 cash per share less any dividends Cleanaway pays before the deal, with a fully franked special dividend of about 14.5 to 19 cents expected inside that price. The booklet was registered on 17 December 2026, the expert (Kroll) says fair and reasonable, and holders vote on 9 March 2027. The ACCC and Saudi conditions are met. Payment by the end of March 2027 depends on FIRB and Kuwait arriving in time, and is tight now the vote is in March. A ticking fee of A$0.0002 per share per day starts on 1 June 2027, which gives holders some protection against slippage. The last price was A$3.00, about 3.1% below A$3.095 before counting franking credits.
+EQT Infrastructure, through Sedum Group, has agreed to buy Cleanaway by scheme for A$3.095 cash per share less any dividends Cleanaway pays before the deal, with a fully franked special dividend of about 14.5 to 19 cents expected inside that price. The booklet was registered on 17 December 2026, the expert (Kroll) says fair and reasonable, and holders vote on 9 March 2027. The ACCC and Saudi conditions are met. Payment is indicated for 6 April 2027 and depends on FIRB and Kuwait arriving in time. A ticking fee of A$0.0002 per share per day starts on 1 June 2027, which gives holders some protection against slippage. The last price was A$3.00, about 3.1% below A$3.095 before counting franking credits.
 
 ## Conditions
 - FIRB (clause 3.2(a), cannot be waived): Treasurer no objection notice, or the time limit for an order lapses. Status: no lodgement or decision announced. FIRB does not publish pending applications.
@@ -81,6 +81,7 @@ EQT Infrastructure, through Sedum Group, has agreed to buy Cleanaway by scheme f
 - Competing bid (helps holders): Cleanaway ran exclusivity with EQT since August, and EQT has matching rights. Another infrastructure fund could still bid during the scheme period. Rough chance of a rival proposal: 5%.
 
 ## Recent announcements
+- 17 Dec 2026 release and booklet (primary, first read 21 Dec, first part only): second court 12 Mar, effective 12 Mar, special dividend record 19 Mar and payment 30 Mar, scheme record 31 Mar, implementation 6 Apr 2027. Still open: FIRB, Kuwait, holders and the Court. Source: https://announcements.asx.com.au/asxpdf/20261217/pdf/077yyvzj7ctzcg.pdf.
 - 17 Dec 2026: the Federal Court ordered the Scheme Meeting for 11am 9 Mar 2027 (Melbourne and online) and the booklet was registered with ASIC. Kroll: fair and reasonable, value A$2.78 to A$3.22. Saudi no-objection certificate received. Still open: FIRB, Kuwait, holders and the Court. Second court and payment dates not given in the summary. Source: Kalkine summary, https://kalkinemedia.com/au/news/announcements/cleanaway-waste-management-publishes-scheme-booklet-for-3095-per-share-acquisition-by-eqt (secondary; the ASX release and booklet were not opened).
 - 4 Dec 2026 (read 15 Dec): the ACCC determined the scheme does not need to be notified, meeting condition 3.2(b), and EQT waived the Specified Contract consents condition 3.2(j), which had a 14 Dec deadline. Still open: the remaining regulatory approvals (not listed in the release), holders and the Court. Cleanaway expects to ask the Federal Court for the meeting orders on or about 17 Dec, with the booklet soon after. Board recommendation unchanged. Source: the ASX release, https://announcements.asx.com.au/asxpdf/20261204/pdf/077g700mxxk959.pdf.
 - 30 Oct 2026: Pentwater GN20 disclosure - cash-settled swaps over 134,975,427 shares as at 28 Oct 2026 (up from 112,531,448 at 20 Oct 2026).

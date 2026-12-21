@@ -1,14 +1,14 @@
 # Deal database: base rates
 
-354 rows in all (47 NZX, 307 ASX); 9 majority-holder buy-outs left out of the rates. 325 resolved deals and 15 pending.
+354 rows in all (47 NZX, 307 ASX); 9 majority-holder buy-outs left out of the rates. 326 resolved deals and 14 pending.
 
-The Australian 2015 to 2024 rows are still incomplete after one follow-up pass (deals/au_hist/followup): some deals could not be reached on free sources, and 115 rows have fewer than five of the six key fields. Treat the rates as provisional.
+The Australian 2015 to 2024 rows are still incomplete after one follow-up pass (deals/au_hist/followup): some deals could not be reached on free sources, and 114 rows have fewer than five of the six key fields. Treat the rates as provisional.
 
 ## Headline rates
 
 | Measure | Value |
 | --- | --- |
-| Completed, of resolved deals | 81% (264 of 325) |
+| Completed, of resolved deals | 81% (265 of 326) |
 | Median days, announcement to outcome | 119 (middle half 94 to 147) |
 | Median days, completed deals | 120 |
 | Deals with a rival bid | 19% |
@@ -18,14 +18,14 @@ The Australian 2015 to 2024 rows are still incomplete after one follow-up pass (
 
 | Market | Resolved | Completed | Completion | Median days |
 | --- | --- | --- | --- | --- |
-| ASX | 288 | 236 | 82% | 118 |
+| ASX | 289 | 237 | 82% | 117 |
 | NZX | 37 | 28 | 76% | 123 |
 
 ## By structure
 
 | Structure | Resolved | Completed | Completion | Median days |
 | --- | --- | --- | --- | --- |
-| scheme | 238 | 204 | 86% | 124 |
+| scheme | 239 | 205 | 86% | 123 |
 | full_takeover | 79 | 55 | 70% | 72 |
 | partial_takeover | 8 | 5 | 62% | 98 |
 
@@ -34,7 +34,7 @@ The Australian 2015 to 2024 rows are still incomplete after one follow-up pass (
 | Bidder | Resolved | Completed | Completion | Median days |
 | --- | --- | --- | --- | --- |
 | trade | 204 | 170 | 83% | 121 |
-| private_equity | 44 | 38 | 86% | 114 |
+| private_equity | 45 | 39 | 87% | 114 |
 | existing_holder | 41 | 28 | 68% | 70 |
 | consortium | 23 | 19 | 83% | 134 |
 | infrastructure | 9 | 7 | 78% | 121 |
@@ -44,7 +44,7 @@ The Australian 2015 to 2024 rows are still incomplete after one follow-up pass (
 
 | Paid in | Resolved | Completed | Completion | Median days |
 | --- | --- | --- | --- | --- |
-| cash | 214 | 179 | 84% | 116 |
+| cash | 215 | 180 | 84% | 115 |
 | scrip | 53 | 41 | 77% | 128 |
 | mixed | 46 | 35 | 76% | 120 |
 | unknown | 12 | 9 | 75% |  |

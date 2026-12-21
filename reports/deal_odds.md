@@ -1,6 +1,6 @@
 # Deal odds: starting chances by stage, as a holder sees them
 
-From 325 resolved deals in the database (majority-holder buy-outs left out). Made 2026-12-15.
+From 326 resolved deals in the database (majority-holder buy-outs left out). Made 2026-12-21.
 
 - Completed with the first bidder: 81%. Holders paid at least the offer, counting rival bids that completed at the same or a higher price: 87%.
 - A rival bid that wins is a win for a holder, so the second figure is the one the engine starts from.
@@ -11,30 +11,30 @@ Only failures after the stage count against it. A deal with no booklet date coun
 
 | Structure | Stage reached | Deals | Paid | Rate used | Dated deals only | Undated failures | Undated rival wins |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| scheme | announced | 238 | 216 | 91% | 91% of 238 | 0 | 0 |
-| scheme | booklet or target's statement out | 231 | 205 | 92% | 95% of 215 | 8 | 8 |
-| scheme | holders voted for it | 206 | 204 | 99% | 99% of 206 | 0 | 0 |
-| scheme | court approved or unconditional | 204 | 204 | 100% | 100% of 204 | 0 | 0 |
+| scheme | announced | 239 | 217 | 91% | 91% of 239 | 0 | 0 |
+| scheme | booklet or target's statement out | 232 | 206 | 92% | 95% of 216 | 8 | 8 |
+| scheme | holders voted for it | 207 | 205 | 99% | 99% of 207 | 0 | 0 |
+| scheme | court approved or unconditional | 205 | 205 | 100% | 100% of 205 | 0 | 0 |
 | full takeover | announced | 79 | 62 | 78% | 78% of 79 | 0 | 0 |
 | full takeover | booklet or target's statement out | 77 | 56 | 79% | 85% of 66 | 6 | 5 |
 | full takeover | court approved or unconditional | 55 | 55 | 99% | 100% of 55 | 0 | 0 |
-| all | announced | 325 | 283 | 87% | 87% of 325 | 0 | 0 |
-| all | booklet or target's statement out | 316 | 266 | 88% | 92% of 289 | 14 | 13 |
-| all | holders voted for it | 206 | 204 | 99% | 99% of 206 | 0 | 0 |
-| all | court approved or unconditional | 264 | 264 | 100% | 100% of 264 | 0 | 0 |
+| all | announced | 326 | 284 | 87% | 87% of 326 | 0 | 0 |
+| all | booklet or target's statement out | 317 | 267 | 88% | 92% of 290 | 14 | 13 |
+| all | holders voted for it | 207 | 205 | 99% | 99% of 207 | 0 | 0 |
+| all | court approved or unconditional | 265 | 265 | 100% | 100% of 265 | 0 | 0 |
 
 ## Days to payment, completed deals
 
 | From | Median | Middle half | Deals |
 | --- | --- | --- | --- |
-| scheme, announced | 125 | 107 to 154 | 189 |
-| scheme, booklet or target's statement out | 58 | 53 to 69 | 144 |
-| scheme, holders voted for it | 20 | 16 to 24 | 176 |
-| scheme, court approved or unconditional | 14 | 11 to 16 | 173 |
-| scheme, announced, needing ACCC | 147 | 126 to 177 | 37 |
-| scheme, announced, needing FIRB | 124 | 106 to 155 | 76 |
+| scheme, announced | 124 | 107 to 154 | 190 |
+| scheme, booklet or target's statement out | 58 | 52 to 69 | 145 |
+| scheme, holders voted for it | 20 | 16 to 24 | 177 |
+| scheme, court approved or unconditional | 14 | 11 to 16 | 174 |
+| scheme, announced, needing ACCC | 145 | 125 to 177 | 38 |
+| scheme, announced, needing FIRB | 124 | 106 to 151 | 77 |
 | scheme, announced, needing OIO | 135 | 120 to 159 | 31 |
-| scheme, announced, needing overseas | 147 | 109 to 163 | 31 |
+| scheme, announced, needing overseas | 141 | 109 to 163 | 32 |
 | scheme, announced, needing no approvals | 108 | 91 to 130 | 8 |
 | full takeover, announced | 85 | 60 to 133 | 46 |
 | full takeover, booklet or target's statement out | 54 | 40 to 105 | 32 |
@@ -44,25 +44,25 @@ Only failures after the stage count against it. A deal with no booklet date coun
 
 ## Deal features
 
-A penalised logistic model on 18 features (bidder type, approvals needed, board support, lock-ups, bidder's stake, premium, market, size), tested by five-fold cross-validation on 325 deals. Brier score (lower is better): model 0.0956, structure rate alone 0.1092. Result: scores better out of sample than the structure rate, so the engine adjusts the stage rate by it.
+A penalised logistic model on 18 features (bidder type, approvals needed, board support, lock-ups, bidder's stake, premium, market, size), tested by five-fold cross-validation on 326 deals. Brier score (lower is better): model 0.097, structure rate alone 0.1096. Result: scores better out of sample than the structure rate, so the engine adjusts the stage rate by it.
 
 | Feature | Weight (log-odds) |
 | --- | --- |
 | board not for | -2.11 |
 | nzx | -1.16 |
-| oio | +0.79 |
+| oio | +0.78 |
 | lockups 15 | +0.78 |
-| accc | -0.70 |
+| accc | -0.68 |
 | premium 40 | +0.59 |
-| consortium | -0.52 |
+| consortium | -0.53 |
 | small | -0.46 |
-| private equity | -0.37 |
+| private equity | -0.34 |
+| overseas | +0.30 |
 | partial | -0.28 |
-| overseas | +0.27 |
-| takeover | -0.26 |
+| takeover | -0.25 |
 | infrastructure | -0.21 |
-| scrip or mixed | -0.16 |
+| scrip or mixed | -0.17 |
 | stake 20 | +0.16 |
 | board for | -0.10 |
-| firb | -0.03 |
+| firb | -0.02 |
 | existing holder | +0.01 |

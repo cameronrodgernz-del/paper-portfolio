@@ -1,17 +1,17 @@
 group,value,resolved,completed,completion,median_days
-All,all,325,264,0.8123,119
-Market,ASX,288,236,0.8194,118
+All,all,326,265,0.8129,119
+Market,ASX,289,237,0.8201,117
 Market,NZX,37,28,0.7568,123
-Structure,scheme,238,204,0.8571,124
+Structure,scheme,239,205,0.8577,123
 Structure,full_takeover,79,55,0.6962,72
 Structure,partial_takeover,8,5,0.625,98
 Bidder,trade,204,170,0.8333,121
-Bidder,private_equity,44,38,0.8636,114
+Bidder,private_equity,45,39,0.8667,114
 Bidder,existing_holder,41,28,0.6829,70
 Bidder,consortium,23,19,0.8261,134
 Bidder,infrastructure,9,7,0.7778,121
 Bidder,other,4,2,0.5,88
-Paid in,cash,214,179,0.8364,116
+Paid in,cash,215,180,0.8372,115
 Paid in,scrip,53,41,0.7736,128
 Paid in,mixed,46,35,0.7609,120
 Paid in,unknown,12,9,0.75,
