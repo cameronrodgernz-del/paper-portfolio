@@ -997,3 +997,32 @@ Analysed: no card tonight. With no 21 Dec valuation in the ledger, section 3 bar
 Placed: nothing.
 
 Next: SDF second court and GL1 meeting 22 Dec; CAA anti-dumping report and Tourism Holdings exclusivity 23 Dec; SDF special dividend 24 Dec; PPC payment 4 Jan; MMA target's statement by 5 Jan 2027. The practice ledger ends 31 Dec; the stale rate test needs Cam's decision, and the FRED refusal needs watching, before any valuation can be saved.
+
+## 2026-12-22, Nightly job started by the desk and failed the same stale rate test a twenty-sixth night, so no valuation and nothing placed; Steadfast (SDF) court approved and effective; Global Lithium (GL1) holders approved
+
+Checked:
+- All 19 test files in tests/ pass under python3 -I on the repository's data (before and after tonight's changes).
+- No "Nightly data" commit for 22 Dec, and no scheduled run for 22 Dec had started by 9:45pm. The delayed 21 Dec scheduled run (started 5:55am NZ on 22 Dec, run 50851704726) failed again at the FRED download; a second one at 6:55am was skipped by the gate. The desk wrote "Desk run 2026-12-22 21:46 NZ" to config/run_now.txt and pushed it (d6561ea). Run 51014275500 got past FRED this time (rates, SEC, end-of-day and NZX prices all succeeded), then stopped at "Engine checks" at 9:50pm NZ on the same test as on 17 Nov to 18 Dec: "NZ monthly average is not used before its month ends" (it found 0.0298 against stored monthly points 0.0325 for 15 Nov and 0.0319 for 15 Dec). Nothing saved. The run had finished, so the 45-minute wait was not needed, and the desk did not start a second one.
+- The FRED refusal of 21 Dec looks like a one-off: tonight's download worked. The stale rate test is one of the job's safety checks and still waits for Cam (the two-line change is in the 17 Nov entry); the desk changed nothing in it.
+- The practice ledger has now missed twenty-six sessions (17 Nov to 22 Dec), and neither it nor the deal size trial can be backdated. No orders, nothing entered in the ledger; watching only.
+- reports/data_checks.md is still the 16 Nov one: no price flags. Key dates passed: SDF second court and GL1 meeting (both 22 Dec), handled below.
+
+Live deals changed:
+- SDF (Steadfast, Dragoneer and KKR): the NSW Supreme Court approved the scheme on 22 Dec; the orders were lodged with ASIC and the scheme is legally effective. Shares suspended from the close on 22 Dec (a day earlier than the 27 Nov timetable). Special dividend 7.25c record 23 Dec, paid 24 Dec; A$5.80 cash, record 30 Dec, implementation 19 Jan 2027 (indicative). Stage to unconditional, effective date to 22 Dec. Cash in the row stays A$5.8725 in all. Source: Kalkine summary of the ASX release, https://kalkinemedia.com/au/news/announcements/nsw-supreme-court-approves-steadfast-group-scheme-of-arrangement-effective-22-december-2026 (secondary).
+- GL1 (Global Lithium, Titan): holders approved the scheme on 22 Dec, 99.52% of votes cast and 94.52% of holders present and voting. Second court 13 Jan 2027, effective 14 Jan, record 21 Jan, implementation 29 Jan, unchanged. Stage to vote_passed. Source: Kalkine summary of the ASX release, https://kalkinemedia.com/au/news/announcements/global-lithium-resources-shareholders-approve-titan-australia-mining-acquisition-with-9952-vote (secondary).
+- Terms notes for SDF and GL1 updated by hand; src/deal_files.py --add carried the rest. No cash or scrip terms changed.
+
+Live deals, nothing new found: AX1, BET (ACCC Phase 2 continues), PPC (payment 4 Jan), MEI, CWY, FPR, A11, RTH, BRI, MPG, MYX and MMA. Found by web search only; the ASX and NZX announcement lists themselves were not read, so "nothing found" is a search result, not proof.
+
+New deals: no new binding ASX or NZX control deal of A$100m (NZ$20m) or more found. Tourism Holdings (Indie Campers, NZ$3.30 indicative) is still in exclusivity to 23 Dec and non-binding.
+- US leads watched only (test 9b not passed).
+
+Deal database unchanged, so base rates and odds were not rerun. src/deal_monitor.py rerun; its prices are still mid-November closes, so the gaps shown are stale and are not signals.
+
+Research watch list (reports/watch_triggers.md is still the 17 Nov one, no new hits): no event in research/watch_events.csv is dated 22 Dec; CAA's anti-dumping recommendation is due 23 Dec. No research card is "ready" and none is held. MEI's deal card stays "waiting". MVF, reopened 21 Dec, is with the research desk.
+
+Analysed: no card tonight. With no 22 Dec valuation in the ledger, section 3 bars any card; no special situation type has passed.
+
+Placed: nothing.
+
+Next: CAA anti-dumping report and Tourism Holdings exclusivity end 23 Dec; SDF special dividend 24 Dec; SDF record 30 Dec; PPC payment 4 Jan; MMA target's statement by 5 Jan; GL1 second court 13 Jan; SDF payment 19 Jan. The practice ledger ends 31 Dec; the stale rate test needs Cam's decision before any valuation can be saved.

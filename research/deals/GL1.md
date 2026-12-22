@@ -21,7 +21,7 @@ record_date: 2027-01-21
 implementation_date: 2027-01-29
 end_date: 2027-03-21
 dates_basis: Announce date confirmed (22 Sep 2026). All later dates are indicative. The 22 September timetable gives only ranges: booklet lodged with ASIC early November 2026, first court mid to late November, booklet to holders late November, meeting late December 2026, second court and effective date early to mid January 2027, record date the fifth business day after the effective date, implementation the fifth business day after the record date. The quarterly report (29 Oct 2026) narrows the meeting to "on or about 22 December 2026" and implementation to "mid-January 2027". End date is about 21 March 2027: the deed says six months after execution, and the deed poll states "21 March 2026", which looks like a typo for 2027. The booklet's timetable (ASX release of 18 Nov 2026): booklet sent 23 Nov, meeting 22 Dec 2026, second court 13 Jan 2027, effective 14 Jan, record 21 Jan, implementation 29 Jan 2027.
-stage: booklet_out
+stage: vote_passed
 vote_threshold: 75% of votes cast and a majority by number of shareholders present and voting (Corporations Act s411(4)(a)(ii)), then court approval
 bidder_stake_pct: none disclosed
 intentions_pct: 12.5
@@ -31,10 +31,10 @@ ier: BDO: in the best interests of shareholders (reported 18 Nov 2026 from the b
 break_fee: Target pays A$3.3 million (about 1% of aggregate scheme consideration) in set cases
 reverse_break_fee: Bidder pays A$3.3 million (about 1%) in set cases
 regulators: FIRB (no objection notice needed; status not announced); ACCC under the new mandatory merger regime (determination, public benefit determination, tribunal decision or waiver; status not announced, and I couldn't search the ACCC register); ASIC and ASX relief (ASX waiver of Listing Rule 6.23.2 for option cancellation granted 12 Oct 2026); court
-conditions_open: court approval; any other ASIC and ASX relief needed; shareholder approval; option holders exercise or sign cancellation deeds; no restraint; no prescribed occurrence; no material adverse change (20% fall in net assets or EBITDA, among other tests); target warranties true
-conditions_met: ACCC (notification waiver, 1 Dec 2026); FIRB no objection (11 Dec 2026); independent expert (BDO) concluded best interests (booklet, 18 Nov 2026); ASX waiver of Listing Rule 6.23.2 for cancelling options (12 Oct 2026), which is one part of the options condition
+conditions_open: court approval (second court 13 Jan 2027); any other ASIC and ASX relief needed; option holders exercise or sign cancellation deeds; no restraint; no prescribed occurrence; no material adverse change (20% fall in net assets or EBITDA, among other tests); target warranties true
+conditions_met: shareholder approval (22 Dec 2026: 99.52% of votes cast, 94.52% of holders voting); ACCC (notification waiver, 1 Dec 2026); FIRB no objection (11 Dec 2026); independent expert (BDO) concluded best interests (booklet, 18 Nov 2026); ASX waiver of Listing Rule 6.23.2 for cancelling options (12 Oct 2026), which is one part of the options condition
 ticking_fee: None as such; Titan's bridging loan steps up if the scheme is late (Tranche 3 of A$20m drawable if not complete before 1 January 2027, Tranche 4 of A$40m if not complete before 2 February 2027)
-last_checked: 2026-12-15
+last_checked: 2026-12-22
 ---
 ## In short
 Titan, part of a private UAE lithium refining group, signed a binding Scheme Implementation Deed on 22 September 2026 to buy all of Global Lithium for A$1.15 cash a share, about A$333 million fully diluted. The board recommends it and directors holding 12.5% will vote for it. Titan is also lending up to A$120 million to keep the Manna project moving during the deal. FIRB, ACCC and court approvals are still needed, with the vote expected on or about 22 December 2026 and payment in mid-January 2027. The shares last traded at A$0.925 (bid 0.89, ask 0.925), a gross spread of about 24% to A$1.15. That is wide for a recommended, unconditional-on-financing cash deal, and suggests the market doubts the bidder's ability to close, the approvals, or both.
@@ -77,6 +77,7 @@ Titan, part of a private UAE lithium refining group, signed a binding Scheme Imp
 - Competing bid (helps a holder): low, about 5%. Lithium developers are out of favour and the deed has no-shop, no-talk and matching rights.
 
 ## Recent announcements
+- 22 Dec 2026: Results of Scheme Meeting. Holders approved the scheme, 99.52% of votes cast and 94.52% of holders present and voting. Second court 10am AWST 13 Jan 2027 (WA Supreme Court), effective 14 Jan, record 21 Jan, implementation 29 Jan 2027, unchanged. Source: Kalkine summary of the ASX release, https://kalkinemedia.com/au/news/announcements/global-lithium-resources-shareholders-approve-titan-australia-mining-acquisition-with-9952-vote (secondary; the ASX release itself was not read).
 - 1 Dec 2026 (read 15 Dec): the ACCC granted a notification waiver, meeting the ACCC condition. With FIRB met on 11 Dec, no regulator is left; only holders (22 Dec) and the Court (13 Jan 2027) are. This settles the open point in the 14 Dec desk note. Source: the ASX release, https://announcements.asx.com.au/asxpdf/20261201/pdf/0779hcp00lkp7k.pdf.
 - 11 Dec 2026: FIRB Approval Received for Titan Scheme. The Treasurer (through FIRB) has no objection, so the clause 3.1(b) condition is met. The release says the scheme remains subject to holder approval and court approval; meeting 10am AWST 22 Dec 2026 unchanged. Source: the ASX release, https://announcements.asx.com.au/asxpdf/20261211/pdf/077qnml2m7tlz6.pdf.
 - 18 Nov 2026 (read 23 Nov): the booklet's indicative timetable puts the booklet to holders on 23 Nov, meeting 22 Dec 2026, second court 13 Jan 2027, effective 14 Jan, record 21 Jan and implementation 29 Jan 2027, two weeks later than the quarterly's mid-January. Titan's Tranche 4 (A$40m, drawable if not complete before 2 Feb 2027) sits just after it. Source (primary, as found by the desk's search): https://announcements.asx.com.au/asxpdf/20261118/pdf/076rt19h37fhr3.pdf
