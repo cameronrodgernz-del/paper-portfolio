@@ -1026,3 +1026,34 @@ Analysed: no card tonight. With no 22 Dec valuation in the ledger, section 3 bar
 Placed: nothing.
 
 Next: CAA anti-dumping report and Tourism Holdings exclusivity end 23 Dec; SDF special dividend 24 Dec; SDF record 30 Dec; PPC payment 4 Jan; MMA target's statement by 5 Jan; GL1 second court 13 Jan; SDF payment 19 Jan. The practice ledger ends 31 Dec; the stale rate test needs Cam's decision before any valuation can be saved.
+
+## 2026-12-23, Nightly job started by the desk and failed the same stale rate test a twenty-seventh night, so no valuation and nothing placed; Maronan (MMA) bidder Kinterra now holds about 51.74%; Nuix exclusivity extended to 31 Jan
+
+Checked:
+- All 19 test files in tests/ pass under python3 -I on the repository's data (before and after tonight's changes).
+- No "Nightly data" commit for 23 Dec, and no scheduled run for 23 Dec had started by 9:45pm. The delayed 22 Dec scheduled run at 4:03am NZ (run 51090300169) failed at "Engine checks"; the 4:53am one was skipped by the gate. The desk wrote "Desk run 2026-12-23 21:46 NZ" to config/run_now.txt and pushed it (1316f97). Run 51290089590 got through rates, SEC, end-of-day and NZX prices, then stopped at "Engine checks" at 9:50pm NZ on the same test as on 17 Nov to 22 Dec: "NZ monthly average is not used before its month ends" (0.0298 against stored monthly points 0.0325 for 15 Nov and 0.0319 for 15 Dec). Nothing saved. The run had finished, so the rest of the 45-minute wait was not needed, and the desk did not start a second one.
+- The stale rate test is one of the job's safety checks and still waits for Cam (the two-line change is in the 17 Nov entry); the desk changed nothing in it.
+- The practice ledger has now missed twenty-seven sessions (17 Nov to 23 Dec), and neither it nor the deal size trial can be backdated. No orders, nothing entered in the ledger; watching only.
+- reports/data_checks.md is still the 16 Nov one: no price flags. No deal file key date passed tonight.
+
+Live deals changed:
+- MMA (Maronan Metals, Isa Resources/Kinterra): a Maronan filing of 18 Dec, not caught on earlier nights, puts Kinterra at about 51.74%, up from 22.99%, before the offer opened on 21 Dec. Terms unchanged at A$0.63 cash, unconditional, close 27 Jan 2027 unless extended. With Kinterra in control, holders who do not accept would be left as a minority. bidder_stake_pct and the terms note updated by hand; src/deal_files.py --add carried the check date. Source: Kalkine summary, https://kalkine.com.au/news/announcements/kinterra-acquires-5174-majority-interest-in-maronan-metals-via-a063-cash-offer (secondary; the filing itself not read).
+- No cash or scrip terms changed in any row.
+
+Live deals, nothing new found: AX1, BET, SDF (special dividend paid 24 Dec, record 30 Dec), PPC (payment 4 Jan), MEI, CWY, FPR, A11 (meeting date still not set), RTH, GL1 (second court 13 Jan), BRI, MPG and MYX. Found by web search only; the ASX and NZX announcement lists themselves were not read, so "nothing found" is a search result, not proof.
+
+New deals: no new binding ASX or NZX control deal of A$100m (NZ$20m) or more found.
+- Tourism Holdings (THL, Indie Campers NZ$3.30 indicative): exclusivity ended 5pm 23 Dec; no binding agreement or extension found tonight. Check again tomorrow.
+- Nuix (NXL, Haveli A$2.75 indicative): exclusivity extended on 21 Dec to 31 Jan 2027 or a scheme implementation deed, whichever comes first; still non-binding. Source: Kalkine summary, https://kalkinemedia.com/au/news/announcements/nuix-extends-exclusivity-period-with-haveli-until-31-january-2027-for-a275-per-share-acquisition-proposal (secondary).
+- MAAS Group (MGH, CEO-linked entity A$4.25 indicative, 13 Dec): non-binding, not added. Source: https://stockwirex.com/news/asx-announcements-today-takeover-proposals-december-2026/ (secondary).
+- US leads watched only (test 9b not passed).
+
+Deal database unchanged, so base rates and odds were not rerun. src/deal_monitor.py rerun; its prices are still mid-November closes, so the gaps shown are stale and are not signals.
+
+Research watch list (reports/watch_triggers.md is still the 17 Nov one, no new hits): CAA's windows and doors anti-dumping recommendation was due 23 Dec; the trade remedies public record (case 691) could not be opened tonight and no report was found by search, so nothing to note and the INDEX row is unchanged. Check again tomorrow. No research card is "ready" and none is held. MEI's deal card stays "waiting". MVF and SAN stay with the research desk.
+
+Analysed: no card tonight. With no 23 Dec valuation in the ledger, section 3 bars any card; no special situation type has passed.
+
+Placed: nothing.
+
+Next: THL and CAA outcomes; SDF record 30 Dec; PPC payment 4 Jan; MMA target's statement by 5 Jan; GL1 second court 13 Jan; SDF payment 19 Jan; NXL exclusivity to 31 Jan. The practice ledger ends 31 Dec, with five sessions left; the stale rate test needs Cam's decision before any valuation can be saved.
