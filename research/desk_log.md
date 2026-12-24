@@ -1057,3 +1057,33 @@ Analysed: no card tonight. With no 23 Dec valuation in the ledger, section 3 bar
 Placed: nothing.
 
 Next: THL and CAA outcomes; SDF record 30 Dec; PPC payment 4 Jan; MMA target's statement by 5 Jan; GL1 second court 13 Jan; SDF payment 19 Jan; NXL exclusivity to 31 Jan. The practice ledger ends 31 Dec, with five sessions left; the stale rate test needs Cam's decision before any valuation can be saved.
+
+## 2026-12-24, Nightly job started by the desk and failed the same stale rate test a twenty-eighth night, so no valuation and nothing placed; Maronan (MMA) target's statement now due 12 Jan; Tourism Holdings exclusivity extended to 17 Jan
+
+Checked:
+- All 19 test files in tests/ pass under python3 -I on the repository's data (before and after tonight's changes).
+- No "Nightly data" commit for 24 Dec, and no scheduled run for 24 Dec had started by 9:45pm. The delayed 23 Dec scheduled runs at 3:57am and 4:48am NZ on 24 Dec (51362208397 failed, 51373385940 passed the gate and did nothing). The desk wrote "Desk run 2026-12-24 21:46 NZ" to config/run_now.txt and pushed it (bf51bc0). Run 51548665083 got through the rates, SEC, end-of-day and NZX price steps, then stopped at "Engine checks" at 9:50pm NZ on the same test as on 17 Nov to 23 Dec: "NZ monthly average is not used before its month ends" (0.0298 against stored monthly points 0.0325 for 15 Nov and 0.0319 for 15 Dec). Nothing saved. The run had finished, so the rest of the 45-minute wait was not needed, and the desk did not start a second one.
+- The stale rate test is one of the job's safety checks and still waits for Cam (the two-line change is in the 17 Nov entry); the desk changed nothing in it.
+- The practice ledger has now missed twenty-eight sessions (17 Nov to 24 Dec), and neither it nor the deal size trial can be backdated. No orders, nothing entered in the ledger; watching only.
+- reports/data_checks.md is still the 16 Nov one: no price flags. No deal file key date passed tonight.
+
+Live deals changed:
+- MMA (Maronan Metals, Isa Resources/Kinterra): on 22 Dec ASIC gave Maronan seven more days for its target's statement and expert's report, now due by 12 Jan 2027 instead of 5 Jan. Offer unchanged at A$0.63 cash, unconditional, closing 7pm Sydney 27 Jan 2027 unless extended. Deal file header and the row's terms note updated by hand; src/deal_files.py --add carried conditions_open and the check date. Source: Kalkine summary, https://kalkine.com.au/news/announcements/maronan-metals-receives-asic-extension-to-lodge-targets-statement-by-12-january-2027 (secondary; the release itself not read).
+- No cash or scrip terms changed in any row.
+
+Live deals, nothing new found: AX1, BET (ACCC Phase 2), SDF (record 30 Dec), PPC (payment 4 Jan), MEI, CWY (booklet of 17 Dec re-read: Kroll fair and reasonable, A$2.78 to A$3.22; meeting 9 Mar, as in the row), FPR, A11 (meeting still not reset after the 10 Dec postponement), RTH, GL1 (second court 13 Jan), BRI, MPG (target company statement of 17 Dec already logged; offer open to 29 Jan) and MYX. Found by web search only; the ASX and NZX announcement lists themselves were not read, so "nothing found" is a search result, not proof.
+
+New deals: no new binding ASX or NZX control deal of A$100m (NZ$20m) or more found.
+- Tourism Holdings (THL, Indie Campers NZ$3.30 indicative): exclusivity extended to 5pm 17 Jan 2027, with a further extension to 31 Jan possible if Indie makes a final recommendable proposal and no superior offer emerges. Still non-binding; the NZ Commerce Commission does not intend to look at it further and ACCC engagement has started. Source: TipRanks summary of the 23 Dec release, https://www.tipranks.com/news/company-announcements/tourism-holdings-extends-exclusivity-for-indie-campers-nz3-30-a-share-proposal-through-jan-17-with-possible-jan-31-extension (secondary).
+- Not added: NZ King Salmon (NZK) changed its proposed China Resources share transaction on 16 Dec (Oregon and the trust end up with 49.99%); a sale between holders needing a Rule 7(c) vote, not a control offer to all holders (https://www.nzx.com/announcements/485672).
+- US leads watched only (test 9b not passed).
+
+Deal database unchanged, so base rates and odds were not rerun. src/deal_monitor.py rerun; its prices are still mid-November closes, so the gaps shown are stale and are not signals.
+
+Research watch list (reports/watch_triggers.md is still the 17 Nov one, no new hits): CAA's windows and doors recommendation was due 23 Dec (the case page's key dates say by 16 Dec). The case page says the Minister decides within 30 days of the recommendation and the final report is published only after that, so nothing public is expected yet; no report was found. Added an inferred event for the Minister's decision on 22 Jan 2027 to research/watch_events.csv. INDEX row unchanged. No research card is "ready" and none is held. MEI's deal card stays "waiting". MVF and SAN stay with the research desk.
+
+Analysed: no card tonight. With no 24 Dec valuation in the ledger, section 3 bars any card; no special situation type has passed.
+
+Placed: nothing.
+
+Next: SDF record 30 Dec; the practice ledger ends 31 Dec, with four sessions left, and the switch to counted on 31 Dec needs Cam's sign-off; PPC payment 4 Jan; MMA target's statement by 12 Jan; GL1 second court 13 Jan; THL exclusivity to 17 Jan; SDF payment 19 Jan; CAA Minister's decision about 22 Jan; MMA offer close 27 Jan; MPG offer close 29 Jan; NXL exclusivity to 31 Jan. The stale rate test needs Cam's decision before any valuation can be saved.
