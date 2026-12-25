@@ -1,6 +1,6 @@
-# Holders building stakes, 2026-12-19
+# Holders building stakes, 2026-12-26
 
-From 4442 substantial holder notices lodged since 2024-11-01 for 480 ASX companies on the research screen (tools/holder_notices.py). Listed: holders that aren't funds (by a name list), whose latest stake is 7% or more and at least two points above where the window starts, and who haven't ceased. Notices that are scanned images were read by OCR, so names and figures can be misread: each line is a pointer to read the notices, not a fact. This is a simulation and not financial advice.
+From 4609 substantial holder notices lodged since 2024-11-01 for 480 ASX companies on the research screen (tools/holder_notices.py). Listed: holders that aren't funds (by a name list), whose latest stake is 7% or more and at least two points above where the window starts, and who haven't ceased. Notices that are scanned images were read by OCR, so names and figures can be misread: each line is a pointer to read the notices, not a fact. This is a simulation and not financial advice.
 
 Each build is checked for links to the board or to another holder: a director's name in the holder's notices, the holder named in a director's interest notice, or the same street address as another holder that isn't a fund. A linked holder can usually take control without paying other holders a premium (TOT and EGH, Nov 2026), so outside buyers come first. Scanned notices can't be checked this way, so no link found isn't proof of none. The last column gives the company's status in research/picks/INDEX.md if it has already been looked at: check that file before starting work on any line.
 
@@ -41,6 +41,7 @@ Outside buyers below 50% (building toward control, or a blocking stake):
 | ASX:TM1 (Terra Metals Limited) | Martin Howard Otway | 6.15% | 8.69% | 5 | 3 | 2025-09-03 | 2026-03-05 | no |  |
 | ASX:KLI (Killi Resources Limited) | Neville Power | 5.36% | 8.58% | 2 | 1 | 2026-03-27 | 2026-05-11 | no |  |
 | ASX:BNL (Blue Star Helium Limited) | Simon Tilley | 5.59% | 8.19% | 4 | 2 | 2025-08-07 | 2026-06-05 | yes |  |
+| ASX:RIV (Rivco Australia Ltd) | RPG MANAGEMENT PTY LIMITED AND ASSOCIATED ENT | 5.62% | 8.17% | 2 | 1 | 2025-05-24 | 2026-10-16 | no |  |
 | ASX:BMR (Ballymore Resources Limited) | Beswick Investment No3 Pty Ltd as trustee for | 5.78% | 7.93% | 2 | 1 | 2026-06-05 | 2026-06-19 | no |  |
 | ASX:MHK (Metal Hawk Limited) | Lotaka Pty Ltd | 5.43% | 7.60% | 2 | 1 | 2024-11-11 | 2024-11-21 | no |  |
 | ASX:OSM (Osmond Resources Limited) | GOLDRIN STUDIO SL | 5.00% | 7.47% | 2 | 1 | 2025-11-27 | 2026-10-02 | no |  |
@@ -54,9 +55,10 @@ Linked to the board or another holder, below 50%:
 | ASX:CTT (Cettire Limited) | Dean Mintz (named in a director's notice) | 32.98% | 38.98% | 2 | 1 | 2025-09-22 | 2026-10-01 | no |  |
 | ASX:HUM (Humm Group Limited) | THE ABERCROMBIE GROUP PTY LTD AS TRUSTEE FOR  (named in a director's notice) | 29.19% | 31.84% | 2 | 1 | 2026-07-07 | 2026-07-13 | yes | watching |
 | ASX:CHL (Camplify Holdings Limited) | JB Group Tech Pty Ltd (named in a director's notice) | 12.71% | 23.43% | 3 | 2 | 2025-12-14 | 2026-06-24 | yes | rejected |
+| ASX:GLS (L1 Global Long Short Fund Limi) | 089) (Cantone), Inkmore2 Pty Ltd ( (same address as First Maven Pty Limited (; First Maven Pty Ltd) | 16.85% | 23.25% | 5 | 4 | 2025-08-07 | 2025-09-22 | no |  |
 | ASX:BSA (BSA Limited) | 7 ENTERPRISES PTY LTD (named in a director's notice) | 10.23% | 22.41% | 5 | 4 | 2025-09-12 | 2026-10-06 | no | rejected |
 | ASX:WJL (Webjet Group Limited) | Portfolio Services Pty Ltd ( (named in a director's notice) | 14.93% | 18.26% | 3 | 2 | 2025-05-12 | 2025-09-10 | no | watching |
-| ASX:IOV (Ion Video Ltd) | UNRANDOM PTY LTD PTY LTD (named in a director's notice) | 9.07% | 16.54% | 2 | 1 | 2025-12-05 | 2026-05-25 | no |  |
+| ASX:IOV (Ion Video Ltd) | UNRANDOM PTY LTD PTY LTD (names director Brent Jones; named in a director's notice) | 3.67% | 16.54% | 4 | 2 | 2025-11-06 | 2026-05-25 | no |  |
 | ASX:FHE (Frontier Energy Limited) | Davey Holdings (Aus) Pty Ltd <Burnaford A/C> (named in a director's notice) | 10.10% | 12.19% | 2 | 1 | 2025-11-20 | 2025-11-25 | no |  |
 | ASX:EDU (EDU Holdings Limited) | ABD Holdings Pty Limited (named in a director's notice) | 5.96% | 12.14% | 4 | 3 | 2025-05-16 | 2026-10-14 | no | watching |
 | ASX:BHD (Benjamin Hornigold Limited) | SULIEMAN RAVELL (named in a director's notice) | 7.49% | 11.14% | 3 | 1 | 2024-11-20 | 2025-12-03 | no |  |
@@ -71,5 +73,5 @@ Linked to the board or another holder, below 50%:
 | ASX:KSC (K&S Corporation Limited) | AA. Scott Pty Ltd | 69.75% | 71.85% | 2 | 1 | 2025-09-08 | 2026-10-19 | yes |  |
 | ASX:CDP (Carindale Property Trust Units) | Scentre Management Limited (named in a director's notice) | 65.72% | 67.96% | 2 | 1 | 2025-03-03 | 2026-04-20 | no | watching |
 | ASX:TWD (Tamawood Limited) | MIZIKOVSKY GROUP | 59.42% | 62.19% | 2 | 1 | 2025-06-06 | 2026-02-17 | yes |  |
-| ASX:TOT (360 Capital Reit Stapled Secur) | TT Investments Pty Limited and associates (names director Tony Robert Pitt; named in a director's notice) | 48.46% | 52.75% | 4 | 3 | 2026-04-28 | 2026-11-27 | no | watching |
+| ASX:TOT (360 Capital Reit Stapled Secur) | TT Investments Pty Limited and associates (named in a director's notice) | 48.46% | 52.75% | 4 | 3 | 2026-04-28 | 2026-11-27 | no | watching |
 

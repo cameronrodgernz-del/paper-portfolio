@@ -136,6 +136,7 @@ ASX,AEU,03051292,2026-01-20,Becoming a substantial holder,603,D Maritime Ltd and
 ASX,AEU,03053015,2026-01-27,Becoming a substantial holder,603,NFPFRN (if applicable),2025-11-13,,8.99,4353,True,ok
 ASX,AEU,03073057,2026-03-17,Ceasing to be a substantial holder,605,"(""McRae"") and Colomi Iron Australia Pty Ltd (""CIA"")",2026-03-12,,0,3561,True,ok
 ASX,AEU,03166133,2026-11-16,Change in substantial holding,604,MENEL ENERGY AND RESOURCES LTD,2026-11-11,8.99,16.36,4697,False,ok
+ASX,AEU,03182063,2026-12-23,Becoming a substantial holder,603,Bank of America Corporation and its related bodies corporate (See Appendix B),,,9.99,5163,False,ok
 ASX,AFG,02913614,2025-02-12,Becoming a substantial holder from PPT,603,PERPETUAL LIMITED and its related bodies corporate,2025-02-10,,5.08,4593,False,ok
 ASX,AFG,02937984,2025-04-14,Becoming a substantial holder,603,,,,5.04,2006,False,ok
 ASX,AFG,02972464,2025-07-24,Ceasing to be a substantial holder,605,,,,0,1090,False,ok
@@ -272,6 +273,10 @@ ASX,AIS,03137308,2026-09-08,Ceasing to be a substantial holder,605,UBS Group AG 
 ASX,AIS,03141281,2026-09-18,Becoming a substantial holder,603,UBS Group AG and its related bodies corporate,,,5.16,4055,False,ok
 ASX,AIS,03143440,2026-09-24,Ceasing to be a substantial holder,605,UBS Group AG and its related bodies corporate,,,0,7677,False,ok
 ASX,AIS,03163749,2026-11-09,Ceasing to be a substantial holder,605,Tribeca Investment Partners Pty Ltd,2026-11-05,,0,3692,False,ok
+ASX,AKA,02880922,2024-11-12,Becoming a substantial holder,603,James Gurry and associated entities,2024-11-11,,5.81,4764,False,ok
+ASX,AKA,02881416,2024-11-13,Becoming a substantial holder,603,Dunkeld Pastoral Co Pty Ltd,,,9.78,4365,True,ok
+ASX,AKA,02883817,2024-11-19,Ceasing to be a substantial holder,605,Superannuation and Investments HoldCo Pty Ltd,2024-11-11,,0,1359,False,ok
+ASX,AKA,02884441,2024-11-20,Ceasing to be a substantial holder,605,KKR Asian Fund III L.P. (each a KKR Entity and collectively the KKR Entities),2024-11-11,,0,1815,False,ok
 ASX,AKA,02964502,2025-07-01,Change In Substantial Holding,604,Dunkeld Pastoral Co Pty Ltd,2025-06-16,9.78,7.95,3630,True,ok
 ASX,AKA,02997448,2025-09-19,Change in Substantial Holding,604,James Gurry and associated entities,2025-09-16,5.81,6.28,4820,False,ok
 ASX,AKA,03063376,2026-02-23,Change in Substantial Holding,604,Dunkeld Pastoral Co Pty Ltd,2025-12-23,7.95,6.37,3617,True,ok
@@ -309,6 +314,7 @@ ASX,AMA,03095887,2026-05-20,Change in substantial holding - Correction,604,parag
 ASX,AMA,03099668,2026-06-01,Change in substantial holding,604,Azvalor Asset Management SGIIC SA,2026-05-25,6.64,7.06,3794,True,ok
 ASX,AMA,03109903,2026-07-01,Change in substantial holding,604,paragraph 4 below,2026-06-30,,,4750,False,ok
 ASX,AMA,03168905,2026-11-23,Becoming a substantial holder,603,"SINGULAR ASSET MANAGEMENT, SGIIC, S.A",,,5.24,4515,True,ok
+ASX,AMA,03180911,2026-12-21,Change in substantial holding,603,"Logos Investment Management B.V., and its associates listed under paragraph 10 below",,,1.10,8491,False,ok
 ASX,AMH,03070869,2026-03-11,Change of Interests of substantial holder,604,Bruce Ballantine Teele,2025-08-27,15.64,17.16,2621,False,ok
 ASX,AMI,02961556,2025-06-24,Becoming a substantial holder,603,,2025-06-20,,30.00,4229,True,ok
 ASX,AMI,02990608,2025-09-03,Change in substantial holding - Brazil Farming,604,Brazil Farming,,80.00,41.00,4600,True,ok
@@ -359,6 +365,7 @@ ASX,APX,03176927,2026-12-09,Becoming a substantial holder,603,Acadian Asset Mana
 ASX,APX,03178058,2026-12-11,Becoming a substantial holder,603,UBS Group AG and its related bodies corporate,2026-12-09,,5.01,3106,False,ok
 ASX,APX,03178585,2026-12-14,Ceasing to be a substantial holder,605,UBS Group AG and its related bodies corporate,2026-12-10,,0,5319,False,ok
 ASX,APX,03180501,2026-12-18,Ceasing to be a substantial holder,605,Acadian Asset Management LLC and its related body corporate (see Item 10 below),,,0,6921,False,ok
+ASX,APX,03181378,2026-12-21,Becoming a substantial holder,603,UBS Group AG and its related bodies corporate,2026-12-17,,5.00,3102,False,ok
 ASX,AQN,03011090,2025-10-16,Change in substantial holding,604,"Jas NATALIE JUNE LAWSON, LAWSON FAMILY A/c",2025-10-20,17.70,7.00,4459,True,ok
 ASX,AQN,03016192,2025-10-27,Becoming a Substantial Holder,603,Topaz Holdings Pty Ltd <Myles K Ertzen Family A/C>,,,5.19,4421,True,ok
 ASX,AQN,03094903,2026-05-18,Becoming a substantial holder,603,NFPFRN (if applicable),2026-05-18,,5.74,2603,True,ok
@@ -418,6 +425,7 @@ ASX,AS1,03123693,2026-08-10,Change in substantial holding,604,CAPITAL DI LIMITED
 ASX,AS1,03125302,2026-08-14,Becoming a substantial holder,603,CRANPORT PTY LTD AND CRANPORT RESOURCES FUND,2026-08-13,,5.00,5924,False,ok
 ASX,AS1,03149087,2026-10-06,Becoming a substantial holder,603,L1 Capital Pty Ltd,2026-10-02,,5.02,4814,False,ok
 ASX,AS1,03175438,2026-12-07,Change in substantial holding,604,,,,,2807,False,ok
+ASX,AS1,03182659,2026-12-24,Becoming a substantial holder,603,"Helikon Investments Limited, Helikon Investments Holdings Company Limited, Rule 72 S.r.l., F",,,7.09,5680,False,ok
 ASX,ASG,02960572,2025-06-20,Change in substantial holding,604,(see Annexure 1),2025-06-18,8.12,5.84,4034,False,ok
 ASX,ASG,02967862,2025-07-09,Ceasing to be a substantial holder,605,,2024-04-30,,0,1554,True,ok
 ASX,ASG,02982837,2025-08-20,Ceasing to be a substantial holder,605,Annexure 1),2025-08-18,,0,2993,False,ok
@@ -497,6 +505,7 @@ ASX,ATH,03009753,2025-10-14,Change in substantial holding,604,(see Annexure 1),2
 ASX,ATH,03085847,2026-04-24,Change in substantial holding,604,"listed in Annexure A (Group Entity),(together BNY)",,25.16,26.22,2934,False,ok
 ASX,ATH,03109198,2026-06-30,Change in substantial holding,604,"listed in Annexure A (Group Entity),(together BNY)",,26.22,27.23,2920,False,ok
 ASX,ATH,03176544,2026-12-08,Change in substantial holding,603,Regal Partners Funds Management Pty Limited and its associates (refer Annexure 4),,,20.00,9267,False,ok
+ASX,ATH,03182645,2026-12-24,Change in substantial holding,604,together BNY Group,,27.23,28.25,3084,False,ok
 ASX,ATR,02896196,2024-12-16,Change in substantial holding,604,Ruiging Tan,2024-12-09,16.87,19.41,4619,True,ok
 ASX,ATR,02897810,2024-12-18,Change in substantial holding,604,Kobe Investments Limited; Bealey Pty Ltd; Tiger Brown,2024-12-09,56.11,47.46,4821,False,ok
 ASX,ATR,02927895,2025-03-18,Change in substantial holding,604,Brown,2025-03-17,47.46,46.88,5954,False,ok
@@ -560,6 +569,10 @@ ASX,AWJ,02960619,2025-06-20,Change in Substantial Holding,604,,,,,1420,False,ok
 ASX,AWJ,03033122,2025-11-27,Change in Substantial Holding,604,JEFFREY MARKOFF AND YUMI MARKOFF AND ASSOCIATED ENTITIES,2025-11-18,9.59,10.56,2588,False,ok
 ASX,AWJ,03167702,2026-11-19,Becoming a substantial holder,603,,,,6.66,354,False,ok
 ASX,AWJ,03171965,2026-11-27,Change in substantial holding,604,,,10.56,8.38,4697,True,ok
+ASX,AWJ,03181698,2026-12-22,Becoming a substantial holder,603,"Drake Private Investments, LLC",,,8.93,5713,False,ok
+ASX,AWJ,03182036,2026-12-22,Becoming a substantial holder,603,EazyOz Resources Pty Ltd,,,6.11,2515,True,ok
+ASX,AWJ,03182038,2026-12-22,Becoming a substantial holder,603,"Christine Gash, Simon Gash and Chamden Nominees Ply Ltd",,,20.00,2896,True,ok
+ASX,AWJ,03182039,2026-12-22,Becoming a substantial holder,603,"Meghan Holden, Russell Holden and Jaazah Nominees Ply Ltd",,,20.00,2885,True,ok
 ASX,AZY,02898369,2024-12-19,Becoming a substantial holder - Greatland Gold,603,"GREATLAND HOLDINGS GROUP PTY LTD, GREATLAND GOLD PLC AND EACH OF THE ENTITIES LISTED IN",2024-12-04,,8.46,5705,False,ok
 ASX,AZY,02917330,2025-02-21,Change in substantial holding,604,"GREATLAND HOLDINGS GROUP PTY LTD, GREATLAND GOLD PLC AND EACH OF THE ENTITIES LISTED IN",2025-02-14,8.46,7.38,5608,False,ok
 ASX,AZY,02921124,2025-02-28,Ceasing to be a substantial holder,605,,2024-12-04,,0,2154,True,ok
@@ -751,6 +764,8 @@ ASX,BBN,03096389,2026-05-21,Becoming a substantial holder,603,listed in Annexure
 ASX,BBN,03106010,2026-06-19,Change in Substantial Holding from HMC,604,"HMC Capital Limited (HMC or HMC Capital) on behalf of itself and each of its related entities, including",2026-05-12,16.81,13.15,6023,False,ok
 ASX,BBN,03177946,2026-12-11,Becoming a substantial holder,603,,2026-12-09,,5.87,4149,True,ok
 ASX,BBN,03180722,2026-12-18,Ceasing to be a substantial holder,605,Yarra Management Nominees Pty Ltd (YMN),,,0,5758,False,ok
+ASX,BBN,03180925,2026-12-21,Ceasing to be a substantial holder,605,TA Universal Investment Holdings Ltd (UNIVERSAL),,,0,5781,False,ok
+ASX,BBN,03181444,2026-12-21,Becoming a substantial holder,603,lodged by Yarra Funds Capital Management Limited (,,,8.91,3598,False,ok
 ASX,BBT,02946505,2025-05-08,Becoming a substantial holder,603,Tanarra Entities),2025-05-08,,8.00,6823,False,ok
 ASX,BBT,02947498,2025-05-12,Becoming a substantial holder,603,"Ellerston Capital Limited (Primary Person), and its associates being those persons listed in Annexure B",2025-05-08,,5.75,5339,False,ok
 ASX,BBT,02948236,2025-05-14,Becoming a substantial holder,603,,,,3.00,5379,False,ok
@@ -820,6 +835,13 @@ ASX,BGD,03103147,2026-06-11,Change in substantial holding,604,(Holguin),2026-06-
 ASX,BGD,03103149,2026-06-11,Becoming a substantial holder,603,Aegis Financial Corporation,,,5.14,2918,False,ok
 ASX,BGD,03103370,2026-06-12,Becoming a substantial holder,603,"Franklin Resources, Inc., and its affiliates",,,6.78,4057,False,ok
 ASX,BGD,03105054,2026-06-17,Change in substantial holding,604,Collins St Asset Management ATF Collins St Special Situation Fund,2026-06-17,8.95,7.46,2475,True,ok
+ASX,BH6,02887955,2024-11-27,Ceasing to be a substantial holder,605,Acorn Capital Limited,2024-10-07,,0,1635,False,ok
+ASX,BH6,02888875,2024-11-28,Ceasing to be a substantial holder,605,RCF Opportunities Fund L.P,2024-11-25,,0,4129,False,ok
+ASX,BH6,02974786,2025-07-31,Becoming a substantial holder,603,The Bank of Nova Scotia and each of its controlling entities including,,,6.26,3523,False,ok
+ASX,BH6,03010615,2025-10-16,Change in substantial holding,604,The Bank of Nova Scotia and each of its controlled entities including those,,6.26,5.15,4475,False,ok
+ASX,BH6,03010969,2025-10-16,Change in substantial holding,604,The Bank of Nova Scotia and each of its controlled entities including those,,6.26,5.15,4475,False,ok
+ASX,BH6,03011188,2025-10-17,Ceasing to be a substantial holder,605,The Bank of Nova Scotia and each of its controlling entities including,,,0,2311,False,ok
+ASX,BH6,03041809,2025-12-16,Becoming a substantial holder,603,NFPFRN (if applicable),2025-12-12,,8.34,4845,False,ok
 ASX,BH6,03127039,2026-08-19,Change in substantial holding,604,Curious Partners Pty Ltd and related bodies corporate ('Curious'),2026-08-19,8.34,8.73,6771,False,ok
 ASX,BHD,02884322,2024-11-20,Change in substantial holding,604,SULIEMAN RAVELL,2024-11-20,7.49,9.84,4769,False,ok
 ASX,BHD,02932732,2025-04-01,Change in substantial holding,604,SULIEMAN RAVELL,2025-02-10,,9.84,4776,False,ok
@@ -836,6 +858,10 @@ ASX,BIS,03007780,2025-10-09,Change in substantial holding,604,NFPFRN (if applica
 ASX,BIS,03034542,2025-12-01,Change in substantial holding,604,,2025-11-26,8.10,6.80,3965,False,ok
 ASX,BIS,03129924,2026-08-25,Change in substantial holding,604,Terry Absolute Return Fund (,2026-08-24,6.80,5.80,5632,False,ok
 ASX,BIS,03163767,2026-11-09,Ceasing to be a substantial holder,605,Return Fund (,2026-11-05,,0,5051,False,ok
+ASX,BKB,02878946,2024-11-06,Change in substantial holding,604,Andrew Dornan,,12.81,14.26,4978,False,ok
+ASX,BKB,02895870,2024-12-13,Ceasing to be a substantial holder - M Fekete,605,MARK FEKETE,2024-11-06,,0,4815,False,ok
+ASX,BKB,02895871,2024-12-13,Ceasing to be a substantial holder - M Huber,605,MARTY HUBER,2024-11-06,,0,4816,False,ok
+ASX,BKB,02895880,2024-12-13,Change in substantial holding,604,Andrew Dornan,,14.26,9.30,4648,False,ok
 ASX,BKB,03112667,2026-07-07,Becoming a substantial holder,603,COLIN PETROULAS,2026-07-06,,5.12,5832,False,ok
 ASX,BKB,03135877,2026-09-04,Change in substantial holding,604,Colin Petroulas,2026-09-03,5.12,9.85,6159,False,ok
 ASX,BKB,03145555,2026-09-29,Change in substantial holding,604,Matthew Hayes,,12.81,8.39,5546,False,ok
@@ -847,6 +873,8 @@ ASX,BKY,03051736,2026-01-21,Change in substantial holding,604,SEE ANNEXURE 1,202
 ASX,BKY,03086959,2026-04-28,Ceasing to be a substantial holder,605,"Sprott Inc, (Sprott) and each of its controlled bodies corporate listed in Annexure A (the Sprott Group Entities)",,,0,3000,True,ok
 ASX,BKY,03164708,2026-11-11,Change in substantial holding,604,SEE ANNEXURE 1,2026-11-09,8.79,7.76,4186,True,ok
 ASX,BKY,03169967,2026-11-24,Change in substantial holding,604,SEE ANNEXURE 1,2026-11-20,7.76,6.68,4177,True,ok
+ASX,BLS,02973511,2025-07-28,Change in substantial holding,604,GLOBAL CR HOLDINGS LIMITED,2024-11-28,6.69,5.45,3035,False,ok
+ASX,BLS,02973513,2025-07-28,Ceasing to be a substantial holder,605,GLOBAL CR HOLDINGS LIMITED,2025-03-28,,0,2434,False,ok
 ASX,BLS,03150667,2026-10-09,Becoming a substantial holder,603,Giga Orca Pte. Ltd. (UEN 202410209H) and Maio Dangi,,,6.85,4461,False,ok
 ASX,BLS,03151502,2026-10-13,Ceasing to be a substantial holder,605,Kirkman Trading Ltd,,,0,3699,False,ok
 ASX,BLX,02887239,2024-11-26,Ceasing to be a substantial holder from PPT,605,Perpetual Limited and its related bodies corporate,2024-11-22,,0,3614,False,ok
@@ -942,6 +970,7 @@ ASX,BTI,03000448,2025-09-25,Change in substantial holding from SOL,604,WASHINGTO
 ASX,BTI,03003431,2025-10-01,Change in substantial holding,604,"Kirk Family Holdings Pty Ltd ATF Kirk Family Trust, DE & BJ Kirk ATF Kirk Family Super Fund, and David Kirk",2025-09-19,6.98,8.09,5158,False,ok
 ASX,BTI,03018079,2025-10-30,Change in substantial holding from SOL,604,WASHINGTON H. SOUL PATTINSON AND COMPANY LIMITED (Soul Patts) AND SUBSIDIARIES,2025-10-27,7.39,6.00,4634,False,ok
 ASX,BTI,03038541,2025-12-08,Ceasing to be a substantial holder from SOL,605,WASHINGTON H. SOUL PATTINSON AND COMPANY LIMITED (Soul Patts) AND SUBSIDIARIES,2025-12-04,,0,3689,False,ok
+ASX,BTL,02952444,2025-05-27,Change in substantial holding,604,"Elphinstone Group - Please refer to Annexure ""A' Part 1",2025-05-22,8.90,6.86,5484,False,ok
 ASX,BTL,02960310,2025-06-20,Change in substantial holding from MQG,604,Macquarie Group Limited ('MQG'); and,,6.53,5.53,10623,False,ok
 ASX,BTL,02960654,2025-06-23,Change in substantial holding,604,"Sheffield Holdings, LP",2025-06-13,8.50,7.44,4562,True,ok
 ASX,BTL,02971599,2025-07-22,Ceasing to be a substantial holder from MQG,605,Macquarie Group Limited ('MQG'); and,,,0,9539,False,ok
@@ -1004,6 +1033,8 @@ ASX,C79,03133635,2026-08-31,Ceasing to be a substantial holder,605,(YCMH); YARRA
 ASX,C79,03150254,2026-10-08,Becoming a substantial holder,603,HOLDINGS PTY LTD,2026-10-06,,5.04,4259,False,ok
 ASX,C79,03176557,2026-12-08,Change in substantial holding,603,Regal Partners Funds Management Pty Limited and its associates (refer Annexure 4),,,20.00,10057,False,ok
 ASX,C79,03180725,2026-12-18,Ceasing to be a substantial holder,605,Yarra Management Nominees Pty Ltd (YMN),,,0,5759,False,ok
+ASX,C79,03180937,2026-12-21,Ceasing to be a substantial holder,605,TA Universal Investment Holdings Ltd (UNIVERSAL),,,0,5781,False,ok
+ASX,C79,03181446,2026-12-21,Becoming a substantial holder,603,lodged by Yarra Funds Capital Management Limited (,,,6.40,3666,False,ok
 ASX,CAA,02934652,2025-04-04,Change in substantial holding from PPT,604,For personal use only,2025-04-02,6.99,8.00,4314,False,ok
 ASX,CAA,02958879,2025-06-16,Change in substantial holding,604,Allan Gray Australia Pty Ltd (Allan Gray Australia) and its related bodies corporate as set out in Table 1 of Annexure,,23.31,24.32,7507,False,ok
 ASX,CAA,03060158,2026-02-13,Change in substantial holding,604,Allan Gray Australia Pty Ltd (Allan Gray Australia) and its related bodies corporate as set out in Table 1 of Annexure,,24.32,23.21,7043,False,ok
@@ -1191,6 +1222,7 @@ ASX,COF,03078448,2026-04-01,Change in substantial holding,604,"Trust) (PEJR), PE
 ASX,COF,03109531,2026-06-30,Ceasing to be a substantial holder,605,Trust) (PEJR) and PELSF Nominees Pty Ltd,,,0,3827,True,ok
 ASX,COF,03109533,2026-06-30,Becoming a substantial holder,603,(LDR) and each person listed in section 3 below,,,,2098,False,ok
 ASX,COF,03174533,2026-12-03,Change in substantial holding,604,PEJR Investments Ply Ltd,2026-06-30,16.91,20.00,5763,True,ok
+ASX,COF,03182379,2026-12-23,Change in substantial holding from CNI,604,entity of Centuria Capital Fund,,19.98,18.87,5342,False,ok
 ASX,COG,02930736,2025-03-27,Change in substantial holding - GEGM,604,"GEGM Investments Pty Limited (“GEGM”), C-Flag Pty Ltd, Kai Lani Mackerel Pty Ltd",,22.45,12.24,2152,False,ok
 ASX,COG,02930778,2025-03-27,Change in substantial holding from SNC,604,Sandon Capital Pty Ltd,2025-03-26,9.30,10.80,5185,False,ok
 ASX,COG,02931337,2025-03-28,Change in substantial holding,604,NAOS Substantial Holders referred to in Annexure A,2025-03-26,16.56,12.14,4839,False,ok
@@ -1215,6 +1247,7 @@ ASX,COG,03107422,2026-06-24,Change in substantial holding,604,LISTED IN ANNEXURE
 ASX,COG,03131859,2026-08-28,Ceasing to be a substantial holder - GEGM,605,"013 301, Kai Lani Mackerel Pty Ltd",2026-08-26,,0,3467,False,ok
 ASX,COG,03134903,2026-09-02,Becoming a substantial holder,603,Firetrail Investments Pty Ltd,2026-08-31,,5.07,4317,False,ok
 ASX,COG,03135471,2026-09-03,Change in substantial holding,604,LISTED IN ANNEXURE A),2026-08-31,7.37,8.45,6909,False,ok
+ASX,COG,03181800,2026-12-22,Change in substantial holding,604,1851 Capital Pty Ltd,2026-12-18,6.89,7.90,4519,False,ok
 ASX,COS,02961070,2025-06-23,Change in substantial holding,604,Microequities Asset Management Pty Ltd (Microequities),2025-06-19,5.45,7.09,4543,False,ok
 ASX,COS,02966145,2025-07-04,Change in substantial holding,604,Microequities Asset Management Pty Ltd (Microequities),2025-07-02,7.09,8.21,4545,False,ok
 ASX,COV,03047111,2026-01-05,Ceasing to be a substantial holder,605,HUDSON INSTITUTE INVESTMENT HOLDINGS PTY LTD,2025-12-29,,0,7852,False,ok
@@ -1407,6 +1440,7 @@ ASX,CWP,03123205,2026-08-07,Change in substantial holding from WAM/WAX/ WMI,604,
 ASX,CXL,02899058,2024-12-20,Change in substantial holding,604,AustralianSuper Pty Ltd,2024-12-16,16.40,17.71,4330,False,ok
 ASX,CXL,02921910,2025-03-03,Change in substantial holding from TEK,604,THORNEY TECHNOLOGIES LTD and each of the associated,,8.67,10.81,5296,False,ok
 ASX,CXL,02921913,2025-03-03,Change in substantial holding from Tiga Trading Pty Ltd,604,TIGA Trading Pty Ltd and each of the entities listed in the,,8.67,10.81,5299,False,ok
+ASX,CXL,03182446,2026-12-23,Change in substantial holding,603,AustralianSuper Pty Ltd as trustee for AustralianSuper (“AustralianSuper”),,,1.02,7199,False,ok
 ASX,CYC,03060153,2026-02-13,Becoming a substantial holder,603,Investors Mutual Limited,,,5.86,2349,True,ok
 ASX,CYC,03085013,2026-04-22,Change in substantial holding,604,,,10.57,3.00,4760,True,ok
 ASX,CYC,03107938,2026-06-25,Change in substantial holding,604,(see Annexure 1),2026-06-23,11.31,9.87,4638,False,ok
@@ -1490,6 +1524,10 @@ ASX,DUG,03176578,2026-12-08,Change in substantial holding,603,Regal Partners Fun
 ASX,DUG,03178546,2026-12-14,Ceasing to be a substantial holder,605,Acorn Capital Limited,,,0,5959,False,ok
 ASX,DUR,02990679,2025-09-03,Change in substantial holding - Harcourt,604,Harcourt,,9.68,20.00,3003,True,ok
 ASX,DUR,02992004,2025-09-05,Change in substantial holding,604,Ertech Holdings Pty Ltd (Ertech),2025-09-01,19.94,18.39,3740,False,ok
+ASX,DWG,02898747,2024-12-20,Becoming a substantial holder,603,headed 'Entity' in Annexure A (collectively Wylie Entities),2024-12-13,,6.20,4776,False,ok
+ASX,DWG,02906763,2025-01-23,Change in substantial holding - Jagger,604,JAGGER HOLDINGS PTY LTD <THE POOLSIDE INVESTMENT A/C>,2025-01-06,10.78,8.58,4805,False,ok
+ASX,DWG,02906764,2025-01-23,Change in substantial holding - J Rosham,604,Jonathan Saul Rosham,2025-01-06,9.56,8.26,4936,False,ok
+ASX,DWG,02922815,2025-03-05,Ceasing to be a substantial holder - Dreaver,605,Dreaver Investments Australia Pty Ltd,,,0,3441,True,ok
 ASX,DWG,02974568,2025-07-30,Ceasing to be a substantial holder,605,SG HISCOCK & COMPANY LIMITED,2024-08-13,,0,3238,True,ok
 ASX,DWG,03064761,2026-02-25,Becoming a substantial holder,603,SG HISCOCK & COMPANY LIMITED,2026-02-22,,6.35,4239,True,ok
 ASX,DWG,03155333,2026-10-21,Change in substantial holding,604,SG HISCOCK & C,,6.35,8.66,4494,True,ok
@@ -1585,6 +1623,7 @@ ASX,EDU,03144950,2026-09-28,Change in substantial holding from WMI,604,Wilson As
 ASX,EDU,03152613,2026-10-15,Change in Substantial Holding,604,ABD Holdings Pty Limited,2026-10-14,11.12,12.14,4448,False,ok
 ASX,EDU,03154150,2026-10-19,Becoming a substantial holder,603,Regal Partners Funds Management Pty Ltd and its associates (see Annexure 1),2026-10-15,,5.02,6717,False,ok
 ASX,EDU,03166267,2026-11-16,Change in Substantial Holding,604,DMX Asset Management Limited,2026-11-13,8.18,6.13,3624,False,ok
+ASX,EDU,03182507,2026-12-23,Ceasing to be a substantial holder from WMI,605,Wilson Asset Management Group (refer entities listed in Annexure A),,,0,5444,False,ok
 ASX,EGH,02877270,2024-11-01,Change in substantial holding,604,Filetron Pty Ltd as trustee for Hunter Discretionary Trust (Filetron) and each of the individuals and entities listed in Annexure A,2024-11-01,21.03,26.66,4275,False,ok
 ASX,EGH,02877446,2024-11-01,Change in substantial holding,604,Filetron Pty Ltd as trustee for Hunter Discretionary Trust (Filetron) and each of the individuals and entities listed in Annexure A,2024-11-01,21.03,27.36,4550,False,ok
 ASX,EGH,02877954,2024-11-04,Change in substantial holding from APZ,604,Aspen Group Limited (Aspen),2024-11-04,24.49,18.30,7414,False,ok
@@ -1625,6 +1664,8 @@ ASX,EL8,02982713,2025-08-20,Change in substantial holding,604,Sprott Inc. (Sprot
 ASX,EL8,03005927,2025-10-06,Ceasing to be a substantial holder,605,Cumulus Wealth Pty Ltd,2025-09-30,,0,24067,False,ok
 ASX,EL8,03027673,2025-11-18,Change in substantial holding,604,Sprott Inc. (Sprott} and each of its controlled bodies corporate listed in Annexure B (the Sprot( Group Entities),,8.85,20.00,2868,True,ok
 ASX,EL8,03048679,2026-01-09,Ceasing to be a substantial holder,605,‘substantial holder on,,,0,3101,True,ok
+ASX,EL8,03181948,2026-12-22,Change in substantial holding,604,SEE ANNEXURE 1,2024-12-20,9.89,7.34,3550,False,ok
+ASX,EL8,03182062,2026-12-23,Becoming a substantial holder,603,Bank of America Corporation and its related bodies corporate (See Appendix B),,,12.35,7236,False,ok
 ASX,ELT,02877110,2024-11-01,Ceasing to be a substantial holder,605,JM Financial Group Limited and No Plan B Pty Ltd (each a “Substantial Holder”),2024-10-16,,0,4494,False,ok
 ASX,ELT,02881853,2024-11-14,Change in substantial holding,604,Kevin Miller,2024-08-12,5.40,8.20,4516,False,ok
 ASX,ELT,02892692,2024-12-06,Change in substantial holding,604,ANDREW CARLYLE GREIG,2024-12-03,13.58,19.87,4423,False,ok
@@ -1758,6 +1799,9 @@ ASX,FAU,03083297,2026-04-16,Notice of Initial Substantial Holder,603,BRYCE EDWAR
 ASX,FAU,03110511,2026-07-01,Ceasing to be a substantial holder,605,BRYCE EDWARDS,2026-06-26,,0,3521,True,ok
 ASX,FAU,03110791,2026-07-02,Change in substantial holding,604,7 ENTERPRISES PTY LTD,2026-06-26,6.55,7.15,4431,False,ok
 ASX,FAU,03175090,2026-12-04,Becoming a substantial holder,603,Haltern Pty Limited; Gemtaz Pty Limited,2026-12-02,,5.00,7787,False,ok
+ASX,FAU,03180874,2026-12-21,Becoming a substantial holder from FRS,603,Forrestania Resources Limited,,,5.88,3053,False,ok
+ASX,FAU,03180981,2026-12-21,Ceasing to be a substantial holder,605,7 Enterprises Pty Ltd and Daniel Raihani,,,0,6200,False,ok
+ASX,FAU,03181816,2026-12-22,Ceasing to be a substantial holder,605,Haltern Pty Limited and Gemtaz Pty Limited,,,0,6472,False,ok
 ASX,FCL,02928232,2025-03-19,Change in substantial holding for FCL,604,Selector Funds Management Limited,,7.31,8.33,5434,False,ok
 ASX,FCL,02953406,2025-05-29,Ceasing to be a substantial holder,605,Annexure 1),2025-05-27,,0,6287,False,ok
 ASX,FCL,02970342,2025-07-17,Change in substantial holding from AMP,604,,2025-07-16,6.33,5.09,4058,False,ok
@@ -1834,6 +1878,8 @@ ASX,FID,03038447,2025-12-08,Becoming a substantial holder,603,Spheria Asset Mana
 ASX,FID,03051348,2026-01-20,Ceasing to be a substantial holder,605,Spheria Asset Management Pty Ltd,2026-01-16,,0,3697,False,ok
 ASX,FID,03057259,2026-02-05,Becoming a substantial holder,603,Spheria Asset Management Pty Ltd,2026-02-03,,5.02,4292,False,ok
 ASX,FID,03061789,2026-02-18,Ceasing to be a substantial holder,605,Spheria Asset Management Pty Ltd,2026-02-16,,0,3584,False,ok
+ASX,FLG,02891502,2024-12-04,Becoming a substantial holder,603,,,,,2857,False,ok
+ASX,FLG,02891542,2024-12-04,Replacement Becoming a substantial holder,603,GEM GLOBAL YIELD LLC SCS,,,,3029,False,ok
 ASX,FMR,02977088,2025-08-05,Becoming a substantial holder,603,Yandal Invesiments Ply Ltd,,,5.01,2112,True,ok
 ASX,FMR,02994668,2025-09-12,Ceasing to be a substantial holder,605,INYATI FUND PTY LTD <INYATI FUND NO 2 UNIT A/C>,,,0,3362,True,ok
 ASX,FMR,03125454,2026-08-14,Ceasing to be a substantial holder,605,Yandal investments Ply Ltd (,,,0,3604,True,ok
@@ -1945,6 +1991,7 @@ ASX,FXG,03041544,2025-12-16,Change in substantial holding,604,"Franklin Resource
 ASX,FXG,03114211,2026-07-13,Change in substantial holding,604,MDF GLOBAL LIMITED,2026-06-19,12.62,11.41,4424,False,ok
 ASX,FXG,03130048,2026-08-26,Change in substantial holding,604,The Bank of Nova Scotia and each of its controlled entities including those,,7.38,5.22,3564,False,ok
 ASX,FXG,03131864,2026-08-28,Ceasing to be a substantial holder,605,The Bank of Nova Scotia and each of its controlling entities including,,,0,2495,False,ok
+ASX,FXG,03181865,2026-12-22,Change in substantial holding,604,MDF GLOBAL LIMITED,2026-12-22,11.41,13.10,4344,False,ok
 ASX,G11,02952512,2025-05-27,Change in substantial holding,604,"Olivers Hill Pty Ltd <Olivers Hill Super A/C> (Olivers Super), (Collectively “Donohue Holdings”)",2024-10-09,15.58,16.85,4987,False,ok
 ASX,G11,02952542,2025-05-27,Change in substantial holding,604,"Olivers Hill Pty Ltd <Olivers Hill Super A/C> (Olivers Super), (Collectively “Donohue Holdings”)",2024-10-09,15.58,16.85,4993,False,ok
 ASX,G11,02972945,2025-07-25,Change in substantial holding,604,Mr Jason Peterson,2025-07-24,7.29,5.54,2909,False,ok
@@ -1992,6 +2039,7 @@ ASX,GDI,03125368,2026-08-14,Change in substantial holding,604,MR ROBERT STEVEN R
 ASX,GDI,03129596,2026-08-25,Change in substantial holding,604,MR ROBERT STEVEN ROCKEFELLER,2026-08-24,8.00,9.10,4780,False,ok
 ASX,GDI,03136094,2026-09-04,Change in substantial holding,604,Renaissance Property Securities Pty Ltd,2026-09-02,7.32,6.30,4305,True,ok
 ASX,GDI,03138906,2026-09-14,Change in substantial holding,604,MR ROBERT STEVEN ROCKEFELLER,2026-09-11,9.10,10.11,4571,False,ok
+ASX,GDI,03181856,2026-12-22,Change in substantial holding,604,"Limited, Pathfinder Asset Management Limited, HELM Wealth Advisory Limited and",,6.03,7.04,9462,False,ok
 ASX,GEM,02885767,2024-11-22,Change in substantial holding,604,Australian Retirement Trust Pty LTD ATF Australian Retirement Trust,2024-11-20,7.16,8.98,4528,False,ok
 ASX,GEM,02885867,2024-11-22,Ceasing to be a substantial holder,605,MANAGEMENT NOMINEES PTY LTD,2024-11-20,,0,4092,False,ok
 ASX,GEM,02958758,2025-06-16,Change in substantial holding,604,Australian Retirement Trust Pty LTD ATF Australian Retirement Trust,2025-06-12,8.98,9.99,4522,False,ok
@@ -2062,6 +2110,8 @@ ASX,GEM,03143582,2026-09-24,Ceasing to be a substantial holder,605,,,,0,3070,Fal
 ASX,GEM,03143690,2026-09-25,Ceasing to be a substantial holder,605,JPMorgan Chase & Co. and its affiliates,,,0,4268,False,ok
 ASX,GEM,03144221,2026-09-25,Ceasing to be a substantial holder,605,UBS Group AG and its related bodies corporate,,,0,3294,False,ok
 ASX,GFL,03016727,2025-10-28,Change in substantial holding,604,EC POHL & CO PTY LTD,2025-10-27,47.50,44.60,4854,False,ok
+ASX,GG8,02878012,2024-11-04,Change in substantial holding x 3,604,ELEFANTINO PTY LTD ATF TALULA TRUST (‘ELEFANTINO’),2024-10-17,14.36,12.65,1764,False,ok
+ASX,GG8,02890551,2024-12-02,Change in substantial holding x 3,604,ELEFANTINO PTY LTD ATF TALULA TRUST (‘ELEFANTINO’),2024-12-02,12.65,10.06,1831,False,ok
 ASX,GG8,02932219,2025-03-31,Change in substantial holding,604,MICHELLE HEWLETT ATF ELEFANTINO SUPER FUND ('A&MH'),2025-03-31,10.06,9.02,4622,False,ok
 ASX,GG8,02933034,2025-04-02,Becoming a substantial holder,603,The Bank of Nova Scotia and each of its controlling entities including,,,6.92,5020,False,ok
 ASX,GG8,02965384,2025-07-03,Change in substantial holding,604,The Bank of Nova Scotia and each of its controlled entities including those,,6.92,7.96,4325,False,ok
@@ -2073,10 +2123,25 @@ ASX,GG8,03171883,2026-11-27,Becoming a substantial holder,603,Tembo Capital Hold
 ASX,GG8,03172139,2026-11-27,Change in substantial holding x 2,604,Nominees Pty Ltd ATF Flynn Investment A/C ('FG'),2025-02-10,7.31,5.77,4630,False,ok
 ASX,GG8,03172188,2026-11-27,Change in substantial holding,604,MICHELLE HEWLETT ATF ELEFANTINO SUPER FUND ('A&MH'),2026-11-26,9.02,6.92,4620,False,ok
 ASX,GG8,03172332,2026-11-30,Change in substantial holding,604,The Bank of Nova Scotia and each of its controlled entities including those,,9.84,8.74,4666,False,ok
+ASX,GGM,02917239,2025-02-21,Becoming a substantial holder,603,Mr Kenneth Joseph Hall <Hall Park A/C>,2021-01-13,,6.50,6818,False,ok
+ASX,GGM,03058361,2026-02-09,Ceasing to be a substantial holder,605,Mr Kenneth Joseph Hall <Hall Park A/C>,2026-02-06,,0,3314,False,ok
+ASX,GGM,03126020,2026-08-17,Change in substantial holding,604,applicable) NFPFRN (if,2026-01-15,17.92,15.88,6185,False,ok
 ASX,GLN,02910700,2025-02-04,Becoming a substantial holder,603,Latam Resources Pty Limited,2025-01-30,,5.22,4104,False,ok
 ASX,GLN,02945561,2025-05-06,Ceasing to be a substantial holder,605,Latam Resources Pty Limited,2025-04-28,,0,3337,False,ok
 ASX,GLN,02990669,2025-09-03,Becoming a substantial holder,603,"Clean Elements Ltd (Registration No. H.£, 454215) (Clean Elements)",2025-09-01,,,4848,True,ok
 ASX,GLN,03022624,2025-11-07,Change in substantial holding,603,Clean Elements Ltd (Registration No. H.E. 454215) (Clean Elements),2025-11-05,,17.60,5682,True,ok
+ASX,GLS,02950787,2025-05-22,Becoming a substantial holder,603,,,,,2039,False,ok
+ASX,GLS,02955742,2025-06-05,Becoming a substantial holder,603,First Maven Pty Limited (,,,16.85,5431,False,ok
+ASX,GLS,02956623,2025-06-10,Ceasing to be a substantial holder,605,,,,0,716,False,ok
+ASX,GLS,02978428,2025-08-08,Change in substantial holding,604,"089) (Cantone), Inkmore2 Pty Ltd (",2025-08-07,16.85,17.98,6270,False,ok
+ASX,GLS,02981987,2025-08-19,Change in substantial holding,604,"089) (Cantone), Inkmore2 Pty Ltd (",2025-08-18,17.98,19.25,5909,False,ok
+ASX,GLS,02991690,2025-09-05,Change in substantial holding,604,"089) (Cantone), Inkmore2 Pty Ltd (",2025-09-03,19.25,20.54,5629,False,ok
+ASX,GLS,02994132,2025-09-11,Change in substantial holding,604,"089) (Cantone), Inkmore2 Pty Ltd (",2025-09-10,20.54,21.67,5203,False,ok
+ASX,GLS,03000225,2025-09-25,Change in substantial holding,604,"089) (Cantone), Inkmore2 Pty Ltd (",2025-09-22,20.54,23.25,5108,False,ok
+ASX,GLS,03035024,2025-12-01,Change in substantial holding,603,First Maven Pty Ltd,,,14.24,4575,False,ok
+ASX,GLS,03035033,2025-12-01,Ceasing to be a substantial holder,605,Inkmore2 Pty Ltd (Inkmore2),,,0,3453,False,ok
+ASX,GLS,03035047,2025-12-01,Ceasing to be a substantial holder,605,Cantone No. 2 Pty Ltd (Cantone),,,0,3443,False,ok
+ASX,GLS,03035050,2025-12-01,Ceasing to be a substantial holder,605,Sylverly Pty Ltd (Sylverly),,,0,3482,False,ok
 ASX,GLS,03153537,2026-10-16,Change in substantial holding,604,L1 Group Limited,2026-10-14,14.24,13.16,6988,False,ok
 ASX,GLS,03161248,2026-11-02,Change in substantial holding,604,L1 Group Limited,2026-10-30,13.16,9.16,7428,False,ok
 ASX,GRR,03037212,2025-12-04,Becoming a substantial holder,603,First Sentier Group Limited,2025-12-02,,5.05,6627,False,ok
@@ -2204,12 +2269,14 @@ ASX,HLS,03168096,2026-11-19,Change in substantial holding,604,Host-Plus Pty Limi
 ASX,HLS,03169256,2026-11-23,Change in substantial holding,604,Spheria Asset Management Pty Ltd,2026-11-19,15.59,14.58,4516,False,ok
 ASX,HLS,03177144,2026-12-10,Becoming a substantial holder,603,NORGES BANK,,,5.02,5369,False,ok
 ASX,HLS,03177465,2026-12-10,Change in substantial holding from MUFG,604,"Mitsubishi UFJ Financial Group, Inc",,100.00,20.00,5370,False,ok
+ASX,HLS,03181310,2026-12-21,Change in substantial holding,603,Pinnacle Investment Management Group Limited (,,,20.00,6875,False,ok
 ASX,HM1,03176366,2026-12-08,Change in substantial holding,603,"Saba Capital Management GP, LLC and each of the persons listed in Parts 5 and 7 below (together",,,6.17,10381,False,ok
 ASX,HMG,02943182,2025-04-30,Change in substantial holding from VAU,604,Vault Minerals Limited (VAU) and Silver Lake Resources Limited (SLR),2025-04-15,14.20,11.90,5012,False,ok
 ASX,HMG,02945906,2025-05-07,Change in substantial holding,604,‘substantial holder on 15/04/2025,2025-04-15,14.20,17.85,4322,True,ok
 ASX,HMG,03091028,2026-05-06,Becoming a substantial holder,603,”Auralandia Group”,2025-12-23,,5.02,5098,False,ok
 ASX,HMG,03091029,2026-05-06,Change in substantial holding,604,”Auralandia Group”,2026-03-09,5.02,6.60,5104,False,ok
 ASX,HMG,03094386,2026-05-15,Change in substantial holding,604,”Auralandia Group”,2026-05-15,6.60,7.66,5891,False,ok
+ASX,HMG,03181469,2026-12-21,Change in substantial holding notice from GMD-late lodgement,604,Genesis Minerals Limited,,11.94,10.91,5477,False,ok
 ASX,HMY,02943889,2025-05-01,Ceasing to be a substantial holder,605,TRUST,2025-04-30,,0,3426,False,ok
 ASX,HMY,02957756,2025-06-12,Notice of change in Substantial Holding,604,,,18.60,100.00,3294,False,ok
 ASX,HMY,02996783,2025-09-18,Ceasing to be a substantial holder,605,,,,0,2645,False,ok
@@ -2249,6 +2316,7 @@ ASX,HUM,03113672,2026-07-09,Change in substantial holding,604,"THE ABERCROMBIE G
 ASX,HUM,03114495,2026-07-13,Change in substantial holding,604,"THE ABERCROMBIE GROUP PTY LTD AS TRUSTEE FOR THE PHILADELPHIA TRUST, TEFIG PTY LTD AS TRUSTEE FOR",,30.19,31.84,3096,True,ok
 ASX,HUM,03118481,2026-07-27,Ceasing to be a substantial holder,605,,,,0,1536,True,ok
 ASX,HUM,03162855,2026-11-06,Becoming a substantial holder,603,"Jeremy Michael Kersten Raper and Rangeley Capital LLC (together, the",2026-11-05,,6.44,6928,False,ok
+ASX,HUM,03182315,2026-12-23,Change in substantial holding,604,"Jeremy Michael Kersten Raper and Rangeley Capital LLC (together, the",,6.44,7.52,4458,False,ok
 ASX,HVY,02925029,2025-03-12,Change in substantial holding,604,Kenneth Joseph Hall <Hall Park A/c>,,11.14,8.95,4367,True,ok
 ASX,HVY,03069494,2026-03-06,Change in substantial holding,604,S3 Consortium Pty Ltd,2025-09-25,6.51,5.51,4784,False,ok
 ASX,HZN,02953950,2025-05-30,Change in substantial holding,604,Spheria Asset Management Pty Ltd,2025-05-28,6.70,5.66,4518,False,ok
@@ -2319,6 +2387,9 @@ ASX,INR,03011970,2025-10-20,Change in substantial holding,604,"Entity listed in 
 ASX,INR,03057916,2026-02-09,Change in substantial holding,604,"Entity listed in Annexure A (Group Entity),(together BNYMC Group)",,8.51,7.00,2944,False,ok
 ASX,INR,03079519,2026-04-07,Change in substantial holding,604,"listed in Annexure A (Group Entity),(together BNY Group)",,7.00,9.32,2927,False,ok
 ASX,INR,03089240,2026-05-01,Change in substantial holding,604,Centaurus Capital LP (Centaurus),2026-02-05,16.23,13.93,5305,True,ok
+ASX,IOV,03006314,2025-10-07,Change in substantial holding,604,UNRANDOM PTY LTD PTY LTD,,,,3550,False,ok
+ASX,IOV,03020727,2025-11-04,Becoming a substantial holder,603,Technical Investing Pty Ltd,,,7.42,4765,False,ok
+ASX,IOV,03021988,2025-11-06,Change in substantial holding,604,UNRANDOM PTY LTD PTY LTD,,3.67,1.95,2867,False,ok
 ASX,IOV,03037455,2025-12-05,Change in substantial holding,604,UNRANDOM PTY LTD PTY LTD,,9.07,12.19,2515,False,ok
 ASX,IOV,03096815,2026-05-22,Ceasing to be a substantial holder,605,Technical Investing Pty Ltd,2026-05-21,,0,1583,False,ok
 ASX,IOV,03097309,2026-05-25,Becoming a substantial holder,603,OXBO HOLDINGS 2 PTY LTD and OXBO HOLDINGS SUPERANNUATION PTY LTD,,,12.73,5075,False,ok
@@ -2399,6 +2470,8 @@ ASX,JMS,03069164,2026-03-06,Ceasing to be a substantial holder-Safika Resources,
 ASX,JMS,03103255,2026-06-11,Change in substantial holding,604,LISTED IN ANNEXURE A),2026-06-08,5.10,6.13,6897,False,ok
 ASX,JMS,03106994,2026-06-23,Correction to Change in substantial holding,604,,,,,872,False,ok
 ASX,JMS,03170109,2026-11-25,Change in substantial holding,604,"184)(“PNI”), and each other entity listed in Part 1 of Annexure A",2026-11-20,5.10,6.10,7178,False,ok
+ASX,JNS,02925090,2025-03-12,Becoming a substantial holder,603,Mrs Valeria Martinez Viademonte,,,5.94,4230,False,ok
+ASX,JNS,02925096,2025-03-12,Becoming a substantial holder,603,Scintilla Strategic Investments Limited,,,5.29,4332,True,ok
 ASX,JNS,02948612,2025-05-15,Becoming a substantial holder,603,Janus Electric Holdings Limited (Janus),,,23.29,5978,False,ok
 ASX,JNS,02948917,2025-05-16,Becoming a substantial holder,603,Kjeller A/S,,,60.00,4777,True,ok
 ASX,JNS,02949093,2025-05-16,Becoming a substantial holder,603,,2025-05-13,,9.23,4449,True,ok
@@ -2414,6 +2487,7 @@ ASX,JNS,03059240,2026-02-11,Becoming a substantial holder,603,Peter Koller and a
 ASX,JNS,03120539,2026-07-31,Becoming a substantial holder,603,Acorn Capital Limited,2026-07-31,,5.24,2750,False,ok
 ASX,JNS,03122649,2026-08-06,Ceasing to be a substantial holder - Peter Koller,605,Peter Koller and associates,2026-07-30,,0,3687,False,ok
 ASX,JNS,03162040,2026-11-04,Ceasing to be a substantial holder,605,Acorn Capital Limited,2026-07-31,,0,1252,False,ok
+ASX,JNS,03181262,2026-12-21,Becoming a substantial holder,603,Acorn Capital Limited,,,5.36,5795,False,ok
 ASX,JYC,02888744,2024-11-28,Change in substantial holding,604,"Mr Daniel Alexander Smetana (on behalf of himself and his wife, Mrs Julie Gaye Eleanor Smetana!",,39.52,40.12,2937,True,ok
 ASX,JYC,02936209,2025-04-09,Becoming a substantial holder,603,Anacacia Pty Ltd,2025-04-07,,5.21,2047,False,ok
 ASX,JYC,03119507,2026-07-29,Becoming a substantial holder from PPT,603,Perpetual Limited and its related bodies corporate,2026-07-27,,5.70,4225,False,ok
@@ -2454,6 +2528,13 @@ ASX,KLI,03129929,2026-08-25,Change in substantial holding from MQG,604,Macquarie
 ASX,KLI,03134991,2026-09-02,Becoming a substantial holder,603,Hamish Peter Halliday,2026-08-20,,13.23,4453,False,ok
 ASX,KLI,03134993,2026-09-02,Becoming a substantial holder,603,Stephen Parsons,2026-08-20,,14.24,4629,False,ok
 ASX,KLI,03142959,2026-09-23,Ceasing to be a substantial holder,605,G Ex Australia Pty Limited (GExA) and each ofthe entities listed in Annexure A (together the Gold Fields Group),2026-08-20,,0,3693,False,ok
+ASX,KLV,02888462,2024-11-28,Change in substantial holding,604,LK Group Investments Pty Ltd,2024-07-17,,,4604,False,ok
+ASX,KLV,02890886,2024-12-03,Change in substantial holding,604,"802 532, WealthTech Limited",,6.25,20.00,4789,True,ok
+ASX,KLV,02890890,2024-12-03,Ceasing to be a substantial holder,605,Services Pty Ltd,2024-11-27,,0,3885,True,ok
+ASX,KLV,03013032,2025-10-21,Becoming a substantial holder - MK,603,Maitreyee Khire and Manas Patankar,2025-09-22,,7.54,5319,False,ok
+ASX,KLV,03013845,2025-10-22,Change in substantial holding - MK,604,Maitreyee Khire and Manas Patankar,2025-10-22,7.54,5.68,5140,False,ok
+ASX,KLV,03015212,2025-10-24,Becoming a substantial holder - Alexander Gold,603,Alexander Gold,2025-10-24,,5.39,4100,False,ok
+ASX,KLV,03015215,2025-10-24,Becoming a substantial holder - Requim Holdings,603,REQUIM HOLDINGS PTY LTD,2025-10-20,,5.63,4326,True,ok
 ASX,KLV,03015691,2025-10-27,Becoming a substantial holder - Abreco,603,Abreco Enterprises Pty Ltd,2025-10-22,,18.67,4246,False,ok
 ASX,KLV,03015692,2025-10-27,Becoming a substantial holder - Nightfall,603,Nightfall Limited,2025-10-22,,,4152,True,ok
 ASX,KLV,03069280,2026-03-06,Ceasing to be a substantial holder,605,GeoRGe MINAS ATF MiwAS TRuCT,,,0,1463,True,ok
@@ -2503,6 +2584,7 @@ ASX,KPG,03077443,2026-03-30,Change in substantial holding,604,Kelly Investments 
 ASX,KPG,03092292,2026-05-08,Change in substantial holding,604,Kelly Investments 1 Pty Ltd <Kelly Family A/C 1>,2026-05-08,39.89,38.12,7050,False,ok
 ASX,KPG,03096819,2026-05-22,Change in substantial holding,604,Kelly Investments 1 Pty Ltd <Kelly Family A/C 1>,2026-05-22,38.12,37.24,6982,False,ok
 ASX,KPG,03120889,2026-07-31,Change in substantial holding,604,,,37.24,31.04,4857,True,ok
+ASX,KPG,03181420,2026-12-21,Change in substantial holding,604,Kelly Investments 1 Pty Ltd <Kelly Family A/C 1>,2026-12-18,31.04,27.87,6890,False,ok
 ASX,KSC,02992476,2025-09-08,Change in substantial holding,604,AA. Scott Pty Ltd,,69.75,70.80,4317,True,ok
 ASX,KSC,03155259,2026-10-21,Change in substantial holding,604,AA. Scott Pty Ltd,2026-10-19,70.80,71.85,4347,True,ok
 ASX,KSL,02886634,2024-11-25,Notice of Change in Substantial Holding from PPT,604,,,1.00,5.08,4280,False,ok
@@ -2520,6 +2602,13 @@ ASX,KZR,03119553,2026-07-29,Becoming a substantial holder,603,YT International P
 ASX,KZR,03154236,2026-10-19,Change in substantial holding,604,YT International Pty Ltd,2026-10-12,6.58,9.42,1982,False,ok
 ASX,KZR,03164683,2026-11-11,Becoming a substantial holder,603,Muqasab SPV Holdings Limited (ADGM registered number 16596) and the,,,9.98,4724,False,ok
 ASX,KZR,03168713,2026-11-20,Change in substantial holding,604,DOUX ARGENT PTY LTD ATF THE MATT & SALLY REINEHR INVESTMENT TRUST,2026-07-28,16.76,14.59,4546,False,ok
+ASX,LAC,03037398,2025-12-05,Becoming a substantial holder,603,Matthew Keegan and his associate,2025-12-04,,17.68,4985,False,ok
+ASX,LAC,03038373,2025-12-08,Ceasing to be a substantial holder,605,Ardiden Limited,2025-11-26,,0,3953,False,ok
+ASX,LAC,03039099,2025-12-09,Becoming a substantial holder,603,Jetosea Pty Ltd,2025-12-08,,7.39,6063,False,ok
+ASX,LAC,03039123,2025-12-09,Ceasing to be a substantial holder,605,Churchill Strategic Investments Group Pty Ltd (Churchill),2025-12-04,,0,3507,False,ok
+ASX,LAC,03039627,2025-12-10,Becoming a substantial holder,603,CEDAROSE PTY LTD <SEISUN CAPITAL TRUST>,,,6.70,5193,True,ok
+ASX,LAC,03042853,2025-12-18,Ceasing to be a substantial holder,605,Treasury Services Group Pty Ltd ATF Nero Resource Fund,2025-12-04,,0,3482,False,ok
+ASX,LAC,03065663,2026-02-26,Change in substantial holding,604,Jetosea Pty Ltd,,7.39,5.65,4556,True,ok
 ASX,LAC,03174252,2026-12-02,Becoming a substantial holder - Lac Gold Limited,603,Lac Gold Limited,2026-12-02,,19.50,4533,False,ok
 ASX,LAC,03174671,2026-12-03,Change in substantial holding,604,Matthew Keegan,2026-12-02,17.68,14.85,5628,False,ok
 ASX,LAC,03174738,2026-12-03,Ceasing to be a substantial holder,605,Jetosea Pty Limited,,,0,5312,False,ok
@@ -2545,6 +2634,21 @@ ASX,LAU,02987559,2025-08-28,Ceasing to be a substantial holder,605,Safe Driving 
 ASX,LAU,03004080,2025-10-01,Change in substantial holding,604,Private Poofolio Managers Pty Ltd (PPM) on behalf of Clients,,7.32,5.53,2045,False,ok
 ASX,LAU,03067354,2026-03-02,Ceasing to be a substantial holder,605,For personal use only,2025-10-01,,0,1313,False,ok
 ASX,LAU,03102769,2026-06-10,Becoming a substantial holder,603,Safe Driving Concepts Pty Ltd,2026-06-10,,5.73,4532,False,ok
+ASX,LED,02877867,2024-11-04,Change in substantial holding,604,,,,,3682,False,ok
+ASX,LED,02879238,2024-11-07,Change in substantial holding,604,Aloran Pty Ltd <The Campbell Super Fund>,2024-07-09,8.99,7.81,4913,False,ok
+ASX,LED,02880798,2024-11-12,Ceasing to be a substantial holder,605,ROCKWORTH INVESTMENT HOLDINGS PTE LTD,2024-10-31,,0,3600,True,ok
+ASX,LED,02947812,2025-05-13,Change in substantial holding,604,"PEJR Investments Pty Ltd (""PEJR"")",2025-05-09,25.78,27.21,4417,True,ok
+ASX,LED,02977495,2025-08-06,Change in substantial holding,604,below,2025-08-04,27.21,27.54,6736,False,ok
+ASX,LED,02982665,2025-08-20,Change in substantial holding,604,(PEJR) and each person listed in section 4 below,2025-08-20,27.54,27.54,6377,False,ok
+ASX,LED,02990208,2025-09-02,Becoming a substantial holder,603,HarvesL Larie Assel Mariagerrieril Ply Lld,,,,3511,False,ok
+ASX,LED,02995657,2025-09-16,Change in substantial holding,604,(PEJR) and each person listed in section 4 below,2025-09-15,27.54,29.23,6186,False,ok
+ASX,LED,02996187,2025-09-17,Change in substantial holding,604,(PEJR) and each person listed in section 4 below,2025-09-16,29.23,31.60,8244,False,ok
+ASX,LED,02997743,2025-09-19,Change in substantial holding,604,For personal use only,,,,1947,False,ok
+ASX,LED,03007381,2025-10-09,Change in substantial holding,604,(PEJR) and each person listed in section 4 below,2025-10-08,31.60,33.14,8557,False,ok
+ASX,LED,03008633,2025-10-13,Change in substantial holding (Form 604 and Form 605),605,This notice is given by LDR Assets Pty Ltd,2025-10-10,,0,6294,False,ok
+ASX,LED,03009257,2025-10-14,Change in substantial holding,604,This notice is given by LDR Assets Pty Ltd,2025-10-13,35.82,42.68,7210,False,ok
+ASX,LED,03010398,2025-10-15,Ceasing to be a substantial holder,605,Harvest Lane Asset Management and its associated entities,2025-10-13,,0,1573,False,ok
+ASX,LED,03011430,2025-10-17,Change in substantial holding,604,Aloran Pty Ltd <The Campbell Super Fund>,2024-10-31,7.81,8.81,4904,False,ok
 ASX,LED,03150672,2026-10-09,Change in substantial holding,604,Kenxue Pty Ltd <Susan Investment Trust> (Kenxue),2025-10-16,8.81,9.87,9184,False,ok
 ASX,LFS,02970219,2025-07-17,Change in substantial holding,604,"SBI Shinsei Bank, Limited, SBI Holdings, Inc. and SBI Regional Bank Holdings, Co. Ltd. (SBI)",2025-07-16,19.29,2.00,4520,True,ok
 ASX,LGI,02915622,2025-02-18,Change in substantial holding from WAM/WMI/WAX,604,Wilson Asset Management Group (refer entities listed in Annexure A),2025-02-14,5.06,6.52,5835,False,ok
@@ -2571,6 +2675,8 @@ ASX,LGM,03041920,2025-12-16,Change in substantial holding T Wall,604,Thomas Patr
 ASX,LGM,03041922,2025-12-16,Change in substantial holding M Wall,604,Matthew John Wall,,10.52,7.77,5551,False,ok
 ASX,LGM,03042310,2025-12-17,Change in substantial holding Byrne,604,C & A Byrne Pty Limited (and associates),,9.39,6.96,5036,False,ok
 ASX,LGM,03071507,2026-03-12,Change in substantial holding,604,Cumulus Wealth,2026-03-09,7.09,5.92,4449,False,ok
+ASX,LGM,03182255,2026-12-23,Change in substantial holding M Wall,604,Matthew John Wall,,7.77,6.56,5694,False,ok
+ASX,LGM,03182257,2026-12-23,Change in substantial holding T Wall,604,Thomas Patrick Wall,,7.77,6.56,5582,False,ok
 ASX,LIS,02877226,2024-11-01,Change in substantial holding,604,For personal use only,2024-10-31,50.12,39.24,5060,False,ok
 ASX,LKO,02966700,2025-07-07,Change in substantial holding from NPM,604,NEWPEAK METALS LIMITED,2025-07-07,,,4982,False,ok
 ASX,LKO,02967596,2025-07-09,Change in substantial holding,604,NEWPEAK METALS LIMITED,2025-07-08,,,4594,False,ok
@@ -2887,6 +2993,13 @@ ASX,MRE,02882193,2024-11-14,Becoming a substantial holder from HUB,603,Investmen
 ASX,MRE,02969579,2025-07-15,Change in substantial holding from HUB,604,HUB24 Limited,,7.29,9.56,4486,False,ok
 ASX,MRE,03051804,2026-01-22,Change in substantial holding from HUB,604,HUB24 Limited,,9.56,8.42,4540,False,ok
 ASX,MRE,03099156,2026-05-29,Change in substantial holding from HUB,604,HUB24 Limited,,8.42,9.54,4431,False,ok
+ASX,MRT,02885351,2024-11-22,Ceasing to be a substantial holder,605,substantial holder on,,,0,1540,True,ok
+ASX,MRT,02891245,2024-12-04,Change in substantial holding,604,"Sparta Invest AG, Heidelberg, Germany",2024-11-03,7.10,5.56,5592,False,ok
+ASX,MRT,02916367,2025-02-20,Ceasing to be a substantial holder,605,"Sparta Invest AG, Heidelberg, Germany",2025-02-19,,0,3890,False,ok
+ASX,MRT,02918100,2025-02-24,Change in substantial holding,604,Guan鈕~He,,8.98,10.00,4617,False,ok
+ASX,MRT,02971942,2025-07-23,Becoming a substantial holder,603,Ocean Wing Investments Limited,2025-07-17,,9.98,4625,False,ok
+ASX,MRT,02971943,2025-07-23,Change in substantial holding,604,Golden Crane Holdings Limited,,10.00,9.82,4804,True,ok
+ASX,MRT,03077521,2026-03-30,Change in substantial holding,604,OCEAN WING INVESTMENTS LIMITED,2025-10-08,,9.98,4767,True,ok
 ASX,MRT,03082074,2026-04-13,Becoming a substantial holder,603,Horizon Minerals Limited,,,9.61,3157,True,ok
 ASX,MRT,03082076,2026-04-13,Ceasing to be a substantial holder,605,Add New Energy Investment Holdings Group Limited and Associates,2026-03-30,,0,4180,True,ok
 ASX,MRT,03082077,2026-04-13,Becoming a substantial holder,603,Add New Energy Investment Holdings Group Limited,2026-03-30,,18.87,3526,False,ok
@@ -3175,6 +3288,7 @@ ASX,NXL,03113849,2026-07-10,Becoming a substantial holder from AMP,603,AMP Limit
 ASX,NXL,03129840,2026-08-25,Ceasing to be a substantial holder from AMP,605,AMP Limited (,,,0,4029,False,ok
 ASX,NXL,03134218,2026-09-01,Ceasing to be a substantial holder,605,,2026-08-27,,0,5250,False,ok
 ASX,NXL,03176526,2026-12-08,Becoming a substantial holder,603,Regal Partners Funds Management Pty Limited and its associates (refer Annexure 4),,,20.00,9385,False,ok
+ASX,NXL,03181340,2026-12-21,Ceasing to be a substantial holder,605,Regal Partners Funds Management Pty Limited and its associates (refer Annexure 4),,,0,10084,False,ok
 ASX,NYR,02936277,2025-04-09,Notice of Initial Substantial Holder - M Azzi,604,of Substantial Holder: Mr Mark Azzi,,5.14,5.14,2959,False,ok
 ASX,NYR,02949955,2025-05-20,Notice of Change of Interests of Substantial Holder from NOX,604,of Substantial Holder of Relevant Interests: Noxopharm Limited (ASX: NOX),,18.60,5.13,2554,False,ok
 ASX,NYR,02950317,2025-05-21,Notice of Ceasing to be a Substantial Holder - NOX,605,of Substantial Holder of Relevant Interests: Noxopharm Limited (ASX: NOX),,,0,2567,False,ok
@@ -3353,6 +3467,7 @@ ASX,PCG,03152415,2026-10-14,Change in substantial holding for Russel Pillemer,60
 ASX,PCG,03160669,2026-10-30,Change in substantial holding for Russel Pillemer,604,Russel Craig Pillemer,2026-10-29,25.14,20.70,6299,False,ok
 ASX,PCG,03161293,2026-11-02,Becoming a substantial holder,603,Venti Seven Pty Ltd (Venti Seven) and each of the parties listed in section 6 of this notice,,,7.58,4041,True,ok
 ASX,PCG,03167449,2026-11-18,Change in substantial holding from SOL,604,WASHINGTON H. SOUL PATTINSON AND COMPANY LIMITED (Soul Patts) AND SUBSIDIARIES,2026-11-16,40.76,42.00,5052,False,ok
+ASX,PCG,03182212,2026-12-23,Change in substantial holding for Russel Pillemer,604,Russel Craig Pillemer,2026-12-22,20.70,21.20,6385,False,ok
 ASX,PE1,02910359,2025-02-03,Change in substantial holdings from WBC,604,WESTPAC BANKING CORPORATION (WBC) and its associated entities listed,2025-01-30,7.82,6.80,3122,False,ok
 ASX,PE1,02968301,2025-07-10,Ceasing to be a substantial holder from MQG,605,Macquarie Group Limited ('MQG'); and,,,0,9727,False,ok
 ASX,PE1,03079860,2026-04-07,Change in substantial holdings from WBC,604,WESTPAC BANKING CORPORATION (WBC) and its associated entities listed,2026-04-01,6.80,5.71,5261,False,ok
@@ -3443,7 +3558,15 @@ ASX,PGF,02994207,2025-09-11,Change in substantial holding,604,"Paul Moore, Roari
 ASX,PGF,02994210,2025-09-11,Change in substantial holding,604,Regal Partners Limited (RPL),2025-09-09,10.55,5.15,5221,False,ok
 ASX,PGF,03008338,2025-10-10,Ceasing to be a substantial holder,605,PM Capital Global Opportunities Fund Limited,2025-10-08,,0,1992,True,ok
 ASX,PGF,03008347,2025-10-10,Ceasing to be a substantial holder from RPL,605,Regal Partners Limited (RPL),2025-10-08,,0,1598,False,ok
+ASX,PGL,03015455,2025-10-27,Becoming a substantial holder,603,"Franklin Resources, Inc., and its affiliates",,,6.68,4164,False,ok
+ASX,PGL,03016088,2025-10-27,Becoming a substantial holder,603,Regal Funds Management Pty Ltd and its associates (see Annexure 1),2025-10-23,,5.99,3069,False,ok
+ASX,PGL,03063264,2026-02-23,Ceasing to be a substantial holder,605,associates (see Annexure 1),2026-02-18,,0,5151,False,ok
+ASX,PGL,03076641,2026-03-27,Becoming a substantial holder,603,Znaojin Capital Limited,,,,4043,True,ok
 ASX,PGL,03086341,2026-04-27,Change in substantial holding,604,"Franklin Resources, Inc., and its affiliates",,6.68,6.87,4282,False,ok
+ASX,PGL,03181362,2026-12-21,Becoming a substantial holder,603,Argonaut Funds Management Limited (,,,8.06,3548,True,ok
+ASX,PGL,03181798,2026-12-22,Amended - Becoming a substantial holder,603,,,,,829,False,ok
+ASX,PGL,03181925,2026-12-22,Becoming a substantial holder,603,L1 Capital Pty Ltd,,,12.00,4935,False,ok
+ASX,PGL,03182027,2026-12-22,Change in substantial holding,603,"Franklin Templeton, Inc., and its affiliates",,,1.49,9119,False,ok
 ASX,PHO,02947526,2025-05-12,Becoming a substantial holder,603,Aldaoud Pty Ltd <The Aldaoud Family A/C>,,,14.88,2149,False,ok
 ASX,PHO,02947935,2025-05-13,Change in substantial holding,604,Cumulus Wealth,2025-05-07,17.20,14.35,4444,False,ok
 ASX,PHO,03021352,2025-11-05,Change in substantial holding,604,Aldaoud Pty Ltd <The Aldaoud Family A/C>,,14.88,18.84,4939,False,ok
@@ -3452,6 +3575,7 @@ ASX,PHO,03037194,2025-12-04,Change in substantial holding,604,Aldaoud Pty Ltd <T
 ASX,PHO,03037725,2025-12-05,Change in substantial holding from LSX,604,Lion Selection Group Limited,2025-12-02,14.79,15.96,5145,False,ok
 ASX,PHO,03065753,2026-02-26,Change in substantial holding from LSX,604,Lion Selection Group Limited,2026-02-26,15.96,14.61,4448,False,ok
 ASX,PHO,03065783,2026-02-26,Change in substantial holding,604,Aldaoud Pty Ltd <The Aldaoud Family A/C>,,19.75,18.09,5006,False,ok
+ASX,PHO,03182910,2026-12-24,Change in substantial holding,603,CUMULUS WEALTH PTY LTD,,,1.55,3935,False,ok
 ASX,PIA,02881044,2024-11-13,Change in substantial holding,604,"Saba Capital Management GP, L.L.C. and each of the persons listed in Part 4 below (together the Saba",,7.23,8.26,5332,False,ok
 ASX,PIA,02926218,2025-03-14,Change in substantial holding,604,"Saba Capital Management GP, L.L.C. and each of the persons listed in Part 4 below (together the Saba",,7.82,8.82,5004,False,ok
 ASX,PIA,02951239,2025-05-23,Change in substantial holding,604,"Saba Capital Management GP, LLC and each of the persons listed in Part 4 below (together the Saba",,8.82,9.96,5137,False,ok
@@ -3465,12 +3589,18 @@ ASX,PIA,03150369,2026-10-09,Change in substantial holding,604,"Saba Capital Mana
 ASX,PIA,03150371,2026-10-09,Ceasing to be a substantial holder,605,the “Saba Capital Group”),,,0,3293,False,ok
 ASX,PIQ,03121968,2026-08-05,Change in substantial holding,604,Dr RICHARD LIPSCOMBE,2026-07-31,10.37,9.87,4949,False,ok
 ASX,PIQ,03174310,2026-12-03,Ceasing to be a substantial holder,605,"FIL Limited and its entities listed in Annexure A (""FIL"")",,,0,1980,False,ok
+ASX,PLA,02922516,2025-03-05,Becoming a substantial holder,603,Polus Capital Management Limited as Investment Manager for Bybrook Capital Master Fund LP and,2025-02-26,,11.71,5122,False,ok
 ASX,PLA,03092773,2026-05-11,Becoming a substantial holder,603,MAYBANK SECURITIES PTE. LTD,2026-05-11,,8.70,5688,False,ok
 ASX,PLA,03094913,2026-05-18,Change in substantial holding,604,NFPFRN (if applicable),2026-05-14,8.70,8.81,6483,False,ok
 ASX,PLA,03176812,2026-12-09,Becoming a substantial holder,603,NFPERN (if applicable),,,9.25,2889,True,ok
 ASX,PLT,02952852,2025-05-28,Change in substantial holding,604,Marjorie,,,16.75,4519,False,ok
 ASX,PLT,02969807,2025-07-16,Change in substantial holding,604,NFPFRN (lf appllouble),,,11.00,5473,False,ok
 ASX,PLT,02995957,2025-09-16,Change in substantial holding,604,,,9.38,7.07,4622,True,ok
+ASX,PMM,02916359,2025-02-20,Ceasing to be a substantial holder,605,Agha Shahzad Pervez,2025-02-12,,0,3397,False,ok
+ASX,PMM,02927412,2025-03-17,Change in substantial holding,604,Bilal Ahmad,2025-02-12,17.53,16.18,4375,False,ok
+ASX,PMM,02940477,2025-04-23,Change in substantial holding,604,David Pevcic,2025-03-28,7.27,5.91,4563,False,ok
+ASX,PMM,02952089,2025-05-26,Change in substantial holding,604,,2025-02-11,12.24,10.86,2884,False,ok
+ASX,PMM,02952091,2025-05-26,Becoming a substantial holder,603,Agha Shahzad Pervez,2025-05-23,,6.13,4357,False,ok
 ASX,PMM,03037096,2025-12-04,Ceasing to be a substantial holder,605,ROBERT MARTIN AND ASSOCIATES,2025-12-03,,0,3539,True,ok
 ASX,PNC,02895330,2024-12-12,Ceasing to be a substantial holder from NGE,605,NGE CAPITAL LIMITED,2024-12-12,,0,1477,False,ok
 ASX,PNC,02895390,2024-12-13,Change in substantial holding - KR John,604,MIDBRIDGE INVESTMENTS PTY LTD,2023-11-20,12.85,10.73,3238,False,ok
@@ -3623,6 +3753,15 @@ ASX,RFG,03054039,2026-01-29,Change in substantial holding,604,Family Trust (Eddi
 ASX,RFG,03069384,2026-03-06,Change in substantial holding,604,Riguad Pty Ltd (,,24.51,20.00,4973,True,ok
 ASX,RFG,03134367,2026-09-01,Change in substantial holding,604,Family Trust (Eddie Hirsch Family Trust) and Agtan Pty Ltd (,,25.51,20.00,4916,True,ok
 ASX,RFG,03137769,2026-09-09,Change in substantial holding,604,Family Trust (Eddie Hirsch Family Trust) and Agtan Pty Ltd (,,26.88,20.00,4976,True,ok
+ASX,RG1,02888787,2024-11-28,Change in substantial holding,604,,,,,3191,True,ok
+ASX,RG1,02892333,2024-12-05,"Change of Substantial Holder-RPL, New Highland & Regal",604,Philip King,2024-12-03,9.56,10.56,4623,False,ok
+ASX,RG1,02918887,2025-02-26,Change in substantial holding,604,"Saba Capital Management GP, L.L.C. and each of the persons listed in Part 4 below (together the Saba",,6.11,5.00,6375,False,ok
+ASX,RG1,02920883,2025-02-28,Ceasing to be a substantial holder,605,below (together the Saba Capital Group),2025-02-25,,0,3740,False,ok
+ASX,RG1,02947127,2025-05-12,Becoming a substantial holder,603,the Saba Capital Group),2025-05-08,,5.07,4512,False,ok
+ASX,RG1,02953432,2025-05-29,Change in substantial holding - New Highland,604,For personal use only,2025-05-27,7.47,8.53,4551,False,ok
+ASX,RG1,02974852,2025-07-31,Change in substantial holding,604,"Saba Capital Management GP, L.L.C. and each of the persons listed in Part 4 below (together the “Saba",,5.07,6.09,8622,False,ok
+ASX,RG1,03011025,2025-10-16,Change in substantial holding - NHL,604,For personal use only,2025-10-14,8.53,9.62,4551,False,ok
+ASX,RG1,03020694,2025-11-04,Change in substantial holding,604,"Saba Capital Management GP, L.L.C. and each of the persons listed in Part 4 below (together the “Saba",,6.09,7.20,8978,False,ok
 ASX,RG1,03085385,2026-04-23,Change in substantial holding,604,"Saba Capital Management GP, LLC and each of the persons listed in Part 4 below (together the “Saba",,7.20,6.13,10196,False,ok
 ASX,RG1,03113745,2026-07-10,Ceasing to be a substantial holder,605,the “Saba Capital Group”),,,0,6825,False,ok
 ASX,RG1,03159471,2026-10-29,Change in substantial holding - RPL,604,"Fund (RN3), and Regal Partners Funds Management Pty Ltd (RPFM) as investment manager of RN3",2026-10-27,9.81,7.78,4575,False,ok
@@ -3636,6 +3775,8 @@ ASX,RG8,03111707,2026-07-03,Change in substantial holding - RPL,604,"(RN3), and 
 ASX,RG8,03159466,2026-10-29,Change in substantial holding - RPL,604,"Fund (RN3), and Regal Partners Funds Management Pty Ltd (RPFM) as investment manager of RN3",2026-10-27,24.51,20.58,4628,False,ok
 ASX,RG8,03159474,2026-10-29,Change in substantial holding - New Highland,604,"Family Trust (PKFT), and Philip King",2026-10-27,15.56,12.10,4701,False,ok
 ASX,RHI,02906027,2025-01-21,Change in substantial holding,604,Fund,2025-01-17,11.90,12.94,4559,False,ok
+ASX,RIV,02935841,2025-04-08,Change in substantial holding,604,(see Annexure 1),2025-04-04,7.18,8.72,4034,False,ok
+ASX,RIV,02941573,2025-04-28,Change in substantial holding,604,RPG MANAGEMENT PTY LIMITED AND ASSOCIATED ENTITIES,2025-05-24,5.62,7.15,10517,False,ok
 ASX,RIV,03012517,2025-10-20,Change in substantial holding,604,(see Annexure 1),2025-10-16,8.72,7.39,4048,False,ok
 ASX,RIV,03108439,2026-06-26,Change in substantial holding,604,NFPFRN (if applicable),2026-06-24,6.93,5.47,4670,False,ok
 ASX,RIV,03130666,2026-08-26,Ceasing to be a substantial holder,605,Edouard Peter,2026-08-25,,0,3845,False,ok
@@ -3747,6 +3888,16 @@ ASX,SER,03041675,2025-12-16,Change in substantial holding,604,JUEL ENTERPRISES P
 ASX,SER,03077145,2026-03-30,Change in substantial holding,604,JUEL ENTERPRISES PTY LTD,2025-12-16,13.28,2.04,5709,False,ok
 ASX,SER,03123976,2026-08-11,Change in substantial holding,604,Graeme Kirke,2026-08-04,17.74,14.49,3295,True,ok
 ASX,SFC,02935870,2025-04-08,Change in substantial holding,604,,,,,511,False,ok
+ASX,SGC,02895404,2024-12-13,Change in substantial holding,604,"Kingdon Capital Management, LLC",2024-12-10,8.21,7.17,4240,True,ok
+ASX,SGC,03052204,2026-01-23,Becoming a substantial holder,603,Sarah June Naylor and Michael Dylan Naylor,2026-01-16,,5.50,5858,False,ok
+ASX,SGC,03054439,2026-01-30,Change in substantial holding,604,"Kingdon Capital Management, LLC",2026-01-16,7.17,6.02,4777,False,ok
+ASX,SGC,03061320,2026-02-17,Becoming a substantial holder,603,,,,19.90,5346,False,ok
+ASX,SGC,03061942,2026-02-19,Ceasing to be a substantial holder,605,"Kingdon Capital Management, LLC",2026-02-12,,0,3613,True,ok
+ASX,SGC,03062913,2026-02-20,Ceasing to be a substantial holder,605,Sarah June Naylor & Michael Dylan Naylor,2026-02-13,,0,3491,False,ok
+ASX,SGC,03062915,2026-02-20,Change in substantial holding,604,Stephen Parsons,2026-02-13,8.56,7.36,6378,False,ok
+ASX,SGC,03099187,2026-05-29,Becoming a substantial holder,603,Sarah June Naylor and Michael Dylan Naylor,,,,5837,False,ok
+ASX,SGC,03099188,2026-05-29,Change in substantial holding,604,Stephen Parsons,2026-05-27,7.36,8.43,5827,False,ok
+ASX,SGC,03105098,2026-06-17,Ceasing to be a substantial holder,605,Sarah June Naylor & Michael Dylan Naylor,2026-06-17,,0,3478,False,ok
 ASX,SGC,03176604,2026-12-08,Becoming a substantial holder,603,"Franklin Templeton, Inc., and its affiliates",,,6.78,8905,False,ok
 ASX,SGI,02883152,2024-11-18,Ceasing to be a substantial holder - EGP Capital,605,EGP Capital Pty Ltd/EGP Concentrated Value Fund,2024-11-18,,0,1533,False,ok
 ASX,SGI,02906775,2025-01-23,Ceasing to be a substantial holder,605,Narelle Edmunds,2024-09-06,,0,2582,True,ok
@@ -3854,6 +4005,7 @@ ASX,SKY,03154681,2026-10-20,Change in substantial holding - Rigi Investments,604
 ASX,SKY,03159283,2026-10-29,Change in substantial holding,604,NFPFRN (if applicable),,56.29,7.55,4538,True,ok
 ASX,SKY,03168157,2026-11-19,Change in substantial holding,604,NFPFRN (if applicable),2026-11-19,7.55,5.84,6463,False,ok
 ASX,SKY,03178082,2026-12-11,Change in substantial holding from MQG,603,its controlled bodies corporate listed in Annexure A ('Macquarie Group Entities'),,,1.00,7508,False,ok
+ASX,SLA,02921859,2025-03-03,Becoming a substantial holder,603,Rovira Pty Ltd <Rovira Family A/C> (and its associates listed in section 6),2025-02-27,,6.90,4766,False,ok
 ASX,SLB,03078687,2026-04-01,Change in substantial holding - Resource Holdings,604,Resource Holdings Pty Ltd,2026-03-26,11.15,6.39,4352,False,ok
 ASX,SLB,03078689,2026-04-01,Becoming a substantial holder - Nowak Investments,603,Nowak Investments Pty Ltd <Nowak Super Fund A/C>,2026-03-26,,5.54,4366,False,ok
 ASX,SLB,03119401,2026-07-29,Becoming a substantial holder,603,Kim Steven Wilhelm,,,5.26,4357,True,ok
@@ -3870,6 +4022,7 @@ ASX,SLS,03110300,2026-07-01,Change in substantial holding,604,,,9.59,6.68,4613,T
 ASX,SLS,03154117,2026-10-19,Becoming a substantial holder,603,Acorn Capital Limited,2026-10-16,,5.09,3725,False,ok
 ASX,SLS,03172330,2026-11-30,Change in substantial holding,604,The Bank of Nova Scotia and each of its controlled entities including those,,6.21,5.18,5701,False,ok
 ASX,SLS,03179432,2026-12-16,Ceasing to be a substantial holder,605,Acorn Capital Limited,,,0,5862,False,ok
+ASX,SLS,03181950,2026-12-22,Change in substantial holding,604,SEE ANNEXURE 1,2026-04-15,7.76,6.44,3556,False,ok
 ASX,SMN,02906780,2025-01-23,Change in substantial holding,604,"Drake Private Investments LLC (Drake Private), Anthony Faillace",2025-01-22,18.60,15.36,5105,False,ok
 ASX,SNC,03137673,2026-09-09,Change in substantial holding,604,Si blow Ply Le!,,,,4312,True,ok
 ASX,SND,02885966,2024-11-22,Change in substantial holding,604,NAOS Substantial Holders referred to in Annexure A,2024-11-21,23.05,18.56,4825,False,ok
@@ -3929,6 +4082,7 @@ ASX,SPL,03142378,2026-09-22,Becoming a substantial holder,603,UBS Group AG and i
 ASX,SPL,03144254,2026-09-25,Ceasing to be a substantial holder,605,UBS Group AG and its related bodies corporate,,,0,5091,False,ok
 ASX,SPL,03149620,2026-10-07,Change in substantial holding,604,,,,7.26,4412,True,ok
 ASX,SPL,03161563,2026-11-03,Becoming a substantial holder,603,NFPFRN (if applicable,,,6.50,4751,True,ok
+ASX,SPL,03182907,2026-12-24,Becoming a substantial holder,603,MAYBANK SECURITIES PTE. LTD,,,8.19,6861,False,ok
 ASX,SPN,02959256,2025-06-17,Notice of Change of Interests of Substantial Holder,604,Stephen Brian Hunt,2025-06-05,11.00,6.76,4740,False,ok
 ASX,SPN,02960064,2025-06-19,Notice of Change of Interests of Substantial Holder,604,Adelaide Research & Innovation Investment Trust and The University of,2025-06-06,8.35,5.61,4966,False,ok
 ASX,SPN,03098529,2026-05-28,Notice of ceasing to be a substantial holder,605,substantial holder on,,,0,4098,True,ok
@@ -4195,6 +4349,7 @@ ASX,TSO,03162595,2026-11-05,Becoming a substantial holder,603,Aegis Financial Co
 ASX,TSO,03162943,2026-11-06,Change in substantial holding,604,entities listed in Annexure A (together the Gold Fields Group),2026-11-05,13.71,10.24,4541,False,ok
 ASX,TSO,03164750,2026-11-11,Change in substantial holding,604,Collins St Asset Management ATF Collins St Special Situation Fund,2026-02-03,10.71,7.96,3965,True,ok
 ASX,TSO,03169341,2026-11-23,Ceasing to be a substantial holder,605,Fund; Aigle Royal Capital Pty Ltd ATF Aigle Royal Capital,2026-11-05,,0,3788,False,ok
+ASX,TSO,03181802,2026-12-22,Becoming a substantial holder,603,Fund; Aigle Royal Capital Pty Ltd ATF Aigle Royal Capital,2026-12-22,,6.39,4462,False,ok
 ASX,TTM,02895813,2024-12-13,Change in substantial holding,604,,,,,4022,False,ok
 ASX,TTM,03029743,2025-11-20,Change in substantial holding,604,Tribeca Investment Partners Pty Ltd,2025-11-18,14.12,12.10,2100,True,ok
 ASX,TTM,03046737,2026-01-02,Change in substantial holding,604,Tribeca Investment Partners Pty Ltd,2025-12-30,12.10,13.37,2143,True,ok
@@ -4205,6 +4360,7 @@ ASX,TTM,03109700,2026-06-30,Ceasing to be a substantial holder,605,UBS Group AG 
 ASX,TTM,03176600,2026-12-08,Becoming a substantial holder,603,"Oasis Management Company Ltd., Oasis Investments II Master Fund Ltd., Seth Fischer (together",,,20.00,8012,False,ok
 ASX,TTM,03180624,2026-12-18,Change in substantial holding,604,of Chapter 6¢ body,,73.00,20.00,4534,True,ok
 ASX,TTM,03180631,2026-12-18,Change in substantial holding,603,"Oasis Management Company Ltd., Oasis Investments II Master Fund Ltd., Seth Fischer (together",,,20.00,5896,False,ok
+ASX,TTM,03182846,2026-12-24,Change in substantial holding,604,Tribeca Investment Partners Pty Ltd,,14.50,12.62,5699,False,ok
 ASX,TVN,02948854,2025-05-16,Change in substantial holding,604,"Sparta Invest AG, Heidelberg, Germany",2025-05-14,9.39,8.36,6180,False,ok
 ASX,TVN,02999456,2025-09-24,Notice of Initial Substantial Holder,603,ETFS Capital Limited,,,5.86,4747,True,ok
 ASX,TVN,03060829,2026-02-16,Ceasing to be a Substantial Holder from KRR,605,King River Resources Limited,2026-02-13,,0,3345,False,ok
@@ -4437,6 +4593,17 @@ ASX,WTM,03163727,2026-11-09,Change in substantial holding,604,Sprott Inc. (Sprot
 ASX,WTM,03172059,2026-11-27,Change in substantial holding,604,Farjoy Pty Ltd,2026-11-26,7.84,6.72,4531,False,ok
 ASX,WTM,03172957,2026-11-30,Becoming a substantial holder,603,Regal Partners Funds Management Pty Ltd and its associates (see Annexure 1),2026-11-26,,5.29,3931,False,ok
 ASX,WTM,03176576,2026-12-08,Change in substantial holding,603,Regal Partners Funds Management Pty Limited and its associates (refer Annexure 4),,,20.00,9472,False,ok
+ASX,WTM,03181958,2026-12-22,Change in substantial holding,604,Gladstone Mining (WA) Pty Ltd and Stuart Tonkin SMSF Pty Ltd,2026-12-22,8.51,7.11,4066,True,ok
+ASX,WTM,03182940,2026-12-24,Change in substantial holding,603,Regal Partners Funds Management Pty Limited and its associates (refer Annexure 4),,,20.00,9528,False,ok
+ASX,XRA,02905259,2025-01-17,Change in substantial holding,604,(Moonknight) and Trinex Lithium Ltd. (Trinex Lithium) (referred to together as the Trinex Group),,11.30,6.32,5926,False,ok
+ASX,XRA,02936898,2025-04-10,Change in substantial holding,604,(Moonknight) and Trinex Lithium Ltd. (Trinex Lithium) (referred to together as the Trinex Group),,6.32,8.75,6865,False,ok
+ASX,XRA,02946508,2025-05-08,Change in substantial holding,604,(Moonknight) and Trinex Lithium Ltd. (Trinex Lithium) (referred to together as the Trinex Group),,8.75,5.18,5964,False,ok
+ASX,XRA,02952289,2025-05-27,Change in substantial holding,604,DG Resource Management Ltd and 877384 Alberta Ltd,,16.16,19.90,4493,False,ok
+ASX,XRA,02967503,2025-07-08,Becoming a substantial holder,603,"Hale Court Holdings Pty Ltd, Evans Leap Holdings Pty Ltd, 507976 NWT LTD and 877384 ALBERTA LTD",,,9.96,4848,False,ok
+ASX,XRA,02967506,2025-07-08,Change in substantial holding,604,DG Resource Management Ltd and 877384 Alberta Ltd,,19.90,7.40,4445,False,ok
+ASX,XRA,02967508,2025-07-08,Becoming a substantial holder,603,ROCK THE POLO PTY LTD,2025-07-02,,6.75,4182,False,ok
+ASX,XRA,02967509,2025-07-08,Becoming a substantial holder,603,Sarah June Naylor,2025-07-02,,6.75,4275,False,ok
+ASX,XRA,02967510,2025-07-08,Becoming a substantial holder,603,J&A (WA) Nominees Pty Ltd,2025-07-02,,6.75,4209,False,ok
 ASX,XRF,02918629,2025-02-25,Change in substantial holding,604,MICHAEL KARL KORBER,2025-02-21,7.58,6.13,6094,False,ok
 ASX,YOJ,02918028,2025-02-24,Change in substantial holding,604,Ice Cold Investments Pty Ltd and Mr Geoffrey Francis Brown,,12.16,10.86,3254,False,ok
 ASX,YOJ,03017769,2025-10-29,Change in substantial holding from HUB,604,HUB24 Limited,,5.02,6.06,5019,False,ok
