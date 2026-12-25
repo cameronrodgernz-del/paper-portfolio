@@ -1087,3 +1087,28 @@ Analysed: no card tonight. With no 24 Dec valuation in the ledger, section 3 bar
 Placed: nothing.
 
 Next: SDF record 30 Dec; the practice ledger ends 31 Dec, with four sessions left, and the switch to counted on 31 Dec needs Cam's sign-off; PPC payment 4 Jan; MMA target's statement by 12 Jan; GL1 second court 13 Jan; THL exclusivity to 17 Jan; SDF payment 19 Jan; CAA Minister's decision about 22 Jan; MMA offer close 27 Jan; MPG offer close 29 Jan; NXL exclusivity to 31 Jan. The stale rate test needs Cam's decision before any valuation can be saved.
+
+## 2026-12-25, Nightly job started by the desk and failed the same stale rate test a twenty-ninth night, so no valuation and nothing placed; Christmas Day, ASX and NZX closed, no deal news; EROAD rejects a non-binding approach
+
+Checked:
+- All 19 test files in tests/ pass under python3 -I on the repository's data.
+- No "Nightly data" commit for 25 Dec and no scheduled run for 25 Dec had started by 9:45pm. The delayed 24 Dec scheduled runs at 3:53am and 4:42am NZ on 25 Dec (51608971637 failed, 51617312220 passed the gate and did nothing). The desk wrote "Desk run 2026-12-25 21:48 NZ" to config/run_now.txt and pushed it (ef3a6c9). Run 51757623321 got through the rates, SEC, end-of-day and NZX price steps, then stopped at "Engine checks" at 9:50pm NZ on the same test as on 17 Nov to 24 Dec: "NZ monthly average is not used before its month ends" (0.0298 against stored monthly points 0.0325 for 15 Nov and 0.0319 for 15 Dec). Nothing saved. The run had finished, so the rest of the 45-minute wait was not needed, and the desk did not start a second one.
+- The stale rate test is one of the job's safety checks and still waits for Cam (the two-line change is in the 17 Nov entry); the desk changed nothing in it.
+- The practice ledger has now missed twenty-nine sessions (17 Nov to 25 Dec; 25 Dec is a market holiday on both exchanges), and neither it nor the deal size trial can be backdated. No orders, nothing entered in the ledger; watching only.
+- reports/data_checks.md is still the 16 Nov one: no price flags. No deal file key date passed tonight.
+
+Live deals: nothing new found for AX1, BET, SDF (record 30 Dec), PPC (payment 4 Jan), MEI (booklet of 17 Dec already in the file, meeting 1 Feb), CWY, FPR, A11 (meeting still not reset after the 10 Dec postponement), RTH, GL1 (second court 13 Jan), BRI, MPG, MYX or MMA (target's statement by 12 Jan). ASX and NZX were closed for Christmas Day. Found by web search only; the announcement lists themselves were not read, so "nothing found" is a search result, not proof. No row changed.
+
+New deals: no new binding ASX or NZX control deal of A$100m (NZ$20m) or more found.
+- Not added: EROAD (NZX/ASX: ERD). On 23 Dec it said Omegro (Volaris Group, part of Constellation Software) made an unsolicited, conditional, non-binding indicative proposal for a controlling interest at NZ$1.05 to NZ$1.10 cash, subject to due diligence and approvals. The board said it materially undervalues EROAD and will not progress it; no talks and no due diligence access. Source: EROAD's release, https://www.nzx.com/announcements/486171. Watching only.
+- US leads watched only (test 9b not passed).
+
+Deal database unchanged, so base rates and odds were not rerun. src/deal_monitor.py rerun; its prices are still mid-November closes, so the gaps shown are stale and are not signals.
+
+Research watch list: reports/watch_triggers.md is still the 17 Nov one, no new hits. No event in research/watch_events.csv is dated 25 Dec. No research card is "ready" and none is held. MEI's deal card stays "waiting".
+
+Analysed: no card tonight. With no 25 Dec valuation in the ledger, section 3 bars any card; no special situation type has passed.
+
+Placed: nothing.
+
+Next: SDF record 30 Dec; the practice ledger ends 31 Dec, and the switch to counted on 31 Dec needs Cam's sign-off; PPC payment 4 Jan; MMA target's statement by 12 Jan; GL1 second court 13 Jan; THL exclusivity to 17 Jan; SDF payment 19 Jan; CAA Minister's decision about 22 Jan; MMA offer close 27 Jan; MPG offer close 29 Jan; NXL exclusivity to 31 Jan. The stale rate test needs Cam's decision before any valuation can be saved.
